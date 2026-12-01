@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:43:09.881677+00:00",
+  "updated_at": "2026-12-01T09:56:24.479298+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -29,23 +29,33 @@
   "articles": [
     {
       "source": "JNTO",
-      "title": "京都・太秦映画村に青森のねぶた師が手掛けたねぶたが登場！「冬ねぶた祭り」開催【株式会社 東映太秦映画村】",
-      "summary": "",
-      "url": "https://www.jnto.go.jp/news/members/post_90.html",
-      "published": "2026-11-30T02:06:37+00:00",
-      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
-      "category": "業界ニュース",
-      "topic_group": "849da49824"
-    },
-    {
-      "source": "JNTO",
       "title": "入札等公告情報を更新しました",
       "summary": "",
       "url": "https://www.jnto.go.jp/news/info/post_1.html",
-      "published": "2026-11-30T01:47:00+00:00",
+      "published": "2026-12-01T07:19:00+00:00",
       "image_url": "https://www.jnto.go.jp/assets/img/og.png",
       "category": "業界ニュース",
       "topic_group": "898dc392c8"
+    },
+    {
+      "source": "JNTO",
+      "title": "太秦映画村で楽しむ、伝統芸能「文楽」特別体験【株式会社 東映太秦映画村】",
+      "summary": "",
+      "url": "https://www.jnto.go.jp/news/members/post_91.html",
+      "published": "2026-12-01T02:20:06+00:00",
+      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "category": "業界ニュース",
+      "topic_group": "9d89ab2964"
+    },
+    {
+      "source": "JNTO",
+      "title": "京都・太秦映画村に青森のねぶた師が手掛けたねぶたが登場！「冬ねぶた祭り」開催【株式会社 東映太秦映画村】",
+      "summary": "",
+      "url": "https://www.jnto.go.jp/news/members/post_90.html",
+      "published": "2026-11-30T03:00:01+00:00",
+      "image_url": null,
+      "category": "業界ニュース",
+      "topic_group": "849da49824"
     },
     {
       "source": "JNTO",
@@ -53,7 +63,7 @@
       "summary": "",
       "url": "https://www.jnto.go.jp/news/members/51000contents_like.html",
       "published": "2026-11-30T01:10:10+00:00",
-      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "868425371a"
     },
@@ -168,14 +178,24 @@
       "topic_group": "19dc150036"
     },
     {
-      "source": "JNTO",
-      "title": "免税クイズにチャレンジし、日本行きの日本航空（JAL）の国際線往復航空券を当てよう！ 新免税ショッピング周知キャンペーン【一般社団法人ジャパンショッピングツーリズム協会】",
+      "source": "観光庁",
+      "title": "「スポーツ文化ツーリズムアワード2026」の受賞団体を発表します！",
       "summary": "",
-      "url": "https://www.jnto.go.jp/news/members/jal.html",
-      "published": "2026-11-13T07:58:55+00:00",
+      "url": "https://www.mlit.go.jp/kankocho/news05_00024.html",
+      "published": "2026-12-01",
+      "image_url": "https://www.mlit.go.jp/kankocho/content/810004410.png",
+      "category": "業界ニュース",
+      "topic_group": "16c83b5f1b"
+    },
+    {
+      "source": "観光庁",
+      "title": "宿泊旅行統計調査（2026年10月・第1次速報、2026年9月・第2次速報）",
+      "summary": "",
+      "url": "https://www.mlit.go.jp/kankocho/news02_00107.html",
+      "published": "2026-11-30",
       "image_url": null,
-      "category": "政策・制度",
-      "topic_group": "b3e2ed209e"
+      "category": "統計・市場動向",
+      "topic_group": "c9adffc521"
     },
     {
       "source": "観光庁",
@@ -259,16 +279,6 @@
     },
     {
       "source": "観光庁",
-      "title": "Microsoft365の大規模障害に伴うメールシステムの不具合",
-      "summary": "",
-      "url": "https://www.mlit.go.jp/kankocho/topics01_00013.html",
-      "published": "2026-11-13",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "a2363be69e"
-    },
-    {
-      "source": "観光庁",
       "title": "安心してアメリカへ旅行しよう！ 「ダイジョウブ！はじめてのアメリカ in 大阪」を開催します",
       "summary": "",
       "url": "https://www.mlit.go.jp/kankocho/news13_00012.html",
@@ -305,7 +315,7 @@
       "published": "2026-10-30",
       "image_url": null,
       "category": "統計・市場動向",
-      "topic_group": "19a2261cce"
+      "topic_group": "c9adffc521"
     },
     {
       "source": "観光庁",
@@ -318,24 +328,74 @@
       "topic_group": "19a2261cce"
     },
     {
-      "source": "観光庁",
-      "title": "「地方における高付加価値なインバウンド観光地づくり」事業 令和８年度 中間報告会を開催します",
-      "summary": "",
-      "url": "https://www.mlit.go.jp/kankocho/news04_00023.html",
-      "published": "2026-10-16",
-      "image_url": null,
-      "category": "地域・DMO",
-      "topic_group": "0fcbf41020"
+      "source": "Travel Voice",
+      "title": "日本のアウトバウンド政策は何を目指すべきか？ 「機会・能力・志向」から新たな政策目標を提言【コラム】",
+      "summary": "東京都立大学観光科学科の清水教授によるコラム。今回は、日本のアウトバウンドについて、単なる旅行者数増を目指すのではなく、学術的知見から導く新たな指標「国際移動能力（IMC）」の重要性を提言。",
+      "url": "https://www.travelvoice.jp/20261201-160938",
+      "published": "2026-12-01T08:12:59+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2025/06/938f3fba-24e9-4b4c-b770-7368202b7c68.jpg",
+      "category": "政策・制度",
+      "topic_group": "c1d7fb88ff"
     },
     {
-      "source": "観光庁",
-      "title": "宿泊旅行統計調査（2026年8月・第1次速報、2026年7月・第2次速報）",
-      "summary": "",
-      "url": "https://www.mlit.go.jp/kankocho/news02_00102.html",
-      "published": "2026-09-30",
+      "source": "Travel Voice",
+      "title": "パリの空港運営会社ADPが世界の富裕層に提供するサービスとは？ 専用VIPターミナルからセーヌ川の貸切クルーズまで",
+      "summary": "パリの3空港を統括・運営するADPグループは、同社が推進する空港サービスブランド「EXTIME（エクスタイム）」および市内観光周遊事業に関する説明会で、日本のラグジュアリー市場に期待を示した。",
+      "url": "https://www.travelvoice.jp/20261202-160740",
+      "published": "2026-12-01T01:50:07+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2021/12/750c2125-f2a1-4859-a72d-ef59b7ee8b76.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "00ac2dd27c"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "HIS、日本相撲協会と公式パートナー契約、観戦ツアーを販売、インバウンド向けには文化体験も",
+      "summary": "エイチ・アイ・エス（HIS）は、日本相撲協会とオフィシャルパートナー契約を締結。2027年一月場所を皮切りに、年6回ある本場所において特別な観戦ツアーを企画・販売。",
+      "url": "https://www.travelvoice.jp/20261201-160939",
+      "published": "2026-12-01T01:45:08+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/eba2d341-42c2-4c28-9ebf-690e868d4edf.jpg",
+      "category": "業界ニュース",
+      "topic_group": "75cf617f8e"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "温泉 × KAWAII（かわいい）で夜市を開催、道後温泉など3温泉地で巡回、文化庁「日本博」採択事業の第1弾",
+      "summary": "アソビJTBは、日本の「温泉文化」と世界で人気のポップカルチャー「KAWAII」を融合させた体験型イベント「ONSEN KAWAII 縁日／夜市」を西日本3カ所の温泉地で開催。",
+      "url": "https://www.travelvoice.jp/20261201-160940",
+      "published": "2026-12-01T01:40:07+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/25655cba-44cf-4ea3-9d43-149cdc06e0c2.jpg",
+      "category": "AI・デジタル",
+      "topic_group": "0e55bec302"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "SQUEEZE、品川にアパートメントホテル「Minn」を開業、米資産運用大手のファンドが取得、東京・大阪・京都で順次展開へ",
+      "summary": "SQUEEZE（スクイーズ）は、アパートメントホテル「Minn 品川 East」を2026年11月30日に開業。グループ・ファミリーでの滞在に対応する客室を備え、訪日旅行者の中長期滞在ニーズに応える。",
+      "url": "https://www.travelvoice.jp/20261201-160941",
+      "published": "2026-12-01T01:40:10+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/3c66e1ae-62bf-474e-a710-7e966db76639.jpg",
+      "category": "宿泊・施設",
+      "topic_group": "793389dc2a"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "宿泊施設のフロント業務負荷を大幅軽減、JTBの手荷物当日配送「LUGGAGE EXPRESS」とは？ 簡単ウェブ予約で「手ぶら観光」を支援（PR）",
+      "summary": "（PR）JTBが、東海道新幹線を活用した長距離手荷物配送サービスを開始。旅行者の手ぶら観光を実現し、宿泊施設のフロント業務負荷も軽減する同サービスの内容と今後の展望を聞いてきた。",
+      "url": "https://www.travelvoice.jp/20261130-160919",
+      "published": "2026-11-30T03:00:18+00:00",
       "image_url": null,
       "category": "統計・市場動向",
-      "topic_group": "19a2261cce"
+      "topic_group": "ab28b768e0"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "持続可能な観光の優良事例・世界100選2026、日本から17地域選出、廃線ウォークや民俗芸能の継承など地域課題に向き合う取り組み",
+      "summary": "持続可能な観光の国際認証団体「グリーンデスティネーションズ」は、「Green Destinations Top 100 Stories 2026」を選出。日本からは17地域が選ばれた。",
+      "url": "https://www.travelvoice.jp/20261130-160858",
+      "published": "2026-11-30T23:11:40+00:00",
+      "image_url": null,
+      "category": "地域・DMO",
+      "topic_group": "e43e41d87d"
     },
     {
       "source": "Travel Voice",
@@ -343,7 +403,7 @@
       "summary": "定番のバンコクとは一味違う、タイ東北部イサーン地方の教育旅行の可能性とは？ 大学教員らを招いて実施した視察旅行の成果を軸に、タイ国政府観光庁と日本アセアンセンターがセミナーで紹介。",
       "url": "https://www.travelvoice.jp/20261130-160706",
       "published": "2026-11-30T02:00:10+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/10/7786dc20-4549-454b-afa0-66819737dbe2.JPG",
+      "image_url": null,
       "category": "政策・制度",
       "topic_group": "0c4c4be89e"
     },
@@ -353,7 +413,7 @@
       "summary": "サウジアラビアの国際観光プラットフォーム「TOURISE（トゥーライズ）」は、「The Future Traveller」レポートを発表。観光のあり方を変えつつある3つの動きとしてAI、価値重視の旅、混雑回避を指摘。",
       "url": "https://www.travelvoice.jp/20261130-160909",
       "published": "2026-11-30T01:55:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2025/06/0058d94e-838b-4f15-afcb-9ee9d10aee63.jpg",
+      "image_url": null,
       "category": "地域・DMO",
       "topic_group": "2193158867"
     },
@@ -363,79 +423,19 @@
       "summary": "日本旅行コーポレートソリューションズ（NCS）が提供する出張管理システム「出張なび」は、ラクスのクラウド型経費精算システム「楽楽精算」とのデータ連携オプションの提供を開始。",
       "url": "https://www.travelvoice.jp/20261130-160935",
       "published": "2026-11-30T01:40:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2024/03/c5a215ec-0e9d-457d-a5d2-2fe62e1866b0.jpg",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "19277ee977"
     },
     {
-      "source": "Travel Voice",
-      "title": "在留外国人のクチコミを企業のインバウンド販促に活用、movとグローバル・デイリーが業務提携",
-      "summary": "movとグローバル・デイリーが業務提携。両社の強みとネットワークを生かし、インバウンドや在留外国人に向けた企業のマーケティングや情報発信の支援を強化。",
-      "url": "https://www.travelvoice.jp/20261130-160917",
-      "published": "2026-11-30T01:35:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/3ec9127f-0321-472c-9af0-81da00ce710c.png",
-      "category": "業界ニュース",
-      "topic_group": "01a5cf220c"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "アゼルバイジャンで日本人旅行者と現地の日本語学習者をつなぐ体験サービス、教育支援企業が開始、7つの体験プランを紹介",
-      "summary": "教育支援事業をおこなうTryTree社は、アゼルバイジャンを訪れる日本人旅行者と、日本語を話す現地パートナーをつなぐ体験予約プラットフォーム「Try! Azerbaijan Connect」を開始。",
-      "url": "https://www.travelvoice.jp/20261130-160837",
-      "published": "2026-11-30T01:30:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/8db54b0c-fdc0-49af-8724-7d1906ef6a4b.jpg",
-      "category": "AI・デジタル",
-      "topic_group": "18cf0cf3dc"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "外国青年を地域に迎える「JETプログラム」とは？ 約8万人の人的ネットワークを関係人口として考える【コラム】",
-      "summary": "日本観光振興協会理事長の最明仁氏によるコラム。今回は、JETプログラム（Japan Exchange and Teaching Programme）に着目。外国青年が地域社会と関係を築いてきた人的ネットワークを、地方誘客や関係人口などの観点から捉え直す。",
-      "url": "https://www.travelvoice.jp/20261127-160896",
-      "published": "2026-11-27T10:05:08+00:00",
-      "image_url": null,
-      "category": "地域・DMO",
-      "topic_group": "e7bbab8ded"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "購入決定プロセスや検索でのAI活用度、「旅行」が38%で最多、複雑になりがちな旅行商品の比較検討で依存 ―Criteo調査",
-      "summary": "Criteo（クリテオ）は、AI時代の消費者の選び方の変化について解説するとともに、日本におけるAI活用に関する最新の調査結果を明らかにした。マイケル・コマシンスキーCEOが語る消費者を惹きつけるカギとは。",
-      "url": "https://www.travelvoice.jp/20261127-160791",
-      "published": "2026-11-29T23:51:22+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/e7129be8-6ed9-4d6b-9918-e06705d8e84b.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "bfc6e965c2"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "宿泊・航空・ツアー成約率を上げる「6つの打ち手」とは？ 世界の旅行予約データと1万人調査から読み解く、最新の旅行動向レポート公開、ダウンロード無料（PR）",
-      "summary": "（PR）Criteoが「旅行トレンドレポート2026年秋・冬版」を公開。提携サイトの予約・購買データや旅行者調査から市場動向を分析し、観光事業者やDMOに需要獲得のヒントを提示する。",
-      "url": "https://www.travelvoice.jp/20261127-160881",
-      "published": "2026-11-30T00:39:13+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/51592d3c-7007-4fe3-9508-7ccd0bb6a502.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "1bc2494061"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "北東アジアのベスト航空会社にANA、JALは機内食とWi-Fiで2冠、スターフライヤーは機内サービス首位 ―APEX FTE EXPO 2026",
-      "summary": "APEXは、アジアおよび南太平洋地域における「2027年APEXベスト地域賞」を発表。北東アジアの総合ベスト航空会社はANA。JALは機内食と機内Wi-Fiで受賞。",
-      "url": "https://www.travelvoice.jp/20261127-160915",
-      "published": "2026-11-27T01:55:07+00:00",
-      "image_url": null,
-      "category": "航空・交通",
-      "topic_group": "b0e237dbec"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "グアム観光復活へ航空・ホテル・旅行など9社共同プロジェクト始動、「なぜグアム？」で10の魅力を発信",
-      "summary": "ケン・ホテル＆リゾートホールディングスは、グアム観光に関わる企業と連携し、日本からの観光需要の回復を目指す「なぜグアム？」プロジェクトを始動。8社が業界の垣根を超えて参画。",
-      "url": "https://www.travelvoice.jp/20261127-160934",
-      "published": "2026-11-27T09:49:24+00:00",
+      "source": "やまとごころ.jp",
+      "title": "2026年9月訪日宿泊10.7％減の1147万人泊、秋田66％増で全国首位",
+      "summary": "観光庁が発表した2026年9月の宿泊旅行統計（第二次速報）によると、外国人延べ宿泊者数は前年同月比10.7％減の1147万人泊となった。8月の12.0％減から減少幅は縮小したものの、2桁減が続いている。 三大都市圏では1…",
+      "url": "https://yamatogokoro.jp/inbound_data/61814/",
+      "published": "2026-11-30T23:00:12+00:00",
       "image_url": null,
       "category": "統計・市場動向",
-      "topic_group": "406467dcd7"
+      "topic_group": "a12a061b73"
     },
     {
       "source": "やまとごころ.jp",
@@ -548,14 +548,84 @@
       "topic_group": "8315e1f329"
     },
     {
-      "source": "やまとごころ.jp",
-      "title": "多様性と「感動地」 – ジャパントラベルアワードが示す、社会をよくする観光マネジメントのあり方【セミナーレポ】",
-      "summary": "観光は単なる集客や経済成長の手段ではなく、多様な人々を受け入れ、地域社会を変える力を持っている。本セッションでは、しいたけクリエイティブ代表でありジャパントラベルアワード共同創設者の本郷誠哉氏をゲストに迎え、「観光地から…",
-      "url": "https://yamatogokoro.jp/column/inbound-seminarreport/61639/",
-      "published": "2026-11-09T23:00:18+00:00",
-      "image_url": null,
+      "source": "時事ドットコム",
+      "title": "【独自】返礼品に航空券、鉄道乗車券可 「ふるさと住民」負担を軽減―政府・与党調整",
+      "summary": "",
+      "url": "https://www.jiji.com/jc/article?k=2026120100626&g=pol&m=rss",
+      "published": "2026-12-01T05:21:00+00:00",
+      "image_url": "https://www.jiji.com/news2/kiji_photos/202612/20261201ds64_o.jpg",
+      "category": "政策・制度",
+      "topic_group": "a32455baef"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "世界の国際旅行者数、2026年は過去最多の15億7,000万人の見通し 2032年には22億人へ",
+      "summary": "旅行業界向け見本市「ワールド・トラベル・マーケット（WTM）ロンドン」は11月3日、「WTM グローバル・トラベル・レポート2026」を発表しました。 同レポートは、オックスフォード・エコノミクス傘下のツーリズム・エコノミクスが185か国以上のデータをもとに作成した、世界の旅行動向と今後の見通しをま…",
+      "url": "https://honichi.com/news/2026/12/01/wtm-report2026/?utm_source=rss",
+      "published": "2026-12-01T02:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14910/main_AdobeStock_253877018.jpeg",
+      "category": "統計・市場動向",
+      "topic_group": "d349232ad7"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "JR東日本、営業収益が第2四半期として過去最高に 通期業績予想を上方修正（2027年3月期 第2四半期決算）",
+      "summary": "東日本旅客 鉄道 （以下、 JR 東日本）は10月30日、2027年3月期 第2四半期（中間期）の連結 決算 を発表しました。 運輸収入などの増加によって、営業収益は6期連続で増収かつ第2四半期として過去最高を記録しました。 インバウンド 収入においては、 鉄道 運輸収入を含むモビリティは計画を下回…",
+      "url": "https://honichi.com/news/2026/12/01/jr-east-202703-02/?utm_source=rss",
+      "published": "2026-12-01T01:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14909/main_AdobeStock_532612294_Editorial_Use_Only.jpeg",
+      "category": "航空・交通",
+      "topic_group": "21bfbed8e0"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "福岡から新幹線で「1時間ちょっと」 鹿児島県が、インバウンドに新幹線の片道運賃相当額を提供する理由",
+      "summary": "鹿児島県 は、旅行・ 体験 予約 アプリ 「 Klook （クルック）」と連携し、 博多 から鹿児島までの新幹線片道運賃相当額を 訪日客 に提供する「 インバウンド 誘客促進特別事業」を9月18日から開始しました。 旅マエ の魅力発信と新幹線利用にかかる交通費の支援によって 訪日客 を呼び込む試みと…",
+      "url": "https://honichi.com/news/2026/12/01/kagoshima_shinkansen/?utm_source=rss",
+      "published": "2026-12-01T00:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14894/main_26229.jpg",
+      "category": "航空・交通",
+      "topic_group": "7d9df7e56e"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "【今週の注目記事5選】観光庁、防災庁発足を契機に事前防災を推進／地方誘客に向け官民連携へ ほか",
+      "summary": "訪日ラボ編集部です。本シリーズでは、 この1週間に公開した記事の中から、 インバウンド 担当者が読んでおきたい注目の記事 を厳選してお届けします。 最新トレンドの把握や、 マーケティング 活動にぜひともご活用ください。 目次 今週の注目記事5選 1. 防災庁の緊急要請を観光関連団体へ周知 地方誘客に…",
+      "url": "https://honichi.com/news/2026/12/01/weekmatome_20261201/?utm_source=rss",
+      "published": "2026-11-30T23:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14906/main_72e8ce718cff78bce867efd78e2b0ea6.png",
       "category": "地域・DMO",
-      "topic_group": "9ee8dd9b88"
+      "topic_group": "7cc2598ab5"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "Google、Ask Mapsに新機能を追加 旅程作成や予約の検索が可能に",
+      "summary": "Google は11月16日、 Googleマップ の「Ask Maps」に新機能を追加しました。 新機能を使うことで、旅程の作成や予約可能な場所の検索、リストの検索が簡単に行えるとしています。 また、Ask Mapsはヨーロッパ30か国への提供拡大を開始し、これにより世界200以上の国・地域で利用…",
+      "url": "https://honichi.com/news/2026/12/01/askmaps-new/?utm_source=rss",
+      "published": "2026-11-30T22:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14908/main_AdobeStock_510286804_Editorial_Use_Only.jpeg",
+      "category": "地域・DMO",
+      "topic_group": "99f2595cd0"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "【速報】10月外国人宿泊数は1,627万人 9月は台湾・韓国が伸長【観光庁 宿泊旅行統計 2026年9月・10月】",
+      "summary": "観光庁 は11月30日、 宿泊旅行統計 調査（2026年9月・第2次速報、2026年10月・第1次速報）を公表しました。10月の 延べ宿泊者数 は5,684万人泊で、前年同月比4.8％減となりました。 外国人宿泊者数は前月から480万人増の1,627万人泊（前年同月比3.5％減）となっています。 ま…",
+      "url": "https://honichi.com/news/2026/11/30/syukuhaku202610/?utm_source=rss",
+      "published": "2026-11-30T05:36:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14914/main_syukuhaku202610_img.png",
+      "category": "統計・市場動向",
+      "topic_group": "e332f86ef3"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "訪日ラボ運営のmov、口コミコム プロダクト戦略アドバイザーに石川森生氏を迎え小売領域のさらなる支援強化へ",
+      "summary": "店舗向け集客一元化 プラットフォーム 「 口コミコム 」および業界最大級の インバウンド ビジネス メディア 「訪日ラボ」を運営する株式会社mov（本社： 東京都 渋谷区 、代表取締役：渡邊 誠、以下mov）は、2026年10月より石川森生氏をプロダクト戦略アドバイザーに迎えたことをお知らせいたしま…",
+      "url": "https://honichi.com/news/2026/11/30/advisor-ishikawa/?utm_source=rss",
+      "published": "2026-11-30T04:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14904/main_1000x650_honichilab.png",
+      "category": "AI・デジタル",
+      "topic_group": "391a665c89"
     },
     {
       "source": "訪日ラボ",
@@ -596,76 +666,6 @@
       "image_url": "https://static.honichi.com/uploads/entry/image/14902/main_bryan-heng-J8HzbBdqdV0-unsplash__1_.jpg",
       "category": "航空・交通",
       "topic_group": "e062e1e6ed"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "西鉄ホテルズ、アパートメントホテル事業へ参入 訪日客の中長期滞在ニーズに対応",
-      "summary": "株式会社西鉄 ホテル ズは11月6日に開催された新ブランド発表会にて、 アパートメント ホテル 事業への参入を表明し、新ブランド「Co AT T」の立ち上げを発表しました。 2029年に「東京・両国」「大阪・なんば」「 札幌 ・すすきの」での開業を予定しており、 インバウンド需要 の拡大に伴う多人数…",
-      "url": "https://honichi.com/news/2026/11/27/nishitetsu_coatt/?utm_source=rss",
-      "published": "2026-11-27T01:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14843/main_c0494be04e7a0691449d46f03a895788.png",
-      "category": "統計・市場動向",
-      "topic_group": "b7731bdfc9"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "中部国際空港、営業利益17.6％減で減収減益 韓国路線は過去最高便数に（2027年3月期 中間決算）",
-      "summary": "中部国際空港 株式会社は11月13日、2027年3月期の中間 決算 （2026年4～9月）を発表しました。 物価上昇や 人手不足 に伴う運営費の上昇、金利上昇の影響を受ける中、売上高・営業利益ともに前年同期を下回りました。 一方で、 韓国 ・ 台湾 ・ 東南アジア 路線は好調に推移し、とくに 韓国 …",
-      "url": "https://honichi.com/news/2026/11/27/chubu-airport-fy2027-q2/?utm_source=rss",
-      "published": "2026-11-27T00:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14898/main_alban-eua7s15PkZM-unsplash.jpg",
-      "category": "航空・交通",
-      "topic_group": "3bbd603fad"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "【11月4週 人気記事】2027年の注目旅行先、韓国で函館の検索数が前年比443％増に ほか｜インバウンドニュース週間アクセスTOP5",
-      "summary": "この1週間でアクセス数が多かった、 インバウンドニュース の ランキング を発表します！ 見逃している記事があれば、この機会にぜひご覧ください。 目次 週間アクセスランキング トップ5 1位. 2027年の注目旅行先、韓国で函館の検索数が前年比443％増に 2位. 三越伊勢丹、上期の営業利益・純利益…",
-      "url": "https://honichi.com/news/2026/11/27/accessranking_20261127/?utm_source=rss",
-      "published": "2026-11-26T23:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14899/main_47ea02b5ec3c74cdb94cefa8a4b8b07e.png",
-      "category": "統計・市場動向",
-      "topic_group": "2722957e82"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "訪日客の体験予約数、石川は約4.6倍・長野は約3倍に 全体の予約件数は87.3％増（JTB BÓKUN予約データ）",
-      "summary": "JTB がまとめた観光事業者向け予約・販売管理システム「 JTB BÓKUN」の予約データによると、2024年8月～2025年7月と2025年8月～2026年7月の比較では、予約件数が35万9,802件から67万3,866件へと87.3％増加しました。 また、予約料金総額は約58.1億円から約128…",
-      "url": "https://honichi.com/news/2026/11/27/jtb-bokun-experience-data-2026/?utm_source=rss",
-      "published": "2026-11-26T22:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14896/main_ikko-nishimura-orxRf0zkve8-unsplash.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "2606ce5293"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "日本、アルゼンチン・キプロスと航空当局間枠組みを締結 実運航やコードシェアでネットワークの充実に期待（国土交通省）",
-      "summary": "国土交通省 は11月17日、日本とアルゼンチン、および日本とキプロスの間でそれぞれ航空当局間枠組みを締結したと発表しました。 今回の枠組み設定により、両国と日本を結ぶ航空ネットワークの充実や、航空 サービス の利便性向上が期待されます。 関連記事： エア・アスタナが成田～アルマトイ線を開設 日本とカ…",
-      "url": "https://honichi.com/news/2026/11/26/mlit-argentina-cyprus-aviation-framework/?utm_source=rss",
-      "published": "2026-11-26T00:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14895/main_david-syphers-9V1c_ghub40-unsplash.jpg",
-      "category": "航空・交通",
-      "topic_group": "4bcccadde7"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "渋谷の観光支援施設shibuya-sanで多言語AI観光案内の実証開始 WhatsAppで24時間・50言語に対応（東急不動産・ikura）",
-      "summary": "トラベルテック企業のikuraは11月11日、東急不動産と連携し、 渋谷 フクラス1階の観光支援施設「shibuya-san tourist information & art center（以下、shibuya-san）」において、多言語 AI 観光案内 サービス 「Chat with shibu…",
-      "url": "https://honichi.com/news/2026/11/26/shibuya-san-ai-tourism-whatsapp/?utm_source=rss",
-      "published": "2026-11-25T23:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14891/main_daryan-shamkhali-FwnImRn57VA-unsplash.jpg",
-      "category": "AI・デジタル",
-      "topic_group": "49c9c2bdb9"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "訪日客の観光ルートに変化 南関東から大阪・京都へ向かう動きが増加（りそな総合研究所）",
-      "summary": "りそな総合研究所株式会社は、「 訪日客 の観光ルートをめぐる変化」と題した特集レポートを公表しました。 発表によると、コロナ後の観光ルートの変化により、 関西 が新たな強みを得ているとしています。 なお同レポートでは、 国土交通省 の「 訪日外国人 流動データ」をもとに、 インバウンド の移動状況を…",
-      "url": "https://honichi.com/news/2026/11/26/inbound-route/?utm_source=rss",
-      "published": "2026-11-25T22:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14893/main_AdobeStock_533410035.jpeg",
-      "category": "統計・市場動向",
-      "topic_group": "c53812dc27"
     }
   ]
 }
