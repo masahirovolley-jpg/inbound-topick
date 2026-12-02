@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T09:56:24.479298+00:00",
+  "updated_at": "2026-12-02T16:48:09.557807+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -32,7 +32,7 @@
       "title": "入札等公告情報を更新しました",
       "summary": "",
       "url": "https://www.jnto.go.jp/news/info/post_1.html",
-      "published": "2026-12-01T07:19:00+00:00",
+      "published": "2026-12-02T08:04:00+00:00",
       "image_url": "https://www.jnto.go.jp/assets/img/og.png",
       "category": "業界ニュース",
       "topic_group": "898dc392c8"
@@ -43,7 +43,7 @@
       "summary": "",
       "url": "https://www.jnto.go.jp/news/members/post_91.html",
       "published": "2026-12-01T02:20:06+00:00",
-      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "9d89ab2964"
     },
@@ -179,11 +179,31 @@
     },
     {
       "source": "観光庁",
+      "title": "第１回日比観光合同作業部会の開催 ～観光分野における協力の強化、促進及び発展に向けて～",
+      "summary": "",
+      "url": "https://www.mlit.go.jp/kankocho/news03_00034.html",
+      "published": "2026-12-02",
+      "image_url": null,
+      "category": "業界ニュース",
+      "topic_group": "e6220de971"
+    },
+    {
+      "source": "観光庁",
+      "title": "令和８年「コンベンションビューロー等機能高度化促進事業 第3回、第4回オンラインセミナー」参加者募集",
+      "summary": "",
+      "url": "https://www.mlit.go.jp/kankocho/topics09_00010.html",
+      "published": "2026-12-02",
+      "image_url": null,
+      "category": "業界ニュース",
+      "topic_group": "11d9018729"
+    },
+    {
+      "source": "観光庁",
       "title": "「スポーツ文化ツーリズムアワード2026」の受賞団体を発表します！",
       "summary": "",
       "url": "https://www.mlit.go.jp/kankocho/news05_00024.html",
       "published": "2026-12-01",
-      "image_url": "https://www.mlit.go.jp/kankocho/content/810004410.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "16c83b5f1b"
     },
@@ -259,26 +279,6 @@
     },
     {
       "source": "観光庁",
-      "title": "令和８年「コンベンションビューロー等機能高度化促進事業 第2回オンラインセミナー」参加者募集",
-      "summary": "",
-      "url": "https://www.mlit.go.jp/kankocho/topics09_00009.html",
-      "published": "2026-11-17",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "15cdc126d7"
-    },
-    {
-      "source": "観光庁",
-      "title": "世界遺産サミットを広島県広島市で開催します！",
-      "summary": "",
-      "url": "https://www.mlit.go.jp/kankocho/topics05_00047.html",
-      "published": "2026-11-17",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "8b0fd17e34"
-    },
-    {
-      "source": "観光庁",
       "title": "安心してアメリカへ旅行しよう！ 「ダイジョウブ！はじめてのアメリカ in 大阪」を開催します",
       "summary": "",
       "url": "https://www.mlit.go.jp/kankocho/news13_00012.html",
@@ -318,114 +318,114 @@
       "topic_group": "c9adffc521"
     },
     {
-      "source": "観光庁",
-      "title": "インバウンド消費動向調査2026年７-９月期（１次速報）の結果について",
-      "summary": "",
-      "url": "https://www.mlit.go.jp/kankocho/news02_00104.html",
-      "published": "2026-10-21",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "19a2261cce"
+      "source": "Travel Voice",
+      "title": "日本はなぜ旅行・観光開発指数で世界1位に返り咲いたのか？ 日本に「行く理由」の強さと、順位からは見えにくい地域の課題を聞いてきた",
+      "summary": "世界経済フォーラムの「旅行・観光開発指数（TTDI2026）」で世界1位に返り咲いた日本。高評価の背景にある観光資源の強さと、順位からは見えにくい地域の課題や具体策を、早稲田大学の池上重輔教授に聞いた。",
+      "url": "https://www.travelvoice.jp/20261202-160829",
+      "published": "2026-12-02T06:48:56+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2025/06/a5577618-1d38-477c-86b4-052903b43438.jpg",
+      "category": "地域・DMO",
+      "topic_group": "2008d9718b"
     },
     {
       "source": "Travel Voice",
-      "title": "日本のアウトバウンド政策は何を目指すべきか？ 「機会・能力・志向」から新たな政策目標を提言【コラム】",
+      "title": "世界の空港ランキング2026、羽田は3位を維持、シカゴは8位から2位に浮上、ドバイは中東情勢の影響で4位に後退",
+      "summary": "OAGが2026年の出発便の予定座席数で世界の空港をランキング。アトランタが首位を維持し、シカゴ・オヘアが前年の8位から2位に浮上した。羽田は5520万席で前年と同じ3位。総合4位のドバイは国際線で首位となった。",
+      "url": "https://www.travelvoice.jp/20261202-160950",
+      "published": "2026-12-02T01:55:07+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/01/717bb505-e235-4395-af8f-127c8abd33be.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "95872ebdf8"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "ジェット燃料高が航空会社の経営に追い打ち、運航停止や債務再編、スピリットなど米欧5社の動き",
+      "summary": "ロイター通信は、ジェット燃料の急騰で苦境に陥った航空会社についてリポート。2026年5月2日に運航を停止したスピリット航空や2026年11月27日に全便運航停止したノース・アトランティックなど。",
+      "url": "https://www.travelvoice.jp/20261202-160949",
+      "published": "2026-12-02T10:47:16+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/06/69606340-9669-4241-ae8a-0cbc61533cff.jpg",
+      "category": "航空・交通",
+      "topic_group": "74c066df03"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "中国、日本含む49カ国のビザ免除を2028年末まで延長、観光や商用で最長30日の滞在可能",
+      "summary": "中国外務省は、日本やフランス、カナダなど49カ国を対象とするビザ免除措置を2028年12月31日まで延長すると発表した。対象国の一般旅券所持者は、観光や商用、親族・友人訪問、交流訪問、乗り継ぎを目的に、ビザなしで最長30日間滞在できる。",
+      "url": "https://www.travelvoice.jp/20261202-160951",
+      "published": "2026-12-02T01:45:07+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2019/05/different_foreign_passports.jpg",
+      "category": "政策・制度",
+      "topic_group": "4f95d1134d"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "EU、パスポート情報を事前提出できる無料アプリの導入で暫定合意、日本人も利用可能、国境審査の待ち時間短縮へ",
+      "summary": "EU理事会と欧州議会の交渉担当者が、パスポート情報を渡航前に提出できる無料アプリの導入で暫定合意した。日本人を含むEU域外の旅行者も利用でき、出入国管理当局が一部の審査を事前に進める。アプリの利用は任意で、国境通過時は引き続きパスポート原本の携行が必要となる。",
+      "url": "https://www.travelvoice.jp/20261202-160952",
+      "published": "2026-12-02T01:40:07+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2019/06/airplane_in_cappuccino.jpg",
+      "category": "政策・制度",
+      "topic_group": "36279d28ad"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "ニューヨーク市、新観光キャンペーンを日本含む19市場で展開、NBA優勝やW杯の熱気を誘客につなげる",
+      "summary": "ニューヨーク市観光会議局は、新キャンペーン「The NYC Effect」を開始した。俳優アンソニー・ラモス氏を起用し、2027年6月まで世界19カ国で展開。市ならではの刺激的な体験と自己成長を訴求する。",
+      "url": "https://www.travelvoice.jp/20261202-160954",
+      "published": "2026-12-02T10:44:29+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2019/02/new-york-city-skyline.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "2ff613182b"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "台湾観光庁、観光地や鉄道駅100か所でデジタルスタンプラリー、抽選で台湾往復航空券など",
+      "summary": "台湾観光庁は、2027年5月23日まで「台湾100Ways スタンプラリー」開催。アプリを利用して100か所のスポットを巡り、抽選で宿泊券や観光列車チケットなどの賞品プレゼント。",
+      "url": "https://www.travelvoice.jp/20261202-160937",
+      "published": "2026-12-02T01:30:08+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/d3ba2ec3-b6a3-4dac-bf7a-acad0331bf38.png",
+      "category": "統計・市場動向",
+      "topic_group": "5ba26aa402"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "ドバイ観光の今を聞いた、旅行需要に回復の兆し、砂漠や山でのウェルネスを提案、観光PRでは住民の暮らしにも注目",
+      "summary": "ドバイ経済観光庁に、米国とイランの戦闘を経た現地の観光動向を聞いた。2026年10月の海外からの旅行者数は115万人と回復を見せている。現地での体験として、砂漠でのヨガや山岳エリアでの滞在、睡眠と回復に着目したホテルなどのウェルネスをアピール。",
+      "url": "https://www.travelvoice.jp/20261201-160942",
+      "published": "2026-12-02T03:06:56+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/39fd8297-33b5-4146-bea3-b40b0d311af0.jpeg",
+      "category": "統計・市場動向",
+      "topic_group": "4536129b96"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "日本人の海外旅行の回復策を学術研究から整理した、旅行者数に代わる「国際移動能力」とは？【コラム】",
       "summary": "東京都立大学観光科学科の清水教授によるコラム。今回は、日本のアウトバウンドについて、単なる旅行者数増を目指すのではなく、学術的知見から導く新たな指標「国際移動能力（IMC）」の重要性を提言。",
       "url": "https://www.travelvoice.jp/20261201-160938",
-      "published": "2026-12-01T08:12:59+00:00",
+      "published": "2026-12-02T00:20:47+00:00",
       "image_url": "https://www.travelvoice.jp/wp-content/uploads/2025/06/938f3fba-24e9-4b4c-b770-7368202b7c68.jpg",
-      "category": "政策・制度",
-      "topic_group": "c1d7fb88ff"
+      "category": "業界ニュース",
+      "topic_group": "35ebd78b7a"
     },
     {
       "source": "Travel Voice",
-      "title": "パリの空港運営会社ADPが世界の富裕層に提供するサービスとは？ 専用VIPターミナルからセーヌ川の貸切クルーズまで",
+      "title": "世界の富裕層向け空港のVIPサービスを聞いてきた、パリ空港では発着時に駐機場と専用ターミナル間を専用車で送迎、空港滞在価値を創出",
       "summary": "パリの3空港を統括・運営するADPグループは、同社が推進する空港サービスブランド「EXTIME（エクスタイム）」および市内観光周遊事業に関する説明会で、日本のラグジュアリー市場に期待を示した。",
       "url": "https://www.travelvoice.jp/20261202-160740",
-      "published": "2026-12-01T01:50:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2021/12/750c2125-f2a1-4859-a72d-ef59b7ee8b76.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "00ac2dd27c"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "HIS、日本相撲協会と公式パートナー契約、観戦ツアーを販売、インバウンド向けには文化体験も",
-      "summary": "エイチ・アイ・エス（HIS）は、日本相撲協会とオフィシャルパートナー契約を締結。2027年一月場所を皮切りに、年6回ある本場所において特別な観戦ツアーを企画・販売。",
-      "url": "https://www.travelvoice.jp/20261201-160939",
-      "published": "2026-12-01T01:45:08+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/eba2d341-42c2-4c28-9ebf-690e868d4edf.jpg",
-      "category": "業界ニュース",
-      "topic_group": "75cf617f8e"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "温泉 × KAWAII（かわいい）で夜市を開催、道後温泉など3温泉地で巡回、文化庁「日本博」採択事業の第1弾",
-      "summary": "アソビJTBは、日本の「温泉文化」と世界で人気のポップカルチャー「KAWAII」を融合させた体験型イベント「ONSEN KAWAII 縁日／夜市」を西日本3カ所の温泉地で開催。",
-      "url": "https://www.travelvoice.jp/20261201-160940",
-      "published": "2026-12-01T01:40:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/25655cba-44cf-4ea3-9d43-149cdc06e0c2.jpg",
-      "category": "AI・デジタル",
-      "topic_group": "0e55bec302"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "SQUEEZE、品川にアパートメントホテル「Minn」を開業、米資産運用大手のファンドが取得、東京・大阪・京都で順次展開へ",
-      "summary": "SQUEEZE（スクイーズ）は、アパートメントホテル「Minn 品川 East」を2026年11月30日に開業。グループ・ファミリーでの滞在に対応する客室を備え、訪日旅行者の中長期滞在ニーズに応える。",
-      "url": "https://www.travelvoice.jp/20261201-160941",
-      "published": "2026-12-01T01:40:10+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/3c66e1ae-62bf-474e-a710-7e966db76639.jpg",
-      "category": "宿泊・施設",
-      "topic_group": "793389dc2a"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "宿泊施設のフロント業務負荷を大幅軽減、JTBの手荷物当日配送「LUGGAGE EXPRESS」とは？ 簡単ウェブ予約で「手ぶら観光」を支援（PR）",
-      "summary": "（PR）JTBが、東海道新幹線を活用した長距離手荷物配送サービスを開始。旅行者の手ぶら観光を実現し、宿泊施設のフロント業務負荷も軽減する同サービスの内容と今後の展望を聞いてきた。",
-      "url": "https://www.travelvoice.jp/20261130-160919",
-      "published": "2026-11-30T03:00:18+00:00",
+      "published": "2026-12-02T00:20:11+00:00",
       "image_url": null,
       "category": "統計・市場動向",
-      "topic_group": "ab28b768e0"
+      "topic_group": "dd927f6758"
     },
     {
-      "source": "Travel Voice",
-      "title": "持続可能な観光の優良事例・世界100選2026、日本から17地域選出、廃線ウォークや民俗芸能の継承など地域課題に向き合う取り組み",
-      "summary": "持続可能な観光の国際認証団体「グリーンデスティネーションズ」は、「Green Destinations Top 100 Stories 2026」を選出。日本からは17地域が選ばれた。",
-      "url": "https://www.travelvoice.jp/20261130-160858",
-      "published": "2026-11-30T23:11:40+00:00",
-      "image_url": null,
-      "category": "地域・DMO",
-      "topic_group": "e43e41d87d"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "日本の大学生をタイ東北部へ、バンコクに集中する訪問先を広げる教育旅行、タイ国政府観光庁らが提案",
-      "summary": "定番のバンコクとは一味違う、タイ東北部イサーン地方の教育旅行の可能性とは？ 大学教員らを招いて実施した視察旅行の成果を軸に、タイ国政府観光庁と日本アセアンセンターがセミナーで紹介。",
-      "url": "https://www.travelvoice.jp/20261130-160706",
-      "published": "2026-11-30T02:00:10+00:00",
-      "image_url": null,
-      "category": "政策・制度",
-      "topic_group": "0c4c4be89e"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "海外レジャー旅行に手が届く世帯、2030年までに世界で1億5000万近く増加へ、旅行者の43%が混雑の激しい観光地を避ける意向 ―TOURISEがレポート発表",
-      "summary": "サウジアラビアの国際観光プラットフォーム「TOURISE（トゥーライズ）」は、「The Future Traveller」レポートを発表。観光のあり方を変えつつある3つの動きとしてAI、価値重視の旅、混雑回避を指摘。",
-      "url": "https://www.travelvoice.jp/20261130-160909",
-      "published": "2026-11-30T01:55:07+00:00",
-      "image_url": null,
-      "category": "地域・DMO",
-      "topic_group": "2193158867"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "日本旅行グループの「出張なび」、経費精算システム「楽楽精算」と連携へ、利用明細の自動取り込みで二重入力を削減",
-      "summary": "日本旅行コーポレートソリューションズ（NCS）が提供する出張管理システム「出張なび」は、ラクスのクラウド型経費精算システム「楽楽精算」とのデータ連携オプションの提供を開始。",
-      "url": "https://www.travelvoice.jp/20261130-160935",
-      "published": "2026-11-30T01:40:07+00:00",
+      "source": "やまとごころ.jp",
+      "title": "2027年の世界消費者トレンド5選、生成AIへの警戒と依存、メリハリ消費が鮮明にーユーロモニター調査",
+      "summary": "市場調査会社ユーロモニターインターナショナルは、2027年の世界の消費者動向を予測したレポート「Top Global Consumer Trends 2027」を発表した。物価上昇や先行きの不透明感が続くなか、消費者は信…",
+      "url": "https://yamatogokoro.jp/inbound_data/61721/",
+      "published": "2026-12-01T23:00:02+00:00",
       "image_url": null,
       "category": "統計・市場動向",
-      "topic_group": "19277ee977"
+      "topic_group": "f6ade67354"
     },
     {
       "source": "やまとごころ.jp",
@@ -538,24 +538,54 @@
       "topic_group": "20599bfdde"
     },
     {
-      "source": "やまとごころ.jp",
-      "title": "「旅行業界のアカデミー賞」2026年アジア部門、日本は7部門で受賞 関西・東京が観光地賞を獲得",
-      "summary": "旅行・観光業界の国際的な賞「ワールド・トラベル・アワーズ（World Travel Awards、WTA）」の2026年アジア部門の受賞結果が発表された。日本は観光地や宿泊施設、観光体験など計7部門で最優秀賞を獲得した。…",
-      "url": "https://yamatogokoro.jp/inbound_data/61538/",
-      "published": "2026-11-10T23:00:44+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "8315e1f329"
+      "source": "時事ドットコム",
+      "title": "そあいさん「若い人に夢を」 ノーベル賞授賞式へ出発―羽田空港",
+      "summary": "",
+      "url": "https://www.jiji.com/jc/article?k=2026120201110&g=soc&m=rss",
+      "published": "2026-12-02T13:33:00+00:00",
+      "image_url": "https://www.jiji.com/news2/kiji_photos/202612/20261202at94S_ogp.jpg",
+      "category": "航空・交通",
+      "topic_group": "5b42facb62"
     },
     {
-      "source": "時事ドットコム",
-      "title": "【独自】返礼品に航空券、鉄道乗車券可 「ふるさと住民」負担を軽減―政府・与党調整",
-      "summary": "",
-      "url": "https://www.jiji.com/jc/article?k=2026120100626&g=pol&m=rss",
-      "published": "2026-12-01T05:21:00+00:00",
-      "image_url": "https://www.jiji.com/news2/kiji_photos/202612/20261201ds64_o.jpg",
+      "source": "訪日ラボ",
+      "title": "京都・河原町に「ユニクロ京都」オープン 訪日客と地元客、双方に選ばれる店づくりとは",
+      "summary": "多くの 訪日外国人 が行き交う京都の中心地、河原町通り。株式会社ユニクロは11月6日、この地にグローバル旗艦店「ユニクロ京都」をオープンしました。 国内では5店舗目のグローバル旗艦店で、地域でより支持される店づくりと、 訪日客 への対応の両立に挑んでいます。 店舗開発が進む注目のエリアで、ユニクロ京…",
+      "url": "https://honichi.com/news/2026/12/02/uniqlo_kyoto_report/?utm_source=rss",
+      "published": "2026-12-02T01:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14907/main_DSC03473.JPG",
+      "category": "地域・DMO",
+      "topic_group": "4fcb4f6f07"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "LINEヤフー、訪日外国人向けオンライン免税ECを提供開始 台湾向けに先行運用",
+      "summary": "LINE ヤフーは11月19日、 訪日外国人 旅行者向けのオンライン 免税 EC サービス 「SAKURA Tax-free Online」の提供を開始したと発表しました。 販売するのは、「Yahoo!ショッピング」の出店ストアのうち、同 サービス に参加するストアの商品です。訪日前や旅行中にスマー…",
+      "url": "https://honichi.com/news/2026/12/02/lineyahoo-taxfree-ec/?utm_source=rss",
+      "published": "2026-12-02T00:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14913/main_hayley-lyla-vHu_G1vTwFs-unsplash.jpg",
       "category": "政策・制度",
-      "topic_group": "a32455baef"
+      "topic_group": "8c82af054c"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "しまむら、福岡・天神西通りに国内初の複合型店舗をオープン 新規顧客獲得・訪日客からの認知向上を図る",
+      "summary": "株式会社しまむらは、「しまむらFUKUOKA TENJIN」を12月2日、 福岡市 中央区 の天神西通りにオープンすると発表しました。 同店舗は、「しまむら」「カジュアル＆シューズアベイル」「ベビー・子供用品バースデイ」の3事業の商品を同一店舗内で取り扱う国内初の複合型店舗となります。 関連記事： …",
+      "url": "https://honichi.com/news/2026/12/02/shimamura-tenjin/?utm_source=rss",
+      "published": "2026-12-01T23:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14912/main_shimamura-tenjin_img.jpg",
+      "category": "業界ニュース",
+      "topic_group": "e3af83e9a4"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "ロイヤルHD、第3四半期累計期間の売上高・経常利益が過去最高 ホテル事業はインバウンドと国内観光需要で増収増益（2026年12月期 第3四半期決算）",
+      "summary": "外食事業や ホテル 事業などを展開するロイヤルホールディングス（以下、ロイヤルHD）は11月16日、2026年12月期 第3四半期 決算 を発表しました。 ホテル 事業が国内観光需要と インバウンド需要 を背景に増収増益となった中、売上高および経常利益は第3四半期累計期間（1月～9月）として過去最高…",
+      "url": "https://honichi.com/news/2026/12/02/royal-hd-202612-03/?utm_source=rss",
+      "published": "2026-12-01T22:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14911/main_maverick-frame--l1mdvHjaR4-unsplash.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "f0e1e22db9"
     },
     {
       "source": "訪日ラボ",
@@ -626,46 +656,6 @@
       "image_url": "https://static.honichi.com/uploads/entry/image/14904/main_1000x650_honichilab.png",
       "category": "AI・デジタル",
       "topic_group": "391a665c89"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "AIがおすすめする渋谷の焼肉店は？ ほか：インバウンド対策に役立つマーケティング資料まとめ（11月後半公開分）",
-      "summary": "訪日ラボでは、 インバウンドマーケティング に役立つ資料を公開しています。 この記事では、【2026年11月後半】に公開したおすすめ資料をご紹介します。ぜひ、日々の業務にお役立てください。 ※ 訪日ラボ会員 にご登録いただくと、レポートの全容を無料にてご覧いただけます。 目次 1. 【2026年11…",
-      "url": "https://honichi.com/news/2026/11/30/whitepapermatome_20261130/?utm_source=rss",
-      "published": "2026-11-30T01:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14905/main_8fc807c414b532023d2dc1c9c444f973.png",
-      "category": "AI・デジタル",
-      "topic_group": "eebb90c27a"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "防災庁の緊急要請を観光関連団体へ周知 地方誘客に向け官民連携へ【観光庁長官会見】 / 10月の訪日外客数は391万人 前年比0.4％増で単月過去最高に ほか：インバウンド情報まとめ【2026年11月後編】",
-      "summary": "訪日ラボを運営する株式会社movでは、 観光業界や インバウンド の動向をまとめたレポート【 インバウンド 情報まとめ】 を毎月発行しています。 この記事では、主に 11月後半の インバウンド 最新ニュース を厳選してお届けします。 最新情報の把握や マーケティング のヒントに、本レポートをぜひご活…",
-      "url": "https://honichi.com/news/2026/11/30/202611_inbound-2/?utm_source=rss",
-      "published": "2026-11-30T00:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14900/main_16ccd4ba9812394c28bb85e2521e9144.png",
-      "category": "統計・市場動向",
-      "topic_group": "6739baef9c"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "10月の百貨店免税売上、前年比22.0％増の約667億円で過去2番目の高水準 購買客数は過去最多を更新",
-      "summary": "日本 百貨店 協会は11月25日、10月の全国 百貨店 売上高概況と 免税 売上高・来店動向（速報）を公表しました。 同協会によると、2026年10月の 免税 売上高は約667億4,000万円（前年同月比22.0％増）で、8か月連続でプラスとなりました。 10月として過去最高を記録したほか、2014…",
-      "url": "https://honichi.com/news/2026/11/30/department_202610/?utm_source=rss",
-      "published": "2026-11-29T23:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14903/main_vitaly-gariev-ThfLY5z8IRw-unsplash.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "93a200949e"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "山梨県、富士トラムの基本計画素案を公表 往復運賃は1万円以内の見込み",
-      "summary": "山梨県 は11月18日、新たな交通システム「富士トラム」の導入に向けた「富士トラムネットワーク構想」（素案）および「富士トラム基本計画」（素案）を公表しました。 県内各地へ広げる交通網の全体像と、先行して整備する「 富士山 麓～五合目」区間の具体的な計画をまとめたものです。 関連記事： Uber J…",
-      "url": "https://honichi.com/news/2026/11/30/fuji-tram-plan-yamanashi/?utm_source=rss",
-      "published": "2026-11-29T22:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14902/main_bryan-heng-J8HzbBdqdV0-unsplash__1_.jpg",
-      "category": "航空・交通",
-      "topic_group": "e062e1e6ed"
     }
   ]
 }
