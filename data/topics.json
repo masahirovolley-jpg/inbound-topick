@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:59:46.120620+00:00",
+  "updated_at": "2026-12-04T10:39:55.606017+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -29,11 +29,41 @@
   "articles": [
     {
       "source": "JNTO",
+      "title": "令和８年度第２回海外経済セミナー「インバウンド誘致に役立つ自治体のInstagram運営～今日から使える！効果的な運営・投稿の実践ポイント～」を開催します！【一般財団法人自治体国際化協会】",
+      "summary": "",
+      "url": "https://www.jnto.go.jp/news/members/instagram.html",
+      "published": "2026-12-04T07:25:05+00:00",
+      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "category": "政策・制度",
+      "topic_group": "e22b59bc75"
+    },
+    {
+      "source": "JNTO",
+      "title": "カナダの旅行業界賞でJNTOが「Tourism Board of the Year - Asia/Pacific」を受賞！",
+      "summary": "※ 本リリースは国土交通記者会・交通運輸記者会に配布しております。 2026年 11 月 18 日（水）、カナダの旅行業界メディア『 Travel Market Report Canada』が主催する「 Canadian Travel Awards 2026 」において、日本政府観光局（ JNTO …",
+      "url": "https://www.jnto.go.jp/news/press/20261204.html",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image_url": "https://www.jnto.go.jp/news/20261204.jpg",
+      "category": "政策・制度",
+      "topic_group": "98cb205247"
+    },
+    {
+      "source": "JNTO",
+      "title": "JNTO 高付加価値旅行ガイド研修を受講する英語ガイドとの ネットワークイベントへの参加 DMC 等募集のお知らせ（締切：12/15）",
+      "summary": "",
+      "url": "https://www.jnto.go.jp/news/expo-seminar/jnto_dmc_1215.html",
+      "published": "2026-12-04T04:30:00+00:00",
+      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "category": "業界ニュース",
+      "topic_group": "8c5a258f13"
+    },
+    {
+      "source": "JNTO",
       "title": "入札等公告情報を更新しました",
       "summary": "",
       "url": "https://www.jnto.go.jp/news/info/post_1.html",
       "published": "2026-12-03T04:04:00+00:00",
-      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "898dc392c8"
     },
@@ -146,36 +176,6 @@
       "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "b9c5d55a2c"
-    },
-    {
-      "source": "JNTO",
-      "title": "TRAPOL、2027年度「ふるさと住民登録制度」本格化に向け、全国自治体へのコーディネーター派遣・伴走支援を開始【株式会社羅針盤】",
-      "summary": "",
-      "url": "https://www.jnto.go.jp/news/members/trapol2027.html",
-      "published": "2026-11-17T01:56:21+00:00",
-      "image_url": null,
-      "category": "政策・制度",
-      "topic_group": "abd7507f1e"
-    },
-    {
-      "source": "JNTO",
-      "title": "ベルギー最大規模のBtoCポップカルチャーイベント 「MADE IN ASIA SPRING 2027」の共同出展者 および「BtoBネットワーキングイベント」への参加者募集！(締切：12/4)",
-      "summary": "",
-      "url": "https://www.jnto.go.jp/news/expo-seminar/btoc_made_in_asia_spring_2027_btob124.html",
-      "published": "2026-11-16T04:30:00+00:00",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "1ef43d3cb4"
-    },
-    {
-      "source": "JNTO",
-      "title": "【12/16（水）開催】JNTOインバウンド研修会のご案内 第4回中部 名古屋会場・一部オンライン配信あり （締切：12/9（水））",
-      "summary": "",
-      "url": "https://www.jnto.go.jp/news/expo-seminar/1216jnto_4_129.html",
-      "published": "2026-11-16T04:30:00+00:00",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "19dc150036"
     },
     {
       "source": "観光庁",
@@ -319,11 +319,81 @@
     },
     {
       "source": "Travel Voice",
+      "title": "雪が少ない冬、山岳リゾートはどう集客する？ 米国のスキー旅行者を5タイプに分析、カギは柔軟な予約条件や屋内体験【外電】",
+      "summary": "米旅行メディアのフォーカスライトが、ウィンタースポーツ旅行者の最近の動向について調査。降雪の見通しが不安定でも山を目指す旅行者像や、ためらう旅行者を惹きつけるために必要なことについて考察した。",
+      "url": "https://www.travelvoice.jp/20261203-160757",
+      "published": "2026-12-04T09:00:19+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/10/765373fe-d842-498c-a400-4778e0a6890d.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "d75c8e20c7"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "観光庁、2027年度予算の方向性を提示、旅客税1800億円の使途ルールを整理、交通網強化と観光地域づくりを両輪に、複数年度の支援案も",
+      "summary": "観光庁が第58回観光分科会で、2027年度の国際観光旅客税の使途基準や新支援スキーム、地方消費拡大に向けた中長期課題を提示。委員とも議論を交わした。",
+      "url": "https://www.travelvoice.jp/20261204-160958",
+      "published": "2026-12-04T05:55:04+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/11/f22ba4b8-942a-434c-826e-ba755ab2d32c.jpg",
+      "category": "政策・制度",
+      "topic_group": "830f56f1a6"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "【自治体・DMO向け】基礎から学ぶ観光施策「KPIマネジメント」、実証自治体の事例も ―日本総研とJSOLが無料ウェビナー（PR）",
+      "summary": "（PR）観光施策の「やりっぱなし」からどう脱却するか。JSOL社と日本総研が自治体・DMO向けに、KPIマネジメントとPDCAを学ぶ無料オンラインセミナーを開催。データ地域や自治体職員による事例討論も。",
+      "url": "https://www.travelvoice.jp/20261204-160924",
+      "published": "2026-12-04T03:00:17+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/0d22459b-7664-4275-8868-97368e46def2.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "9ca9a12302"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "障害の有無にかかわらず移動の選択肢を広げる新プロジェクト始動、JTB・JALなど4社が連携",
+      "summary": "ヘラルボニーは、JTB、日鉄興和不動産、JALと共同で、障害の有無に関わらず誰もが行きたい場所へ向かえる社会を目指す「THE FIRST MOVE PROJECT」を始動。",
+      "url": "https://www.travelvoice.jp/20261204-160960",
+      "published": "2026-12-04T01:45:07+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/e1c22749-c8c0-41cc-bf2e-d302cab444e2.jpg",
+      "category": "業界ニュース",
+      "topic_group": "8cf6ee58dd"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "東京都、中高生向けに観光動画を配信、コンビニやカフェを題材に暮らしとのつながりで全4話",
+      "summary": "東京都および東京観光財団は、次世代を担う観光人材の育成を推進する事業の一環として、中学・高校生向けに全4本の動画シリーズ「東京都さんの『それ、観光ですよ！』」の配信を開始。",
+      "url": "https://www.travelvoice.jp/20261204-160947",
+      "published": "2026-12-04T01:40:07+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/c91f061e-54e7-445d-8106-c92fe1485508.jpg",
+      "category": "業界ニュース",
+      "topic_group": "bbddcd6de4"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "2027年新春講演会【1月8日】、漫画家・ヤマザキマリ氏が講演、受付開始（無料） ―主催・トラベル懇話会（PR）",
+      "summary": "（PR）トラベル懇話会は2027年1月8日、有楽町朝日ホールで第49回新春講演会を開催。「テルマエ・ロマエ」で知られる漫画家・文筆家・画家のヤマザキマリ氏が、世界各地での生活経験をもとに、旅がもたらす経験則をテーマに講演する。",
+      "url": "https://www.travelvoice.jp/20261204-160826",
+      "published": "2026-12-03T22:30:08+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/3732c1e4-0fd9-47e6-beec-b112acaa7c44.jpg",
+      "category": "業界ニュース",
+      "topic_group": "7015d62a1c"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "楽天トラベル、年末年始の予約動向を発表、インバウンドは1.3倍、人気上昇は秋田・青森・島根",
+      "summary": "楽天トラベルは、2026年12月26日～2027年1月3日を対象にした年末年始の予約動向を明らかに。訪日旅行者の予約泊数は前年同期比約1.3倍に。秋田県、青森県、島根県の人気が上昇。",
+      "url": "https://www.travelvoice.jp/20261204-160962",
+      "published": "2026-12-04T01:58:05+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/12/cb850cca-690a-49db-b060-7d7f6870cb12.jpg",
+      "category": "AI・デジタル",
+      "topic_group": "e565324f0f"
+    },
+    {
+      "source": "Travel Voice",
       "title": "年末年始の旅行者数は1.9%減の3889万人、国内は減少、海外は増加、平均費用は2000年以降で最高に ―JTB推計",
       "summary": "JTBは2026年末から2027年始の旅行者数を前年比1.9%減の3889万人、旅行消費額を1.9%増の2兆13億円と推計した。1人あたりの平均旅行予定費用は国内4万5000円、海外35万5000円で、ともに2000年以降で最高となる見通しだ。",
       "url": "https://www.travelvoice.jp/20261203-160957",
       "published": "2026-12-03T09:32:58+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/01/59baebd2-2eea-419c-b3f1-1833b7da3494.jpg",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "208b2266f8"
     },
@@ -333,7 +403,7 @@
       "summary": "電通は「ジャパンブランド調査2026」の結果を発表。日本への再訪意向は46.9%で断トツ首位に。特にアジア地域の海外旅行経験者で再訪意向が高い傾向に。",
       "url": "https://www.travelvoice.jp/20261203-160955",
       "published": "2026-12-03T01:55:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/03/b0adbaa0-ce20-46ee-997c-27b6e2e061b0.jpg",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "cec1b65eaa"
     },
@@ -343,79 +413,9 @@
       "summary": "（PR）ASEAN観光フォーラム「ATF 2027」が2027年1月18～22日、シンガポールで開催。第46回となる今回は、ASEAN設立60周年を記念し、商談イベント「TRAVEX 2027」も実施。ASEAN11カ国の観光商品やサービス、観光産業の最新動向を紹介。",
       "url": "https://www.travelvoice.jp/20261203-160920",
       "published": "2026-12-03T01:50:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/52feb895-4133-497d-9bfb-1e3abf4b4663.jpg",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "54917b41e4"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "旧「ホテル雅叙園東京」、ヒルトンの高級ブランド「LXR」として本格開業、宿泊客向けに館内アートツアーも",
-      "summary": "「雅叙園東京 LXRホテルズ&リゾーツ」が2026年12月3日にグランドオープン。日本国内では、2021年に開業した「ROKU KYOTO, LXR Hotels & Resorts」に続き、2軒目のLXR。",
-      "url": "https://www.travelvoice.jp/20261203-160961",
-      "published": "2026-12-03T12:27:02+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/28c191f5-dd12-486a-9bd0-431ea3e886c3.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "a65172aa8a"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "星野リゾート トマム、今冬の新サービスを続々展開、ゲレンデ直結の新拠点や医師常駐のクリニック、道民向け割引も",
-      "summary": "北海道の「星野リゾート トマム」にゲレンデ直結のサービス拠点「アドベンチャーベース」開設。ホテル内に医師が常駐する医療体制も整備。北海道民向け「雪離れ」対策も。",
-      "url": "https://www.travelvoice.jp/20261203-160944",
-      "published": "2026-12-03T12:40:48+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/c52b8990-a14b-4319-af44-82f313ac6f4d.jpg",
-      "category": "宿泊・施設",
-      "topic_group": "178d435ba5"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "JTB、米国の宇宙施設をめぐる企業向け視察プログラムを開発へ、宇宙港運営会社と連携",
-      "summary": "JTBは、スペースポート（宇宙港）オペレーターのASTRO GATE（アストロゲート）と、宇宙分野における連携・協力に関する基本合意書（MOU）を締結。",
-      "url": "https://www.travelvoice.jp/20261203-160948",
-      "published": "2026-12-03T01:35:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/e36f2f19-81f8-4bfd-a831-6a2f64e08d38.jpg",
-      "category": "業界ニュース",
-      "topic_group": "af0d0fe906"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "ジェット燃料高が航空会社の経営に追い打ち、運航停止や債務再編、スピリットなど米欧5社の動き",
-      "summary": "ロイター通信は、ジェット燃料の急騰で苦境に陥った航空会社についてリポート。2026年5月2日に運航を停止したスピリット航空や2026年11月27日に全便運航停止したノース・アトランティックなど。",
-      "url": "https://www.travelvoice.jp/20261202-160949",
-      "published": "2026-12-03T09:59:43+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/06/69606340-9669-4241-ae8a-0cbc61533cff.jpg",
-      "category": "航空・交通",
-      "topic_group": "74c066df03"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "世界の空港ランキング2026、羽田は3位を維持、シカゴは8位から2位に浮上、ドバイは中東情勢の影響で4位に後退",
-      "summary": "OAGが2026年の出発便の予定座席数で世界の空港をランキング。アトランタが首位を維持し、シカゴ・オヘアが前年の8位から2位に浮上した。羽田は5520万席で前年と同じ3位。総合4位のドバイは国際線で首位となった。",
-      "url": "https://www.travelvoice.jp/20261202-160950",
-      "published": "2026-12-03T03:14:27+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/01/717bb505-e235-4395-af8f-127c8abd33be.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "95872ebdf8"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "日本はなぜ旅行・観光開発指数で世界1位に返り咲いたのか？ 日本に「行く理由」の強さと、順位からは見えにくい地域の課題を聞いてきた",
-      "summary": "世界経済フォーラムの「旅行・観光開発指数（TTDI2026）」で世界1位に返り咲いた日本。高評価の背景にある観光資源の強さと、順位からは見えにくい地域の課題や具体策を、早稲田大学の池上重輔教授に聞いた。",
-      "url": "https://www.travelvoice.jp/20261202-160829",
-      "published": "2026-12-02T06:48:56+00:00",
-      "image_url": null,
-      "category": "地域・DMO",
-      "topic_group": "2008d9718b"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "中国、日本含む49カ国のビザ免除を2028年末まで延長、観光や商用で最長30日の滞在可能",
-      "summary": "中国外務省は、日本やフランス、カナダなど49カ国を対象とするビザ免除措置を2028年12月31日まで延長すると発表した。対象国の一般旅券所持者は、観光や商用、親族・友人訪問、交流訪問、乗り継ぎを目的に、ビザなしで最長30日間滞在できる。",
-      "url": "https://www.travelvoice.jp/20261202-160951",
-      "published": "2026-12-02T01:45:07+00:00",
-      "image_url": null,
-      "category": "政策・制度",
-      "topic_group": "4f95d1134d"
     },
     {
       "source": "やまとごころ.jp",
@@ -538,14 +538,34 @@
       "topic_group": "39c1d791e6"
     },
     {
-      "source": "時事ドットコム",
-      "title": "北朝鮮、党会議にらみ経済協力強化 都市開発、観光再開に弾み―正恩氏訪中",
-      "summary": "",
-      "url": "https://www.jiji.com/jc/article?k=2026120302512&g=int&m=rss",
-      "published": "2026-12-03T11:32:00+00:00",
-      "image_url": "https://www.jiji.com/news2/kiji_photos/202612/20261203at50S_o.jpg",
-      "category": "業界ニュース",
-      "topic_group": "6dfc9fed11"
+      "source": "訪日ラボ",
+      "title": "2027年の注目旅行先に仙台が選出 Booking. comが旅行動向予測を発表",
+      "summary": "世界最大級の宿泊予約 プラットフォーム 「 Booking.com （ブッキングドットコム）」は10月、2027年の旅行動向を予測する「Travel Predictions 2027」を発表しました。 調査は2026年7～8月に、日本を含む32か国・地域で、今後12～24か月以内に旅行を予定している…",
+      "url": "https://honichi.com/news/2026/12/04/bookingcom-travel2027/?utm_source=rss",
+      "published": "2026-12-04T00:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14920/main_AdobeStock_369961670.jpeg",
+      "category": "統計・市場動向",
+      "topic_group": "8cea34ea81"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "【12月1週 人気記事】鹿児島県が、インバウンドに新幹線の片道運賃相当額を提供する理由 ほか｜インバウンドニュース週間アクセスTOP5",
+      "summary": "この1週間でアクセス数が多かった、 インバウンドニュース の ランキング を発表します！ 見逃している記事があれば、この機会にぜひご覧ください。 目次 週間アクセスランキング トップ5 1位. 鹿児島県が、訪日客に新幹線の片道運賃相当額を提供する理由とは 2位. 訪日客の観光ルートに変化 南関東から…",
+      "url": "https://honichi.com/news/2026/12/04/accessranking_20261204/?utm_source=rss",
+      "published": "2026-12-03T23:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14919/main_f68ada803961649d1ad32cfe946aa07d.png",
+      "category": "統計・市場動向",
+      "topic_group": "b982eec5c3"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "主要観光地107か所の4割で訪日客が減少 台湾が6割超の地点で首位に（帝国データバンク調査）",
+      "summary": "株式会社帝国データバンクは11月19日、全国の主要観光地107か所を対象にした、 訪日客 の人流データ分析の結果を公表しました。 外国人滞在人口を前年同期と比較したところ、全体の約4割にあたる47か所で 訪日客 が減少しました。 とくに 中国 人観光客の減少が顕著で、国・地域別の滞在人口で 中国 が…",
+      "url": "https://honichi.com/news/2026/12/04/tdb-inbound-data-202611/?utm_source=rss",
+      "published": "2026-12-03T22:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14917/main_utakaha-3xiobJJdOEs-unsplash.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "62b3532916"
     },
     {
       "source": "訪日ラボ",
@@ -626,36 +646,6 @@
       "image_url": "https://static.honichi.com/uploads/entry/image/14911/main_maverick-frame--l1mdvHjaR4-unsplash.jpg",
       "category": "統計・市場動向",
       "topic_group": "f0e1e22db9"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "世界の国際旅行者数、2026年は過去最多の15億7,000万人の見通し 2032年には22億人へ",
-      "summary": "旅行業界向け見本市「ワールド・トラベル・マーケット（WTM）ロンドン」は11月3日、「WTM グローバル・トラベル・レポート2026」を発表しました。 同レポートは、オックスフォード・エコノミクス傘下のツーリズム・エコノミクスが185か国以上のデータをもとに作成した、世界の旅行動向と今後の見通しをま…",
-      "url": "https://honichi.com/news/2026/12/01/wtm-report2026/?utm_source=rss",
-      "published": "2026-12-01T02:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14910/main_AdobeStock_253877018.jpeg",
-      "category": "統計・市場動向",
-      "topic_group": "d349232ad7"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "JR東日本、営業収益が第2四半期として過去最高に 通期業績予想を上方修正（2027年3月期 第2四半期決算）",
-      "summary": "東日本旅客 鉄道 （以下、 JR 東日本）は10月30日、2027年3月期 第2四半期（中間期）の連結 決算 を発表しました。 運輸収入などの増加によって、営業収益は6期連続で増収かつ第2四半期として過去最高を記録しました。 インバウンド 収入においては、 鉄道 運輸収入を含むモビリティは計画を下回…",
-      "url": "https://honichi.com/news/2026/12/01/jr-east-202703-02/?utm_source=rss",
-      "published": "2026-12-01T01:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14909/main_AdobeStock_532612294_Editorial_Use_Only.jpeg",
-      "category": "航空・交通",
-      "topic_group": "21bfbed8e0"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "福岡から新幹線で「1時間ちょっと」 鹿児島県が、インバウンドに新幹線の片道運賃相当額を提供する理由",
-      "summary": "鹿児島県 は、旅行・ 体験 予約 アプリ 「 Klook （クルック）」と連携し、 博多 から鹿児島までの新幹線片道運賃相当額を 訪日客 に提供する「 インバウンド 誘客促進特別事業」を9月18日から開始しました。 旅マエ の魅力発信と新幹線利用にかかる交通費の支援によって 訪日客 を呼び込む試みと…",
-      "url": "https://honichi.com/news/2026/12/01/kagoshima_shinkansen/?utm_source=rss",
-      "published": "2026-12-01T00:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14894/main_26229.jpg",
-      "category": "航空・交通",
-      "topic_group": "7d9df7e56e"
     }
   ]
 }
