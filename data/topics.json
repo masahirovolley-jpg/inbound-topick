@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:55:11.736018+00:00",
+  "updated_at": "2026-12-06T02:21:07.776162+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -179,6 +179,16 @@
     },
     {
       "source": "観光庁",
+      "title": "「日米観光交流促進キャンペーン2026」プロモーション動画を制作しました！",
+      "summary": "",
+      "url": "https://www.mlit.go.jp/kankocho/topics13_00003.html",
+      "published": "2026-12-05",
+      "image_url": "https://www.mlit.go.jp/kankocho/content/810004410.png",
+      "category": "業界ニュース",
+      "topic_group": "f281d202c5"
+    },
+    {
+      "source": "観光庁",
       "title": "第１回日比観光合同作業部会の開催 ～観光分野における協力の強化、促進及び発展に向けて～",
       "summary": "",
       "url": "https://www.mlit.go.jp/kankocho/news03_00034.html",
@@ -266,16 +276,6 @@
       "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "19a2261cce"
-    },
-    {
-      "source": "観光庁",
-      "title": "手ぶら観光サービスの推進に向けた官民勉強会を開催します！ ～訪日外国人旅行者を含む観光客の旅行ルート分析について～",
-      "summary": "",
-      "url": "https://www.mlit.go.jp/kankocho/topics08_00046.html",
-      "published": "2026-11-18",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "7c0b1b7b9c"
     },
     {
       "source": "観光庁",
@@ -536,6 +536,16 @@
       "image_url": null,
       "category": "地域・DMO",
       "topic_group": "39c1d791e6"
+    },
+    {
+      "source": "時事ドットコム",
+      "title": "【独自】観光戦略に免税販売データ活用 来春にも自治体へ提供開始―観光庁",
+      "summary": "",
+      "url": "https://www.jiji.com/jc/article?k=2026120500361&g=eco",
+      "published": "2026-12-05T15:21:00+09:00",
+      "image_url": "https://www.jiji.com/news2/kiji_photos/202612/20261205ds42_o.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "99f6035315"
     },
     {
       "source": "訪日ラボ",
