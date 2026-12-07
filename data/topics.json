@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:21:07.776162+00:00",
+  "updated_at": "2026-12-07T02:33:51.280294+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -29,11 +29,21 @@
   "articles": [
     {
       "source": "JNTO",
+      "title": "入札等公告情報を更新しました",
+      "summary": "",
+      "url": "https://www.jnto.go.jp/news/info/post_1.html",
+      "published": "2026-12-07T00:27:00+00:00",
+      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "category": "業界ニュース",
+      "topic_group": "898dc392c8"
+    },
+    {
+      "source": "JNTO",
       "title": "令和８年度第２回海外経済セミナー「インバウンド誘致に役立つ自治体のInstagram運営～今日から使える！効果的な運営・投稿の実践ポイント～」を開催します！【一般財団法人自治体国際化協会】",
       "summary": "",
       "url": "https://www.jnto.go.jp/news/members/instagram.html",
       "published": "2026-12-04T07:25:05+00:00",
-      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "image_url": null,
       "category": "政策・制度",
       "topic_group": "e22b59bc75"
     },
@@ -53,19 +63,9 @@
       "summary": "",
       "url": "https://www.jnto.go.jp/news/expo-seminar/jnto_dmc_1215.html",
       "published": "2026-12-04T04:30:00+00:00",
-      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
-      "category": "業界ニュース",
-      "topic_group": "8c5a258f13"
-    },
-    {
-      "source": "JNTO",
-      "title": "入札等公告情報を更新しました",
-      "summary": "",
-      "url": "https://www.jnto.go.jp/news/info/post_1.html",
-      "published": "2026-12-03T04:04:00+00:00",
       "image_url": null,
       "category": "業界ニュース",
-      "topic_group": "898dc392c8"
+      "topic_group": "8c5a258f13"
     },
     {
       "source": "JNTO",
@@ -179,11 +179,21 @@
     },
     {
       "source": "観光庁",
+      "title": "ウェビナー「稼働率・顧客満足度を上げる！経営戦略としてのユニバーサルデザイン」を開催します！",
+      "summary": "",
+      "url": "https://www.mlit.go.jp/kankocho/topics06_00069.html",
+      "published": "2026-12-07",
+      "image_url": "https://www.mlit.go.jp/kankocho/content/810004410.png",
+      "category": "業界ニュース",
+      "topic_group": "d9f1171f7e"
+    },
+    {
+      "source": "観光庁",
       "title": "「日米観光交流促進キャンペーン2026」プロモーション動画を制作しました！",
       "summary": "",
       "url": "https://www.mlit.go.jp/kankocho/topics13_00003.html",
       "published": "2026-12-05",
-      "image_url": "https://www.mlit.go.jp/kankocho/content/810004410.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "f281d202c5"
     },
@@ -319,33 +329,73 @@
     },
     {
       "source": "Travel Voice",
-      "title": "観光庁、2027年度予算の方向性を提示、旅客税1800億円の使途ルールを整理、交通網強化と観光地域づくりを両輪に、複数年度の支援案も",
-      "summary": "観光庁が第58回観光分科会で、2027年度の国際観光旅客税の使途基準や新支援スキーム、地方消費拡大に向けた中長期課題を提示。委員とも議論を交わした。",
-      "url": "https://www.travelvoice.jp/20261204-160958",
-      "published": "2026-12-04T12:10:30+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/11/f22ba4b8-942a-434c-826e-ba755ab2d32c.jpg",
-      "category": "政策・制度",
-      "topic_group": "830f56f1a6"
+      "title": "成田からカザフスタンへ直行便、エアアスタナが中央アジアへの日本人送客に意欲、JALとコードシェアも",
+      "summary": "カザフスタンの最大手航空会社エアアスタナは2026年12月1日に成田／アルマティ線に週2便で新規就航。成田発初便の搭乗率は93%に。",
+      "url": "https://www.travelvoice.jp/20261203-160946",
+      "published": "2026-12-07T01:55:06+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/c7aa2ff2-4f15-41d9-84b6-8133ad3d49da.jpg",
+      "category": "航空・交通",
+      "topic_group": "bfe7c23bc2"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "沿岸・島しょの観光開発をどう持続可能にするか？ 太平洋アジア観光協会が4つの観光地タイプから15事例を分析、住民の意思決定への参画を提言",
+      "summary": "太平洋アジア観光協会（PATA）は、「持続可能性への道筋 ― 沿岸観光地のためのガイド」と題したレポートを発表。15件の実例から観光地が取るべきアプローチを提示。",
+      "url": "https://www.travelvoice.jp/20261202-160905",
+      "published": "2026-12-07T01:45:07+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/556be241-24d6-457d-9c92-3a191218588e.jpg",
+      "category": "地域・DMO",
+      "topic_group": "68eb5228d3"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "世界のスキー・アワード2026、岩手県・安比高原が日本のスキーリゾート・ホテル両部門でダブル受賞",
+      "summary": "「ワールド・スキー・アワード2026」で、岩手県の安比高原スキー場が「日本のベスト・スキー・リゾート」、ANAインターコンチネンタル安比高原リゾートが「日本のベスト・スキー・ホテル」を受賞。",
+      "url": "https://www.travelvoice.jp/20261207-160859",
+      "published": "2026-12-07T01:35:06+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/5b92804d-95f5-4608-99bf-c7e6ec048e4c.jpeg",
+      "category": "宿泊・施設",
+      "topic_group": "8dc47a173b"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "長野・白馬のスキー場で夜のゲレンデ雪遊び、ライトアップや昼のレジャーでファミリーや観光客も楽しめる滞在型リゾートに",
+      "summary": "長野県の白馬コルチナスキー場が2026年12月から、「ナイトパーク」開始。ライトアップしたゲレンデでの雪遊び、クイズラリー、昼夜セットプランなどで滞在型リゾートの魅力向上。",
+      "url": "https://www.travelvoice.jp/20261207-160913",
+      "published": "2026-12-07T01:30:08+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/b44f5e8a-14cb-4be3-b1df-c848d8584325.jpg",
+      "category": "業界ニュース",
+      "topic_group": "5f64df1e7f"
     },
     {
       "source": "Travel Voice",
       "title": "雪が少ない冬、山岳リゾートはどう集客する？ 米国のスキー旅行者を5タイプに分析、カギは柔軟な予約条件や屋内体験【外電】",
       "summary": "米旅行メディアのフォーカスライトが、ウィンタースポーツ旅行者の最近の動向について調査。降雪の見通しが不安定でも山を目指す旅行者像や、ためらう旅行者を惹きつけるために必要なことについて考察した。",
       "url": "https://www.travelvoice.jp/20261203-160757",
-      "published": "2026-12-04T09:00:19+00:00",
+      "published": "2026-12-07T01:01:21+00:00",
       "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/10/765373fe-d842-498c-a400-4778e0a6890d.jpg",
       "category": "統計・市場動向",
       "topic_group": "d75c8e20c7"
     },
     {
       "source": "Travel Voice",
-      "title": "アドベンチャー、韓国OTAとインドのBtoB旅行会社を子会社化、韓国で訪日商品の販路拡大、海外ホテルの品ぞろえも強化",
+      "title": "観光庁、2027年度予算1900億円の方向性を提示、2本柱は「観光地域づくり」と「交通網」の強化、2028年度以降はミスマッチ解消へ",
+      "summary": "観光庁が第58回観光分科会で、2027年度の国際観光旅客税の使途基準や新支援スキーム、地方消費拡大に向けた中長期課題を提示。委員とも議論を交わした。",
+      "url": "https://www.travelvoice.jp/20261204-160958",
+      "published": "2026-12-07T00:25:25+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/11/f22ba4b8-942a-434c-826e-ba755ab2d32c.jpg",
+      "category": "政策・制度",
+      "topic_group": "696da15a60"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "アドベンチャー社、韓国およびインドの旅行会社を買収、韓国は訪日の販路拡大、インドは同社の海外ホテル15万軒在庫を活用",
       "summary": "アドベンチャーは、韓国のOTAとインドのB2B旅行卸企業の株式取得を決定した。連結取扱規模は約1,800億円へと拡大し、アジア、中東、北米における流通網の強化とグローバル展開の加速を目指す。",
       "url": "https://www.travelvoice.jp/20261204-160964",
-      "published": "2026-12-04T12:26:09+00:00",
+      "published": "2026-12-07T00:08:49+00:00",
       "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/08/7c2ae18c-8ced-4640-9cc0-e25c5d176c2b.jpg",
       "category": "宿泊・施設",
-      "topic_group": "d83fcb3e14"
+      "topic_group": "bb6416543d"
     },
     {
       "source": "Travel Voice",
@@ -353,7 +403,7 @@
       "summary": "（PR）観光施策の「やりっぱなし」からどう脱却するか。JSOL社と日本総研が自治体・DMO向けに、KPIマネジメントとPDCAを学ぶ無料オンラインセミナーを開催。データ地域や自治体職員による事例討論も。",
       "url": "https://www.travelvoice.jp/20261204-160924",
       "published": "2026-12-04T03:00:17+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/0d22459b-7664-4275-8868-97368e46def2.jpg",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "9ca9a12302"
     },
@@ -363,7 +413,7 @@
       "summary": "ヘラルボニーは、JTB、日鉄興和不動産、JALと共同で、障害の有無に関わらず誰もが行きたい場所へ向かえる社会を目指す「THE FIRST MOVE PROJECT」を始動。",
       "url": "https://www.travelvoice.jp/20261204-160960",
       "published": "2026-12-04T01:45:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/e1c22749-c8c0-41cc-bf2e-d302cab444e2.jpg",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "8cf6ee58dd"
     },
@@ -373,49 +423,19 @@
       "summary": "東京都および東京観光財団は、次世代を担う観光人材の育成を推進する事業の一環として、中学・高校生向けに全4本の動画シリーズ「東京都さんの『それ、観光ですよ！』」の配信を開始。",
       "url": "https://www.travelvoice.jp/20261204-160947",
       "published": "2026-12-04T01:40:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/c91f061e-54e7-445d-8106-c92fe1485508.jpg",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "bbddcd6de4"
     },
     {
-      "source": "Travel Voice",
-      "title": "2027年新春講演会【1月8日】、漫画家・ヤマザキマリ氏が講演、受付開始（無料） ―主催・トラベル懇話会（PR）",
-      "summary": "（PR）トラベル懇話会は2027年1月8日、有楽町朝日ホールで第49回新春講演会を開催。「テルマエ・ロマエ」で知られる漫画家・文筆家・画家のヤマザキマリ氏が、世界各地での生活経験をもとに、旅がもたらす経験則をテーマに講演する。",
-      "url": "https://www.travelvoice.jp/20261204-160826",
-      "published": "2026-12-03T22:30:08+00:00",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "7015d62a1c"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "楽天トラベル、年末年始の予約動向を発表、インバウンドは1.3倍、人気上昇は秋田・青森・島根",
-      "summary": "楽天トラベルは、2026年12月26日～2027年1月3日を対象にした年末年始の予約動向を明らかに。訪日旅行者の予約泊数は前年同期比約1.3倍に。秋田県、青森県、島根県の人気が上昇。",
-      "url": "https://www.travelvoice.jp/20261204-160962",
-      "published": "2026-12-04T01:58:05+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/12/cb850cca-690a-49db-b060-7d7f6870cb12.jpg",
-      "category": "AI・デジタル",
-      "topic_group": "e565324f0f"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "年末年始の旅行者数は1.9%減の3889万人、国内は減少、海外は増加、平均費用は2000年以降で最高に ―JTB推計",
-      "summary": "JTBは2026年末から2027年始の旅行者数を前年比1.9%減の3889万人、旅行消費額を1.9%増の2兆13億円と推計した。1人あたりの平均旅行予定費用は国内4万5000円、海外35万5000円で、ともに2000年以降で最高となる見通しだ。",
-      "url": "https://www.travelvoice.jp/20261203-160957",
-      "published": "2026-12-03T09:32:58+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "208b2266f8"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "訪日旅行で生成AIを使った人の84%が予定外の訪問先を追加、地方誘客の鍵は「移動案内」と「周遊商品」 ―電通・ジャパンブランド調査2026",
-      "summary": "電通は「ジャパンブランド調査2026」の結果を発表。日本への再訪意向は46.9%で断トツ首位に。特にアジア地域の海外旅行経験者で再訪意向が高い傾向に。",
-      "url": "https://www.travelvoice.jp/20261203-160955",
-      "published": "2026-12-03T01:55:07+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "cec1b65eaa"
+      "source": "やまとごころ.jp",
+      "title": "食の多様性にどう対応する？ 倉敷市のMICE誘致に学ぶ「小さく始める」地域づくり",
+      "summary": "訪日外国人旅行者の増加に伴い、多様な食習慣や文化的慣習への対応は、観光地にとって欠かせないものとなってきました。個人旅行者だけでなく、国際会議やインセンティブ（報奨）旅行など、さまざまな国や地域から人々が集まるMICEの…",
+      "url": "https://yamatogokoro.jp/inbound_interview/61852/",
+      "published": "2026-12-07T01:00:30+00:00",
+      "image_url": "https://yamatogokoro.jp/inbound/wp-content/uploads/2026/12/kurashiki_thumb.jpg",
+      "category": "地域・DMO",
+      "topic_group": "9b6990b062"
     },
     {
       "source": "やまとごころ.jp",
@@ -528,24 +548,44 @@
       "topic_group": "8f967fe657"
     },
     {
-      "source": "やまとごころ.jp",
-      "title": "高付加価値旅行とは？ 旅行者が求める価値や注目される理由、地域の事例を紹介",
-      "summary": "訪日外国人旅行者の消費拡大や地方誘客の観点から、注目が高まる「高付加価値旅行」。豪華さだけでなく、地域ならではの文化や自然、特別な体験に価値を見出す旅行スタイルで、各地でその実現に向けた取り組みが進んでいます。 この記事…",
-      "url": "https://yamatogokoro.jp/column/kaisetsu/61665/",
-      "published": "2026-11-15T23:00:10+00:00",
-      "image_url": null,
-      "category": "地域・DMO",
-      "topic_group": "39c1d791e6"
-    },
-    {
       "source": "時事ドットコム",
       "title": "【独自】観光戦略に免税販売データ活用 来春にも自治体へ提供開始―観光庁",
       "summary": "",
       "url": "https://www.jiji.com/jc/article?k=2026120500361&g=eco",
       "published": "2026-12-05T15:21:00+09:00",
-      "image_url": "https://www.jiji.com/news2/kiji_photos/202612/20261205ds42_o.jpg",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "99f6035315"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "書道、ユネスコ無形文化遺産に登録決定 国内24件目",
+      "summary": "文化庁は12月1日、日本の「書道」について、ユネスコ無形 文化遺産 への登録が決まったと発表しました。 日本の登録は、2024年の「伝統的酒造り」に続き24件目です。 関連記事： 「伝統的酒造り」無形文化遺産に登録 インバウンド人気の高まりにも期待 目次 2024年の提案と2025年の再提案を経て登…",
+      "url": "https://honichi.com/news/2026/12/07/shodo-unesco-heritage/?utm_source=rss",
+      "published": "2026-12-07T00:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14923/main_alexander-schimmeck-H8wdFaEk3TQ-unsplash.jpg",
+      "category": "業界ニュース",
+      "topic_group": "52e516ea58"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "【2027年版】中国の祝日・連休カレンダーとインバウンド動向",
+      "summary": "中国 は、 インバウンド市場 において重要な国・地域の一つです。 中国 市場に向けて プロモーション を実施するためには、祝日や連休、訪日のピーク時期など、訪日需要が高まる タイ ミングを把握しておくことが重要です。 本記事では、2027年の 中国 の祝日・連休をまとめて紹介し、最新の訪日動向につい…",
+      "url": "https://honichi.com/news/2026/12/07/2027chinaholiday/?utm_source=rss",
+      "published": "2026-12-06T23:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14918/main_445461132972d76577826db604aa60f8.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "e849042922"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "成田国際空港、2026年度中間決算で6期連続の増収 外国人旅客数は上期歴代2位",
+      "summary": "成田国際空港株式会社は11月26日、2027年3月期（2026年度）中間連結 決算 を発表しました。 堅調な航空旅客需要や 円安 などを背景に、営業収益は6期連続の増収となり、上期としては民営化以降の最高値を更新しました。 また、営業利益と中間純利益も前年同期を上回り、増収増益となりました。 関連記…",
+      "url": "https://honichi.com/news/2026/12/07/narita-fy2026-interim-results/?utm_source=rss",
+      "published": "2026-12-06T22:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14922/main_michael-pointner-Dxci7b5i11s-unsplash.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "600d5bf536"
     },
     {
       "source": "訪日ラボ",
@@ -626,36 +666,6 @@
       "image_url": "https://static.honichi.com/uploads/entry/image/14907/main_DSC03473.JPG",
       "category": "地域・DMO",
       "topic_group": "4fcb4f6f07"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "LINEヤフー、訪日外国人向けオンライン免税ECを提供開始 台湾向けに先行運用",
-      "summary": "LINE ヤフーは11月19日、 訪日外国人 旅行者向けのオンライン 免税 EC サービス 「SAKURA Tax-free Online」の提供を開始したと発表しました。 販売するのは、「Yahoo!ショッピング」の出店ストアのうち、同 サービス に参加するストアの商品です。訪日前や旅行中にスマー…",
-      "url": "https://honichi.com/news/2026/12/02/lineyahoo-taxfree-ec/?utm_source=rss",
-      "published": "2026-12-02T00:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14913/main_hayley-lyla-vHu_G1vTwFs-unsplash.jpg",
-      "category": "政策・制度",
-      "topic_group": "8c82af054c"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "しまむら、福岡・天神西通りに国内初の複合型店舗をオープン 新規顧客獲得・訪日客からの認知向上を図る",
-      "summary": "株式会社しまむらは、「しまむらFUKUOKA TENJIN」を12月2日、 福岡市 中央区 の天神西通りにオープンすると発表しました。 同店舗は、「しまむら」「カジュアル＆シューズアベイル」「ベビー・子供用品バースデイ」の3事業の商品を同一店舗内で取り扱う国内初の複合型店舗となります。 関連記事： …",
-      "url": "https://honichi.com/news/2026/12/02/shimamura-tenjin/?utm_source=rss",
-      "published": "2026-12-01T23:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14912/main_shimamura-tenjin_img.jpg",
-      "category": "業界ニュース",
-      "topic_group": "e3af83e9a4"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "ロイヤルHD、第3四半期累計期間の売上高・経常利益が過去最高 ホテル事業はインバウンドと国内観光需要で増収増益（2026年12月期 第3四半期決算）",
-      "summary": "外食事業や ホテル 事業などを展開するロイヤルホールディングス（以下、ロイヤルHD）は11月16日、2026年12月期 第3四半期 決算 を発表しました。 ホテル 事業が国内観光需要と インバウンド需要 を背景に増収増益となった中、売上高および経常利益は第3四半期累計期間（1月～9月）として過去最高…",
-      "url": "https://honichi.com/news/2026/12/02/royal-hd-202612-03/?utm_source=rss",
-      "published": "2026-12-01T22:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14911/main_maverick-frame--l1mdvHjaR4-unsplash.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "f0e1e22db9"
     }
   ]
 }
