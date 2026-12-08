@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:33:51.280294+00:00",
+  "updated_at": "2026-12-08T07:07:15.007176+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -29,13 +29,33 @@
   "articles": [
     {
       "source": "JNTO",
+      "title": "２０２７年国際園芸博覧会プロモーション動画を公開！",
+      "summary": "※ 本リリースは国土交通記者会・交通運輸記者会に配布しております。 日本政府観光局（ JNTO ）は、 2026 年 12 月 2 日（水）に２０２７年国際園芸博覧会特設ウェブページ（以下、特設ウェブページ）にてプロモーション動画を公開しました。 12月 9 日（水）に開幕 100 日前を迎える２０…",
+      "url": "https://www.jnto.go.jp/news/press/20261208.html",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image_url": "https://www.jnto.go.jp/news/20261208.jpg",
+      "category": "政策・制度",
+      "topic_group": "3f58a7e243"
+    },
+    {
+      "source": "JNTO",
       "title": "入札等公告情報を更新しました",
       "summary": "",
       "url": "https://www.jnto.go.jp/news/info/post_1.html",
-      "published": "2026-12-07T00:27:00+00:00",
+      "published": "2026-12-08T01:40:00+00:00",
       "image_url": "https://www.jnto.go.jp/assets/img/og.png",
       "category": "業界ニュース",
       "topic_group": "898dc392c8"
+    },
+    {
+      "source": "JNTO",
+      "title": "オープンカウンター方式による調達情報を更新しました",
+      "summary": "",
+      "url": "https://www.jnto.go.jp/news/info/post_53.html",
+      "published": "2026-12-07T05:45:00+00:00",
+      "image_url": null,
+      "category": "業界ニュース",
+      "topic_group": "3a53b300f5"
     },
     {
       "source": "JNTO",
@@ -129,16 +149,6 @@
     },
     {
       "source": "JNTO",
-      "title": "オープンカウンター方式による調達情報を更新しました",
-      "summary": "",
-      "url": "https://www.jnto.go.jp/news/info/post_53.html",
-      "published": "2026-11-27T00:38:00+00:00",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "3a53b300f5"
-    },
-    {
-      "source": "JNTO",
       "title": "「食べログ」多言語版、「JTB BÓKUN」と連携し、食体験アクティビティの販売を開始【株式会社カカクコム】",
       "summary": "",
       "url": "https://www.jnto.go.jp/news/members/jtb_bokun.html",
@@ -168,22 +178,12 @@
       "topic_group": "5a9bdfc37d"
     },
     {
-      "source": "JNTO",
-      "title": "訪日外客数（2026年10月推計値）",
-      "summary": "※ 本リリースは国土交通記者会・交通運輸記者会に配布しております。 10月の訪⽇外客数は3,912,500人で、前年同月比0.4%増となり単月として過去最高を記録した。また、20市場で10月として過去最高を記録し、そのうち5市場で単月として過去最高を更新した。 10月は紅葉シーズンの始まりを迎え、桜…",
-      "url": "https://www.jnto.go.jp/news/press/20261118_monthly.html",
-      "published": "2026-11-18T07:15:00+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "b9c5d55a2c"
-    },
-    {
       "source": "観光庁",
       "title": "ウェビナー「稼働率・顧客満足度を上げる！経営戦略としてのユニバーサルデザイン」を開催します！",
       "summary": "",
       "url": "https://www.mlit.go.jp/kankocho/topics06_00069.html",
       "published": "2026-12-07",
-      "image_url": "https://www.mlit.go.jp/kankocho/content/810004410.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "d9f1171f7e"
     },
@@ -329,23 +329,63 @@
     },
     {
       "source": "Travel Voice",
-      "title": "成田からカザフスタンへ直行便、エアアスタナが中央アジアへの日本人送客に意欲、JALとコードシェアも",
-      "summary": "カザフスタンの最大手航空会社エアアスタナは2026年12月1日に成田／アルマティ線に週2便で新規就航。成田発初便の搭乗率は93%に。",
-      "url": "https://www.travelvoice.jp/20261203-160946",
-      "published": "2026-12-07T01:55:06+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/c7aa2ff2-4f15-41d9-84b6-8133ad3d49da.jpg",
-      "category": "航空・交通",
-      "topic_group": "bfe7c23bc2"
+      "title": "宿泊施設管理システム・タップ社、ホテル向けロボット事業を立ち上げへ、ベットメイクなど、2027年から実証開始",
+      "summary": "宿泊施設向け管理システムを提供するタップ社がユーザー会を開催。新PMSとレストラン向けPOSを公開し、ホテル向けロボット事業の立ち上げを発表。",
+      "url": "https://www.travelvoice.jp/20261208-160943",
+      "published": "2026-12-08T04:24:04+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/3bd3e2db-7153-4c72-b25d-e671582c896f.jpeg",
+      "category": "統計・市場動向",
+      "topic_group": "0193e950a0"
     },
     {
       "source": "Travel Voice",
-      "title": "沿岸・島しょの観光開発をどう持続可能にするか？ 太平洋アジア観光協会が4つの観光地タイプから15事例を分析、住民の意思決定への参画を提言",
+      "title": "観光産業の人材育成、企業・政府・教育機関の連携を提言、Z世代の人材確保には柔軟な働き方と明確なキャリアの道筋 ―TOURISE・Skift報告書",
+      "summary": "サウジアラビアの国際観光プラットフォーム「TOURISE（トゥーライズ）」は、米旅行メディアのSkift（スキフト）と共同で策定した観光産業における人材育成に関する報告書を発表した。",
+      "url": "https://www.travelvoice.jp/20261208-160926",
+      "published": "2026-12-08T01:45:07+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2024/12/7a790f95-59fe-434e-af10-46e3dc8cca07.jpg",
+      "category": "政策・制度",
+      "topic_group": "44dbb62546"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "日本政府観光局メキシコ事務所長が語る地方誘客の可能性、訪日メキシコ人旅行者は過去最多を連続更新、1人当たり消費額は世界上位",
+      "summary": "訪日メキシコ人旅行者が2025年に20万人を突破し、2026年も過去最多を更新する見通し。ITBアメリカスに出展したJNTOメキシコ事務所の山田麻須美所長に、高い旅行消費額の背景、富裕層の旅行動向、地方誘客の可能性、スペイン語対応の重要性を聞いた。",
+      "url": "https://www.travelvoice.jp/20261207-160906",
+      "published": "2026-12-07T23:47:43+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/69dcb1f3-dd50-41cb-8343-45aa88e4786e.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "2ef1d362cb"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "成田からカザフスタンへ直行便、同国の航空最大手エアアスタナが中央アジアへの日本人送客に意欲、JALとコードシェアも",
+      "summary": "カザフスタンの最大手航空会社エアアスタナは2026年12月1日に成田／アルマティ線に週2便で新規就航。成田発初便の搭乗率は93%に。",
+      "url": "https://www.travelvoice.jp/20261203-160946",
+      "published": "2026-12-08T00:03:09+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/c7aa2ff2-4f15-41d9-84b6-8133ad3d49da.jpg",
+      "category": "航空・交通",
+      "topic_group": "26c2684d61"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "中国の高速鉄道の拡大で、国内航空路線に変化、過去10年間で800キロ超路線の供給座席数は91%増 ―OAG分析",
+      "summary": "航空データ分析のOAGが、過去10年間における中国の国内航空路線への影響について分析。高速鉄道網の拡大で、国内航空上位10社の供給規模の推移や、最も大きな影響を受けた路線について考察した。",
+      "url": "https://www.travelvoice.jp/20261207-160703",
+      "published": "2026-12-08T01:04:06+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/10/72299a79-a129-40ba-b4c0-12aa704037db.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "60cb2b61e6"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "太平洋アジアの沿岸・島しょ観光を4つのカテゴリーで分析、沿岸観光地の成長のための提言レポート発表 ―PATA",
       "summary": "太平洋アジア観光協会（PATA）は、「持続可能性への道筋 ― 沿岸観光地のためのガイド」と題したレポートを発表。15件の実例から観光地が取るべきアプローチを提示。",
       "url": "https://www.travelvoice.jp/20261202-160905",
-      "published": "2026-12-07T01:45:07+00:00",
+      "published": "2026-12-08T00:14:07+00:00",
       "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/556be241-24d6-457d-9c92-3a191218588e.jpg",
       "category": "地域・DMO",
-      "topic_group": "68eb5228d3"
+      "topic_group": "6c290f884e"
     },
     {
       "source": "Travel Voice",
@@ -353,9 +393,29 @@
       "summary": "「ワールド・スキー・アワード2026」で、岩手県の安比高原スキー場が「日本のベスト・スキー・リゾート」、ANAインターコンチネンタル安比高原リゾートが「日本のベスト・スキー・ホテル」を受賞。",
       "url": "https://www.travelvoice.jp/20261207-160859",
       "published": "2026-12-07T01:35:06+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/5b92804d-95f5-4608-99bf-c7e6ec048e4c.jpeg",
+      "image_url": null,
       "category": "宿泊・施設",
       "topic_group": "8dc47a173b"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "世界63のスキーリゾートの滞在費を比較、志賀高原は欧州アルプスの中央値と比べ43%下回り割安、白馬も27%低く",
+      "summary": "世界25か国63スキー場の費用比較調査結果で、日本は欧米に比べ低コスト、価格面の魅力際立つ結果に。長野県の志賀高原はスイスアルプスを43％下回る。",
+      "url": "https://www.travelvoice.jp/20261207-160912",
+      "published": "2026-12-08T00:30:12+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/10/765373fe-d842-498c-a400-4778e0a6890d.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "0dbd22980e"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "東急不動産、「ニセコ東急 グラン・ヒラフ」に100億円超の投資完了、新リフトやレストランで通年型へ進化",
+      "summary": "東急不動産は「ニセコ東急 グラン・ヒラフ」にて3年間で100億円超を投じた設備刷新を完了。最新リフトの導入やレストランの新設により輸送力と滞在価値を向上させ、世界水準の通年型リゾートへの進化。",
+      "url": "https://www.travelvoice.jp/20261207-160969",
+      "published": "2026-12-07T08:29:43+00:00",
+      "image_url": null,
+      "category": "業界ニュース",
+      "topic_group": "b575268897"
     },
     {
       "source": "Travel Voice",
@@ -363,69 +423,19 @@
       "summary": "長野県の白馬コルチナスキー場が2026年12月から、「ナイトパーク」開始。ライトアップしたゲレンデでの雪遊び、クイズラリー、昼夜セットプランなどで滞在型リゾートの魅力向上。",
       "url": "https://www.travelvoice.jp/20261207-160913",
       "published": "2026-12-07T01:30:08+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/b44f5e8a-14cb-4be3-b1df-c848d8584325.jpg",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "5f64df1e7f"
     },
     {
-      "source": "Travel Voice",
-      "title": "雪が少ない冬、山岳リゾートはどう集客する？ 米国のスキー旅行者を5タイプに分析、カギは柔軟な予約条件や屋内体験【外電】",
-      "summary": "米旅行メディアのフォーカスライトが、ウィンタースポーツ旅行者の最近の動向について調査。降雪の見通しが不安定でも山を目指す旅行者像や、ためらう旅行者を惹きつけるために必要なことについて考察した。",
-      "url": "https://www.travelvoice.jp/20261203-160757",
-      "published": "2026-12-07T01:01:21+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/10/765373fe-d842-498c-a400-4778e0a6890d.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "d75c8e20c7"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "観光庁、2027年度予算1900億円の方向性を提示、2本柱は「観光地域づくり」と「交通網」の強化、2028年度以降はミスマッチ解消へ",
-      "summary": "観光庁が第58回観光分科会で、2027年度の国際観光旅客税の使途基準や新支援スキーム、地方消費拡大に向けた中長期課題を提示。委員とも議論を交わした。",
-      "url": "https://www.travelvoice.jp/20261204-160958",
-      "published": "2026-12-07T00:25:25+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/11/f22ba4b8-942a-434c-826e-ba755ab2d32c.jpg",
-      "category": "政策・制度",
-      "topic_group": "696da15a60"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "アドベンチャー社、韓国およびインドの旅行会社を買収、韓国は訪日の販路拡大、インドは同社の海外ホテル15万軒在庫を活用",
-      "summary": "アドベンチャーは、韓国のOTAとインドのB2B旅行卸企業の株式取得を決定した。連結取扱規模は約1,800億円へと拡大し、アジア、中東、北米における流通網の強化とグローバル展開の加速を目指す。",
-      "url": "https://www.travelvoice.jp/20261204-160964",
-      "published": "2026-12-07T00:08:49+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/08/7c2ae18c-8ced-4640-9cc0-e25c5d176c2b.jpg",
-      "category": "宿泊・施設",
-      "topic_group": "bb6416543d"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "【自治体・DMO向け】基礎から学ぶ観光施策「KPIマネジメント」、実証自治体の事例も ―日本総研とJSOLが無料ウェビナー（PR）",
-      "summary": "（PR）観光施策の「やりっぱなし」からどう脱却するか。JSOL社と日本総研が自治体・DMO向けに、KPIマネジメントとPDCAを学ぶ無料オンラインセミナーを開催。データ地域や自治体職員による事例討論も。",
-      "url": "https://www.travelvoice.jp/20261204-160924",
-      "published": "2026-12-04T03:00:17+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "9ca9a12302"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "障害の有無にかかわらず移動の選択肢を広げる新プロジェクト始動、JTB・JALなど4社が連携",
-      "summary": "ヘラルボニーは、JTB、日鉄興和不動産、JALと共同で、障害の有無に関わらず誰もが行きたい場所へ向かえる社会を目指す「THE FIRST MOVE PROJECT」を始動。",
-      "url": "https://www.travelvoice.jp/20261204-160960",
-      "published": "2026-12-04T01:45:07+00:00",
+      "source": "やまとごころ.jp",
+      "title": "元アイドルの訪日ガイドが実践するエンタメ性あふれるツアーづくり 自社集客約95%「会いたい」が旅の目的に",
+      "summary": "日本の歴史や文化を知るだけでなく、ガイドに会うこと自体が旅の目的になる。そんなツアーを展開しているのが、元アイドルで、訪日外国人向けツアー会社「Smiley Walk」を運営する渡邉まいりさんだ。 コロナ禍を機にガイドの…",
+      "url": "https://yamatogokoro.jp/inbound_interview/61864/",
+      "published": "2026-12-07T23:00:19+00:00",
       "image_url": null,
       "category": "業界ニュース",
-      "topic_group": "8cf6ee58dd"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "東京都、中高生向けに観光動画を配信、コンビニやカフェを題材に暮らしとのつながりで全4話",
-      "summary": "東京都および東京観光財団は、次世代を担う観光人材の育成を推進する事業の一環として、中学・高校生向けに全4本の動画シリーズ「東京都さんの『それ、観光ですよ！』」の配信を開始。",
-      "url": "https://www.travelvoice.jp/20261204-160947",
-      "published": "2026-12-04T01:40:07+00:00",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "bbddcd6de4"
+      "topic_group": "3fb1e5ed64"
     },
     {
       "source": "やまとごころ.jp",
@@ -433,7 +443,7 @@
       "summary": "訪日外国人旅行者の増加に伴い、多様な食習慣や文化的慣習への対応は、観光地にとって欠かせないものとなってきました。個人旅行者だけでなく、国際会議やインセンティブ（報奨）旅行など、さまざまな国や地域から人々が集まるMICEの…",
       "url": "https://yamatogokoro.jp/inbound_interview/61852/",
       "published": "2026-12-07T01:00:30+00:00",
-      "image_url": "https://yamatogokoro.jp/inbound/wp-content/uploads/2026/12/kurashiki_thumb.jpg",
+      "image_url": null,
       "category": "地域・DMO",
       "topic_group": "9b6990b062"
     },
@@ -538,24 +548,54 @@
       "topic_group": "80475aa322"
     },
     {
-      "source": "やまとごころ.jp",
-      "title": "サステナブルツーリズムは「アピール」から「証明」へ。国際認証の新潮流と日本の観光が進むべき道",
-      "summary": "世界の観光産業では今、サステナビリティへの取り組みを単にアピールするのではなく、その実効性を客観的に証明することが求められる時代へと移行している。 一方、日本の観光業界は、この変化に十分対応できているだろうか。長年、持続…",
-      "url": "https://yamatogokoro.jp/column/tabinaka-experience/61698/",
-      "published": "2026-11-16T23:00:50+00:00",
-      "image_url": null,
-      "category": "サステナブル",
-      "topic_group": "8f967fe657"
+      "source": "時事ドットコム",
+      "title": "京都市バスに「二重価格」 観光対策で条例、２７年度導入へ",
+      "summary": "",
+      "url": "https://www.jiji.com/jc/article?k=2026120800493&g=pol&m=rss",
+      "published": "2026-12-08T03:26:00+00:00",
+      "image_url": "https://www.jiji.com/news2/kiji_photos/202612/20261208ds57_o.jpg",
+      "category": "業界ニュース",
+      "topic_group": "588d5b7415"
     },
     {
-      "source": "時事ドットコム",
-      "title": "【独自】観光戦略に免税販売データ活用 来春にも自治体へ提供開始―観光庁",
-      "summary": "",
-      "url": "https://www.jiji.com/jc/article?k=2026120500361&g=eco",
-      "published": "2026-12-05T15:21:00+09:00",
-      "image_url": null,
+      "source": "訪日ラボ",
+      "title": "伊勢志摩と長門湯本温泉がBBC Travel「2027年に訪れるべき20の場所」に選出 日本からは3年連続",
+      "summary": "英国の公共放送BBCの旅行 メディア 「BBC Travel」は11月18日、「The 20 best places to travel in 2027（2027年に訪れるべき20の場所）」を発表しました。 日本からは、 三重県 の 伊勢志摩 と 山口県 の長門湯本 温泉 が選ばれました。 日本から…",
+      "url": "https://honichi.com/news/2026/12/08/bbc2027/?utm_source=rss",
+      "published": "2026-12-08T01:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14928/main_mantas-hesthaven-_g1WdcKcV3w-unsplash.jpg",
+      "category": "業界ニュース",
+      "topic_group": "1bb1684134"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "ニュージーランド航空、11月より成田〜クライストチャーチ線を11年ぶりに開設 NZ直行便が計2路線に",
+      "summary": "成田国際空港は11月27日、ニュージーランド航空（ IATA コード：NZ）が同日より成田～クライストチャーチ線の定期 直行便 を開設したと発表しました。 成田空港 とクライストチャーチを結ぶ定期 直行便 の運航は11年ぶりとなります。 [RegistrationWall] 今回の就航により、ニュー…",
+      "url": "https://honichi.com/news/2026/12/08/narita-christchurch/?utm_source=rss",
+      "published": "2026-12-08T00:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14927/main_valiant-lambda-vcePoi8Uv5A-unsplash.jpg",
+      "category": "航空・交通",
+      "topic_group": "87decd553f"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "【今週の注目記事5選】10月の外国人宿泊数は1,627万人 9月は台湾・韓国が大きく伸長 ほか",
+      "summary": "訪日ラボ編集部です。本シリーズでは、 この1週間に公開した記事の中から、 インバウンド 担当者が読んでおきたい注目の記事 を厳選してお届けします。 最新トレンドの把握や、 マーケティング 活動にぜひともご活用ください。 目次 今週の注目記事5選 1. 10月外国人宿泊数は1,627万人 9月は台湾・…",
+      "url": "https://honichi.com/news/2026/12/08/weekmatome_20261208/?utm_source=rss",
+      "published": "2026-12-07T23:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14925/main_72e8ce718cff78bce867efd78e2b0ea6.png",
       "category": "統計・市場動向",
-      "topic_group": "99f6035315"
+      "topic_group": "1efa2769b6"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "ヒルトン、埼玉県に初進出 2027年夏「ロイヤルパインズホテル浦和」をリブランドして開業へ",
+      "summary": "ヒルトンとソラーレ ホテル ズ アンド リゾーツなど3社は11月25日、 埼玉県 さいたま市 浦和区の「ロイヤルパインズ ホテル 浦和」を「ダブルツリーbyヒルトンさいたま浦和」へリブランドすると発表しました。 開業は2027年夏を予定しており、ヒルトンとしては 埼玉県 初進出となります。 関連記事…",
+      "url": "https://honichi.com/news/2026/12/08/hilton-saitama/?utm_source=rss",
+      "published": "2026-12-07T22:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14926/main_main.jpg",
+      "category": "宿泊・施設",
+      "topic_group": "6f089873e8"
     },
     {
       "source": "訪日ラボ",
@@ -626,46 +666,6 @@
       "image_url": "https://static.honichi.com/uploads/entry/image/14901/main_a67a98b5b25eaeaa07fcc7f88b03468e.jpg",
       "category": "地域・DMO",
       "topic_group": "579c7160ec"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "免税ソリューション提供のOcean、新免税制度の対応方針を発表 ヤマトHDが出資",
-      "summary": "免税 ソリューションを展開する株式会社Oceanは10月29日、「 免税 対応の現場実装」発表会を開催。11月1日に施行された新 免税 制度（リファンド方式）に伴う同社の対応方針について、同社の代表取締役 星野 遼氏が報告しました。 また、同社へ出資するヤマトホールディングス株式会社から森 憲司氏が…",
-      "url": "https://honichi.com/news/2026/12/03/ocean_tax_refund/?utm_source=rss",
-      "published": "2026-12-03T00:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14840/main_DSC03292.JPG",
-      "category": "政策・制度",
-      "topic_group": "1b5945e169"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "成田空港、国際線外国人旅客数が10月として過去最高の221.1万人に",
-      "summary": "成田国際空港は11月26日、2026年10月の空港運用状況を発表しました。 発表によると、国際線旅客数は310.8万人（前年同月比3％増）で、このうち外国人旅客数は221.1万人（同3％増）となり、10月として過去最高を記録しました。 関連記事： 成田空港、4〜9月の外国人旅客数1,157万人 年度…",
-      "url": "https://honichi.com/news/2026/12/03/narita-airport202610/?utm_source=rss",
-      "published": "2026-12-02T22:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14915/main_AdobeStock_641738752__2_.jpeg",
-      "category": "統計・市場動向",
-      "topic_group": "61f6b60e2f"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "訪日客に人気の冬の温泉地ランキングTOP5 大分県がトップ2独占（アゴダ）",
-      "summary": "デジタル旅行 プラットフォーム 「 Agoda （ アゴダ ）」を運営する Agoda Company Pte. Ltd.は11月18日、「訪日旅行者に冬に人気の 温泉 地 ランキング TOP5」を発表しました。 ランキング では、1位に「由布」、2位に「別府」がランクインし、 大分県 の 温泉 地…",
-      "url": "https://honichi.com/news/2026/12/03/agoda-onsen-ranking/?utm_source=rss",
-      "published": "2026-12-02T21:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14916/main_tayawee-supan-I8K-lIkvqYI-unsplash.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "df52b4f74b"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "京都・河原町に「ユニクロ京都」オープン 訪日客と地元客、双方に選ばれる店づくりとは",
-      "summary": "多くの 訪日外国人 が行き交う京都の中心地、河原町通り。株式会社ユニクロは11月6日、この地にグローバル旗艦店「ユニクロ京都」をオープンしました。 国内では5店舗目のグローバル旗艦店で、地域でより支持される店づくりと、 訪日客 への対応の両立に挑んでいます。 店舗開発が進む注目のエリアで、ユニクロ京…",
-      "url": "https://honichi.com/news/2026/12/02/uniqlo_kyoto_report/?utm_source=rss",
-      "published": "2026-12-02T01:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14907/main_DSC03473.JPG",
-      "category": "地域・DMO",
-      "topic_group": "4fcb4f6f07"
     }
   ]
 }
