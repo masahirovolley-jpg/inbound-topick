@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:39:11.053241+00:00",
+  "updated_at": "2026-12-11T10:54:53.064081+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -29,6 +29,16 @@
   "articles": [
     {
       "source": "JNTO",
+      "title": "入札等公告情報を更新しました",
+      "summary": "",
+      "url": "https://www.jnto.go.jp/news/info/post_1.html",
+      "published": "2026-12-11T05:30:00+00:00",
+      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "category": "業界ニュース",
+      "topic_group": "898dc392c8"
+    },
+    {
+      "source": "JNTO",
       "title": "2025年JNTO国際会議統計",
       "summary": "※ 本リリースは国土交通記者会・交通運輸記者会に配布しております。 2025年に日本で開催された国際会議は、 前年比約1.3倍の2,198件、参加者数は同約1.2倍の149.7万人、うち外国人参加者総数は同約1.2倍の18.9 万人 となりました。コロナ禍以前の2019年と比較し、開催件数は約61％…",
       "url": "https://www.jnto.go.jp/news/press/20261210.html",
@@ -43,7 +53,7 @@
       "summary": "",
       "url": "https://www.jnto.go.jp/news/members/tabinaka_summit_connect_tokyo_2026_6.html",
       "published": "2026-12-10T01:12:08+00:00",
-      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "78b527703c"
     },
@@ -53,7 +63,7 @@
       "summary": "",
       "url": "https://www.jnto.go.jp/news/members/post_92.html",
       "published": "2026-12-10T01:08:14+00:00",
-      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "eb9ae4a258"
     },
@@ -76,16 +86,6 @@
       "image_url": "https://www.jnto.go.jp/news/20261208.jpg",
       "category": "政策・制度",
       "topic_group": "3f58a7e243"
-    },
-    {
-      "source": "JNTO",
-      "title": "入札等公告情報を更新しました",
-      "summary": "",
-      "url": "https://www.jnto.go.jp/news/info/post_1.html",
-      "published": "2026-12-08T01:40:00+00:00",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "898dc392c8"
     },
     {
       "source": "JNTO",
@@ -176,6 +176,16 @@
       "image_url": "https://www.jnto.go.jp/news/20261127_1.png",
       "category": "業界ニュース",
       "topic_group": "1bb1684134"
+    },
+    {
+      "source": "観光庁",
+      "title": "長崎県長崎市において「第１回日比観光合同作業部会」を開催しました",
+      "summary": "",
+      "url": "https://www.mlit.go.jp/kankocho/topics03_00071.html",
+      "published": "2026-12-11",
+      "image_url": "https://www.mlit.go.jp/kankocho/content/810004410.png",
+      "category": "業界ニュース",
+      "topic_group": "14d16f121a"
     },
     {
       "source": "観光庁",
@@ -329,13 +339,73 @@
     },
     {
       "source": "Travel Voice",
-      "title": "ウーバー、日本国内のインバウンド利用動向を初公表、訪日客の利用割合は富士河口湖町、伸びは長野県小谷村が首位、人気スポット1位は清水寺",
+      "title": "AIエージェント時代のOTAの存在意義とは？ ホッパーCEOが見通す流通構造の変化、手数料モデルの限界、代替されない価値",
+      "summary": "OTAホッパー（Hopper）のCEO兼共同創業者フレデリック・ラロンド氏は、「The Phocuswright Conference 2026」のインタビューで自律型AIエージェントの台頭やこれからのOTAの役割などについて語った。",
+      "url": "https://www.travelvoice.jp/20261211-161000",
+      "published": "2026-12-11T01:55:07+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/07/375e8305-bfce-45e6-8237-e9e45c20e0d0.jpg",
+      "category": "AI・デジタル",
+      "topic_group": "e41811b1e0"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "世界ホテル大手アコー、メタ社のAIエージェント「Muse」と連携、会話で希望に合う宿泊先を提案、直接予約につなぐ",
+      "summary": "アコーの予約プラットフォーム兼ロイヤリティプログラム「ALL Accor」は、Metaが提供するAI「Muse」と連携。",
+      "url": "https://www.travelvoice.jp/20261211-160997",
+      "published": "2026-12-11T02:20:37+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/fd7be527-4fc8-4a79-bcd5-1fc12f962d6d.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "393c8063cf"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "ドバイ、有料・招待制の観光会員プログラムを開始、5年間有効な複数回入国ビザ、民間企業から各種特典を付与",
+      "summary": "ドバイ経済観光局（DET）は、新たに招待制の観光会員プログラム「ドバイ・アクセス・クラブ（Dubai Access Club）」を立ち上げた。ドバイへの再訪を促す取り組みとして。",
+      "url": "https://www.travelvoice.jp/20261211-160996",
+      "published": "2026-12-11T01:45:07+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/4d9ae9eb-124e-420c-b496-91a9cd064d99.jpg",
+      "category": "政策・制度",
+      "topic_group": "b53c8d2342"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "アブダビ、文化観光の促進へ新たな近現代美術館、ルーヴル美術館と同地区に「グッゲンハイム・アブダビ」が開館",
+      "summary": "アブダビ文化観光局が2026年12月11日、フランク・ゲーリー設計の近現代美術館「グッゲンハイム・アブダビ」を開館した。1960年代以降の美術品を展示し、開館記念の展覧会や特別プログラムも実施する。",
+      "url": "https://www.travelvoice.jp/20261211-161006",
+      "published": "2026-12-11T10:03:01+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/9ce6bb1b-33f5-4649-be0b-b4d0ba6e88a4.jpg",
+      "category": "業界ニュース",
+      "topic_group": "f551dd972d"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "イタリア・ローマに新名所、コロッセオ隣に「剣闘士養成所の遺跡」一般公開、入場料は12ユーロ",
+      "summary": "ロイター通信によると、ローマのコロッセオの新たな見どころとして、かつての剣闘士養成所「ルードゥス・マグヌス（Ludus Magnus）」の一般公開が始まった。",
+      "url": "https://www.travelvoice.jp/20261211-160979",
+      "published": "2026-12-11T01:40:07+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/4e76f08a-f047-4b91-9ba6-58d188c9ca34.jpg",
+      "category": "業界ニュース",
+      "topic_group": "292873a151"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "ウーバー、国内移動のインバウンド利用動向を発表、訪日シェア首位は富士河口湖町、伸びは長野県小谷村、人気スポット1位は清水寺",
       "summary": "ウーバーが国内移動・旅行トレンドを初公表。訪日客の利用割合は富士河口湖町、前年からの伸びは小谷村が首位。人気観光スポットは清水寺が1位で、トップ10の半数を京都が占めた。国・地域別の利用動向や、白馬村などとの交通課題への取り組みも紹介。",
       "url": "https://www.travelvoice.jp/20261210-160989",
-      "published": "2026-12-10T01:50:07+00:00",
+      "published": "2026-12-11T10:03:51+00:00",
       "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/04/ca0f7287-e7ea-4347-8f58-055aaee8def6.jpg",
       "category": "航空・交通",
-      "topic_group": "23c2ccf0eb"
+      "topic_group": "72bc9efb94"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "観光消費の増加だけでは限界、EYが新たな財源確保の仕組みを提言、「訪問地域貢献税」も選択肢に、地域貢献の仕組み不在に一石",
+      "summary": "EYストラテジー・アンド・コンサルティングが地域への再投資を促す新提言を発表。消費頼みの限界を指摘し、訪問者をゲストから「地域の担い手」へ転換する仕組みを訴えた。",
+      "url": "https://www.travelvoice.jp/20261210-160995",
+      "published": "2026-12-11T00:23:25+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/e78dcbc7-1a69-4fea-81bd-49b37999f17a.jpg",
+      "category": "政策・制度",
+      "topic_group": "49efb02abd"
     },
     {
       "source": "Travel Voice",
@@ -343,7 +413,7 @@
       "summary": "JTBは、MSCクルーズジャパンと「教育事業におけるクルーズの活用に向けた連携協定」を締結。教育旅行商品・プログラムの共同開発、プロモーションを進めていく。",
       "url": "https://www.travelvoice.jp/20261210-160992",
       "published": "2026-12-10T07:34:35+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/bbda9472-695b-439f-a645-1e5627eae301.jpeg",
+      "image_url": null,
       "category": "航空・交通",
       "topic_group": "366badd252"
     },
@@ -353,7 +423,7 @@
       "summary": "HISは2026／27年の年末年始の海外旅行動向を発表した。円安や燃油高の影響で台北が初の1位となり、近場のアジアへ需要が集中。平均単価は27万1300円で、出国ピークは12月26日となる見通し。",
       "url": "https://www.travelvoice.jp/20261210-160981",
       "published": "2026-12-10T01:45:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2024/08/cda57b75-a206-4434-82c8-5a605063e5a7.jpg",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "1c45242633"
     },
@@ -363,69 +433,19 @@
       "summary": "SkyDrive社は、タイを拠点に20か国でホテル事業を手がけるデュシットと、空飛ぶクルマの観光分野での活用可能性を検討する基本合意書を締結。リゾートでの遊覧飛行など想定。",
       "url": "https://www.travelvoice.jp/20261210-160965",
       "published": "2026-12-10T01:35:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/fb238a89-1ec4-4787-9d61-587042a42080.jpg",
+      "image_url": null,
       "category": "宿泊・施設",
       "topic_group": "d5a9868267"
     },
     {
-      "source": "Travel Voice",
-      "title": "京都市、AIアバターによる多言語観光案内サービスのテスト運用を開始、代替スポットの提案や観光マナー啓発も",
-      "summary": "京都市および京都市観光協会は、AIを活用したアバターによる多言語観光案内サービス「Ask Kyoto」のテスト運用を開始。代替スポットの提案や観光マナー啓発なども提供。",
-      "url": "https://www.travelvoice.jp/20261210-160988",
-      "published": "2026-12-10T08:17:16+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/fb650891-ca3d-4855-bb9d-fe0e72b4113b.jpg",
-      "category": "AI・デジタル",
-      "topic_group": "f2773cf686"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "日本観光振興協会、観光地経営の「金融・投資」講座を開講、資金調達から事業収益の地域還元まで学ぶ",
-      "summary": "日本観光振興協会は、Eラーニング「Dスタディ」に「金融・投資」講座を追加。持続可能な観光地域づくりに必要な資金調達や地域還元を、専門家の解説や実践事例で習得。",
-      "url": "https://www.travelvoice.jp/20261209-160970",
-      "published": "2026-12-10T08:17:42+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2025/09/511ac6d6-ad9e-4c0f-9670-2b56dcf461ef.jpg",
+      "source": "やまとごころ.jp",
+      "title": "インバウンド向け観光PR動画を地域の「映像資産」に。TVCM制作のプロが追求する、共感を生む映像づくり",
+      "summary": "訪日外国人旅行者が増えるなか、地域の魅力を海外にどう伝え、旅行先としての関心を育てていくかが問われている。観光PR動画やSNSを活用する自治体・観光事業者も多いが、映像を単発のキャンペーンで終わらせず、地域のブランドイメ…",
+      "url": "https://yamatogokoro.jp/column/kaisetsu/61866/",
+      "published": "2026-12-11T01:00:00+00:00",
+      "image_url": "https://yamatogokoro.jp/inbound/wp-content/uploads/2026/12/tyo_01.jpg",
       "category": "地域・DMO",
-      "topic_group": "3ce2aad129"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "実態に合わせた「観光自治体」とは何か？ 行政のしくみとのズレ解消と、実現への取り組みの議論を聞いてきた",
-      "summary": "日本交通公社（JTBF）が、権限・財源・執行体制を一体で整える「観光自治体」を提起。旅行動向シンポジウムでは、ニセコの住民自治や独自条例、倶知安・直島の住宅・交通問題、野沢温泉の計画づくりなどを通じ、地域の暮らしと観光を支える仕組みを議論した。",
-      "url": "https://www.travelvoice.jp/20261209-160985",
-      "published": "2026-12-10T07:57:26+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2023/03/67099b38-daf3-4723-80ed-1ea506bdca24.jpg",
-      "category": "政策・制度",
-      "topic_group": "e704c56af8"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "世界観光映像アワード2026、国の観光PR部門はコロンビアが1位、スイスは地域部門と観光メディア賞で2冠、19カ国の32作品を表彰",
-      "summary": "第38回「ワールド・ツーリズム・フィルム・アワード」がアフリカで初めて開かれ、19か国の32作品が表彰された。国の観光PR部門はコロンビアが首位。スイス政府観光局の作品は地域の観光PR部門と観光メディア賞の2冠を獲得した。持続可能性をテーマにした賞では、映像のメッセージと制作工程の両面を評価した。",
-      "url": "https://www.travelvoice.jp/20261209-160963",
-      "published": "2026-12-10T07:57:49+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/afb0bf4b-d078-4c5a-965e-2cb79a7bf0d4.jpg",
-      "category": "政策・制度",
-      "topic_group": "d54aa4a4ed"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "世界の海外旅行者数、2026年第3四半期までの累計は1.3％増、中東情勢で一時減も夏以降増加に反転、日本人の海外旅行支出は11%増 ―UNツーリズム推計",
-      "summary": "UNツーリズムによると、2026年1～9月の世界の国際観光客数は前年比1.3%増の約12億人。中東情勢の影響で成長が鈍化したものの、第3四半期には持ち直し。日本の海外旅行支出は11%増となった。",
-      "url": "https://www.travelvoice.jp/20261209-160980",
-      "published": "2026-12-10T01:04:35+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2024/07/9d95c348-5e6e-4a82-a47a-536a43f87095.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "5a2289df45"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "トリップアドバイザー、旅行体験の優秀事業者を表彰、体験予約は2ケタ増、クラフト教室88％増 ―ITBアジア",
-      "summary": "トリップアドバイザーが「ITBアジア2026」で旅行体験の予約動向を紹介。2026年上半期はクラフト教室の予約が前年同期比88％増、エコツアーは62％増。「ベスト・オブ・ザ・ベスト」受賞事業者を表彰し、初の体験型旅行専用パビリオンを開設した。",
-      "url": "https://www.travelvoice.jp/20261209-160932",
-      "published": "2026-12-09T01:51:06+00:00",
-      "image_url": null,
-      "category": "AI・デジタル",
-      "topic_group": "dc0cb0d347"
+      "topic_group": "f20d301f46"
     },
     {
       "source": "やまとごころ.jp",
@@ -538,14 +558,34 @@
       "topic_group": "697eaab73a"
     },
     {
-      "source": "やまとごころ.jp",
-      "title": "食の観光を「つくって終わり」にしない。ガストロノミーツーリズムを地域の事業にするには",
-      "summary": "地域の風土や歴史、文化の中で育まれてきた食を味わい、その背景にある食文化に触れる「ガストロノミーツーリズム」。2023年度に観光庁の「地域一体型ガストロノミーツーリズムの推進事業」が始まり、全国各地で食を生かした観光コン…",
-      "url": "https://yamatogokoro.jp/inbound_interview/61734/",
-      "published": "2026-11-23T23:00:29+00:00",
-      "image_url": null,
-      "category": "地域・DMO",
-      "topic_group": "bf9ca2e6db"
+      "source": "訪日ラボ",
+      "title": "【2027年版】台湾の祝日・連休カレンダーとインバウンド動向",
+      "summary": "台湾 は、 訪日外客数 ・ 訪日外国人 消費額いずれも毎年上位にランクインしており、 インバウンド市場 において重要な国・地域の一つです。 台湾 市場に向けて プロモーション を実施するためには、祝日や連休、訪日のピーク時期など、訪日需要が高まる タイ ミングを把握しておくことが重要です。 本記事で…",
+      "url": "https://honichi.com/news/2026/12/11/2027taiwanholiday/?utm_source=rss",
+      "published": "2026-12-11T00:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14932/main_2027taiwanholiday_img.png",
+      "category": "統計・市場動向",
+      "topic_group": "697cda9890"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "【12月2週 人気記事】主要観光地107か所の4割で訪日客が減少 台湾が6割超の地点で首位に ほか｜インバウンドニュース週間アクセスTOP5",
+      "summary": "この1週間でアクセス数が多かった、 インバウンドニュース の ランキング を発表します！ 見逃している記事があれば、この機会にぜひご覧ください。 目次 週間アクセスランキング トップ5 1位. 主要観光地107か所の4割で訪日客が減少 台湾が6割超の地点で首位に 2位. 伊勢志摩と長門湯本温泉がBB…",
+      "url": "https://honichi.com/news/2026/12/11/accessranking_20261211/?utm_source=rss",
+      "published": "2026-12-10T23:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14939/main_9c77ab59076fb6250f4a89b7e2c8eb4c.png",
+      "category": "統計・市場動向",
+      "topic_group": "c7668807df"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "ベトナム航空、年末年始にハノイ〜長崎線で初のチャーター便運航へ",
+      "summary": "長崎県 は11月25日、 ベトナム 航空が年末年始にハノイ〜長崎線にて初の チャーター 便を運航すると発表しました。 [RegistrationWall] 1往復2便での運航が予定されており、現地 旅行会社 によると、運航スケジュールは次のとおりです。 行き：ハノイ（12月29日*1時50分）出発→…",
+      "url": "https://honichi.com/news/2026/12/11/taipei-nagasaki/?utm_source=rss",
+      "published": "2026-12-10T22:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14940/main_AdobeStock_2063397686_Editorial_Use_Only.jpeg",
+      "category": "航空・交通",
+      "topic_group": "dcd334270e"
     },
     {
       "source": "訪日ラボ",
@@ -615,7 +655,7 @@
       "published": "2026-12-08T23:00:00+00:00",
       "image_url": "https://static.honichi.com/uploads/entry/image/14930/main_fb59a028868f5f02ca61e411a9ae0d3f.png",
       "category": "統計・市場動向",
-      "topic_group": "12607affeb"
+      "topic_group": "697cda9890"
     },
     {
       "source": "訪日ラボ",
@@ -626,36 +666,6 @@
       "image_url": "https://static.honichi.com/uploads/entry/image/14933/main_AdobeStock_356847878.jpeg",
       "category": "統計・市場動向",
       "topic_group": "72c20cdc1c"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "伊勢志摩と長門湯本温泉がBBC Travel「2027年に訪れるべき20の場所」に選出 日本からは3年連続",
-      "summary": "英国の公共放送BBCの旅行 メディア 「BBC Travel」は11月18日、「The 20 best places to travel in 2027（2027年に訪れるべき20の場所）」を発表しました。 日本からは、 三重県 の 伊勢志摩 と 山口県 の長門湯本 温泉 が選ばれました。 日本から…",
-      "url": "https://honichi.com/news/2026/12/08/bbc2027/?utm_source=rss",
-      "published": "2026-12-08T01:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14928/main_mantas-hesthaven-_g1WdcKcV3w-unsplash.jpg",
-      "category": "業界ニュース",
-      "topic_group": "1bb1684134"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "ニュージーランド航空、11月より成田〜クライストチャーチ線を11年ぶりに開設 NZ直行便が計2路線に",
-      "summary": "成田国際空港は11月27日、ニュージーランド航空（ IATA コード：NZ）が同日より成田～クライストチャーチ線の定期 直行便 を開設したと発表しました。 成田空港 とクライストチャーチを結ぶ定期 直行便 の運航は11年ぶりとなります。 [RegistrationWall] 今回の就航により、ニュー…",
-      "url": "https://honichi.com/news/2026/12/08/narita-christchurch/?utm_source=rss",
-      "published": "2026-12-08T00:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14927/main_valiant-lambda-vcePoi8Uv5A-unsplash.jpg",
-      "category": "航空・交通",
-      "topic_group": "87decd553f"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "【今週の注目記事5選】10月の外国人宿泊数は1,627万人 9月は台湾・韓国が大きく伸長 ほか",
-      "summary": "訪日ラボ編集部です。本シリーズでは、 この1週間に公開した記事の中から、 インバウンド 担当者が読んでおきたい注目の記事 を厳選してお届けします。 最新トレンドの把握や、 マーケティング 活動にぜひともご活用ください。 目次 今週の注目記事5選 1. 10月外国人宿泊数は1,627万人 9月は台湾・…",
-      "url": "https://honichi.com/news/2026/12/08/weekmatome_20261208/?utm_source=rss",
-      "published": "2026-12-07T23:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14925/main_72e8ce718cff78bce867efd78e2b0ea6.png",
-      "category": "統計・市場動向",
-      "topic_group": "1efa2769b6"
     }
   ]
 }
