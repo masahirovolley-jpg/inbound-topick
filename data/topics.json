@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:54:53.064081+00:00",
+  "updated_at": "2026-12-12T11:08:01.388358+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -183,7 +183,7 @@
       "summary": "",
       "url": "https://www.mlit.go.jp/kankocho/topics03_00071.html",
       "published": "2026-12-11",
-      "image_url": "https://www.mlit.go.jp/kankocho/content/810004410.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "14d16f121a"
     },
@@ -359,6 +359,16 @@
     },
     {
       "source": "Travel Voice",
+      "title": "HIS、2026年10月期は増収減益で最終赤字20.9億円、中東情勢や円安、減損が響く、今期は新基幹システムで取扱商品を拡充へ",
+      "summary": "HISの2026年10月期は中東情勢や円安、減損が響き最終赤字20.9億円に転落。2027年10月期はAI活用や新卒採用抑制、M&Aを進め営業利益125億円を目指す。",
+      "url": "https://www.travelvoice.jp/20261211-161007",
+      "published": "2026-12-11T12:33:14+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2024/10/286cbfc5-e9d6-4400-9c1e-18474a44b7b5.jpg",
+      "category": "AI・デジタル",
+      "topic_group": "76dcdf7dbd"
+    },
+    {
+      "source": "Travel Voice",
       "title": "ドバイ、有料・招待制の観光会員プログラムを開始、5年間有効な複数回入国ビザ、民間企業から各種特典を付与",
       "summary": "ドバイ経済観光局（DET）は、新たに招待制の観光会員プログラム「ドバイ・アクセス・クラブ（Dubai Access Club）」を立ち上げた。ドバイへの再訪を促す取り組みとして。",
       "url": "https://www.travelvoice.jp/20261211-160996",
@@ -389,6 +399,26 @@
     },
     {
       "source": "Travel Voice",
+      "title": "HIS、今年も大型セール「初夢フェア2027」、サハラ砂漠の流星群やエジプトの皆既日食など体験型ツアー、ソウル3日間2万4800円から",
+      "summary": "エイチ・アイ・エス（HIS）は、2026年12月18日から年に一度のHIS最大規模のセール「初夢フェア2027」を開催。一生モノの体験型ツアーからお手頃商品まで。",
+      "url": "https://www.travelvoice.jp/20261211-161008",
+      "published": "2026-12-11T12:50:19+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/04/b74f81d5-da89-4a65-8691-18d5bf0a90ea.jpg",
+      "category": "業界ニュース",
+      "topic_group": "4983530e17"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "福島県・スパリゾートハワイアンズ、温泉旅館の運営開始、宿泊施設5施設・総客室数536室に拡大",
+      "summary": "常磐興産は2026年12月11日より、スパリゾートハワイアンズ隣接の温泉旅館「ときわの宿 浜とく」の運営を開始した。全60室が加わり宿泊規模は5施設536室に拡大。",
+      "url": "https://www.travelvoice.jp/20261211-161005",
+      "published": "2026-12-11T10:19:01+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/ef530d4f-0966-4a5e-ab36-a8b424ec3060.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "63858cef18"
+    },
+    {
+      "source": "Travel Voice",
       "title": "ウーバー、国内移動のインバウンド利用動向を発表、訪日シェア首位は富士河口湖町、伸びは長野県小谷村、人気スポット1位は清水寺",
       "summary": "ウーバーが国内移動・旅行トレンドを初公表。訪日客の利用割合は富士河口湖町、前年からの伸びは小谷村が首位。人気観光スポットは清水寺が1位で、トップ10の半数を京都が占めた。国・地域別の利用動向や、白馬村などとの交通課題への取り組みも紹介。",
       "url": "https://www.travelvoice.jp/20261210-160989",
@@ -403,39 +433,9 @@
       "summary": "EYストラテジー・アンド・コンサルティングが地域への再投資を促す新提言を発表。消費頼みの限界を指摘し、訪問者をゲストから「地域の担い手」へ転換する仕組みを訴えた。",
       "url": "https://www.travelvoice.jp/20261210-160995",
       "published": "2026-12-11T00:23:25+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/e78dcbc7-1a69-4fea-81bd-49b37999f17a.jpg",
+      "image_url": null,
       "category": "政策・制度",
       "topic_group": "49efb02abd"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "JTBとMSCクルーズ、客船を活用した教育旅行を共同開発へ、船上で国際交流やキャリア教育、2027年秋以降の展開を目指す",
-      "summary": "JTBは、MSCクルーズジャパンと「教育事業におけるクルーズの活用に向けた連携協定」を締結。教育旅行商品・プログラムの共同開発、プロモーションを進めていく。",
-      "url": "https://www.travelvoice.jp/20261210-160992",
-      "published": "2026-12-10T07:34:35+00:00",
-      "image_url": null,
-      "category": "航空・交通",
-      "topic_group": "366badd252"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "HISの年末年始海外旅行予約、近場のアジアが人気で台北が初首位、平均単価は3.2%増の約27万円、三世代旅行の割合も上昇",
-      "summary": "HISは2026／27年の年末年始の海外旅行動向を発表した。円安や燃油高の影響で台北が初の1位となり、近場のアジアへ需要が集中。平均単価は27万1300円で、出国ピークは12月26日となる見通し。",
-      "url": "https://www.travelvoice.jp/20261210-160981",
-      "published": "2026-12-10T01:45:07+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "1c45242633"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "空飛ぶクルマの観光・ホスピタリティ分野での活用へ、SkyDrive社がタイのホテル大手と基本合意、まずはリゾートでの遊覧飛行を検討",
-      "summary": "SkyDrive社は、タイを拠点に20か国でホテル事業を手がけるデュシットと、空飛ぶクルマの観光分野での活用可能性を検討する基本合意書を締結。リゾートでの遊覧飛行など想定。",
-      "url": "https://www.travelvoice.jp/20261210-160965",
-      "published": "2026-12-10T01:35:07+00:00",
-      "image_url": null,
-      "category": "宿泊・施設",
-      "topic_group": "d5a9868267"
     },
     {
       "source": "やまとごころ.jp",
@@ -556,6 +556,16 @@
       "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "697eaab73a"
+    },
+    {
+      "source": "時事ドットコム",
+      "title": "旅行者、経済効果６．５兆円 日本で、地方も増加―予約サイト大手",
+      "summary": "",
+      "url": "https://www.jiji.com/jc/article?k=2026121200234&g=eco",
+      "published": "2026-12-12T06:48:00+09:00",
+      "image_url": "https://www.jiji.com/news2/kiji_photos/202612/20261212ds45_o.jpg",
+      "category": "地域・DMO",
+      "topic_group": "79ac37a3f7"
     },
     {
       "source": "訪日ラボ",
