@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:30:16.855910+00:00",
+  "updated_at": "2026-12-17T01:47:10.962547+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -43,7 +43,7 @@
       "summary": "",
       "url": "https://www.jnto.go.jp/news/members/_250m_2027.html",
       "published": "2026-12-16T07:15:07+00:00",
-      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "dcd0d85ece"
     },
@@ -53,7 +53,7 @@
       "summary": "※ 本リリースは国土交通記者会・交通運輸記者会に配布しております。 11月の訪⽇外客数は3,623,300人で、前年同月比3.0%増となり、11月として過去最高を記録した。また、17市場で11月として過去最高を記録した。 先月に引き続き紅葉シーズンによる訪⽇需要の高まりがあったほか、東南アジアの一部…",
       "url": "https://www.jnto.go.jp/news/press/20261216_monthly .html",
       "published": "2026-12-16T07:15:00+00:00",
-      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "dde45139b0"
     },
@@ -339,13 +339,23 @@
     },
     {
       "source": "Travel Voice",
-      "title": "訪日客を地方へどう呼び込む？ ニューズウィークが東京サミットを開催、地域の体験づくりと宿泊・交通の課題、AI時代のホテル戦略を取材した",
+      "title": "米ニューズウィークが観光をテーマに東京サミットを開催、旅先の分散施策からAI時代の戦略まで取材した",
       "summary": "ニューズウィーク（Newsweek）が観光をテーマとした国際カンファレンスを東京で初開催。観光庁やJTB、楽天トラベル、外資ホテル大手らが登壇し、地方分散や宿泊産業の未来、AI活用を議論した。",
       "url": "https://www.travelvoice.jp/20261216-161001",
-      "published": "2026-12-16T09:00:20+00:00",
+      "published": "2026-12-16T22:57:57+00:00",
       "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/b2ac6fee-d6d6-46d1-b33a-27ced87ae203.jpeg",
       "category": "統計・市場動向",
-      "topic_group": "65031f0f1d"
+      "topic_group": "99d546b715"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "インドのホテルチェーン「OYO」親会社がIPO、企業評価額は4000億円超の可能性、近年は高級ホテル・海外事業を拡大",
+      "summary": "ロイター通信によると、インドのホテルチェーン「OYO Hotels」の親会社でソフトバンクが出資するPRISM（プリズム）は、335億ルピー（約586億円）の新規株式公開（IPO）を実施。",
+      "url": "https://www.travelvoice.jp/20261216-161032",
+      "published": "2026-12-16T23:48:11+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/b86f53f9-b23b-48e3-97f0-40b4ce1658f7.jpeg",
+      "category": "宿泊・施設",
+      "topic_group": "f696ebf719"
     },
     {
       "source": "Travel Voice",
@@ -369,16 +379,6 @@
     },
     {
       "source": "Travel Voice",
-      "title": "インドのホテルチェーン「OYO」親会社がIPO、企業評価額は4000億円超の可能性、近年は高級ホテル・海外事業を拡大",
-      "summary": "ロイター通信によると、インドのホテルチェーン「OYO Hotels」の親会社でソフトバンクが出資するPRISM（プリズム）は、335億ルピー（約586億円）の新規株式公開（IPO）を実施。",
-      "url": "https://www.travelvoice.jp/20261216-161032",
-      "published": "2026-12-16T01:45:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/b86f53f9-b23b-48e3-97f0-40b4ce1658f7.jpeg",
-      "category": "宿泊・施設",
-      "topic_group": "f696ebf719"
-    },
-    {
-      "source": "Travel Voice",
       "title": "クルーズ・オブ・ザ・イヤー2026、グランプリは「三井オーシャンサクラ」デビュークルーズ、読売旅行が準グランプリ",
       "summary": "第16回「クルーズ・オブ・ザ・イヤー2026」の受賞作品が発表。グランプリは商船三井クルーズ「三井オーシャンサクラ」デビュークルーズに。準グランプリは読売旅行。",
       "url": "https://www.travelvoice.jp/20261215-160998",
@@ -386,6 +386,16 @@
       "image_url": null,
       "category": "航空・交通",
       "topic_group": "f99229b9d2"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "ノルウェージャンクルーズ、2028年冬に「ブリス」がアジア太平洋に初就航、広島、長崎、大阪、鹿児島に初寄港、横浜発クルーズも",
+      "summary": "ノルウェージャンクルーズラインが2028/29年冬シーズンの販売を開始。「ノルウェージャン ブリス」のアジア初就航により広島や名古屋へ寄港するほか、最低価格保証を含む新運賃プランを導入する。",
+      "url": "https://www.travelvoice.jp/20261216-161046",
+      "published": "2026-12-16T09:45:47+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/54f952a2-162a-433d-ad9d-e33f5e53d204.jpg",
+      "category": "航空・交通",
+      "topic_group": "057919e63c"
     },
     {
       "source": "Travel Voice",
@@ -423,19 +433,19 @@
       "summary": "世界旅行ツーリズム協議会（WTTC）は、日本政府に「WTTCグローバル・チャンピオン・アワード」を授与。官民パートナーシップを高く評価。",
       "url": "https://www.travelvoice.jp/20261215-161020",
       "published": "2026-12-16T02:02:11+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/3862b4f4-3493-4c8e-aa90-33b572b9f9a5.png",
+      "image_url": null,
       "category": "政策・制度",
       "topic_group": "abd76c15fe"
     },
     {
-      "source": "Travel Voice",
-      "title": "ブッキング・ドットコム経由で予約した旅行者の経済効果を発表、訪日・国内客の消費は3.1兆円、訪日客は宿泊・飲食に6割",
-      "summary": "ブッキング・ドットコムは、ツーリズム・エコノミクスが分析した調査レポート「Economic impact supported by Booking.com in Japan」を発表。2025年の日本での旅行者消費額は3.1兆円と推計。",
-      "url": "https://www.travelvoice.jp/20261215-161016",
-      "published": "2026-12-16T00:17:50+00:00",
-      "image_url": null,
+      "source": "やまとごころ.jp",
+      "title": "2026年11月訪日客数362万人で11月過去最高、韓国は単独市場初の1000万人突破",
+      "summary": "日本政府観光局（JNTO）が発表した2026年11月の訪日外国人旅行者数（推計値）は362万3300人で、前年同月比3.0％増となり、11月として過去最高を記録した。10月の0.4％増に続き、2カ月連続で前年同月を上回っ…",
+      "url": "https://yamatogokoro.jp/inbound_data/61961/",
+      "published": "2026-12-16T23:00:47+00:00",
+      "image_url": "https://yamatogokoro.jp/inbound/wp-content/uploads/2026/12/rifqy-DCO0K-SEyHU-unsplash.jpg",
       "category": "統計・市場動向",
-      "topic_group": "8bd00d501c"
+      "topic_group": "8396e3639c"
     },
     {
       "source": "やまとごころ.jp",
@@ -548,24 +558,44 @@
       "topic_group": "a12a061b73"
     },
     {
-      "source": "やまとごころ.jp",
-      "title": "福岡県大川市「藩境のまち」に学ぶ、歴史的まちなみの保存と観光活用の両立",
-      "summary": "国内のさまざまな地域で、少子高齢化や人口減少により、100年を超す歴史的建造物や文化財などの保存・継承が難しくなり、昔ながらのまちなみが失われつつある。今回は、「後世にまちなみと暮らし、文化を残したい」という思いで活動し…",
-      "url": "https://yamatogokoro.jp/column/inbound-kyushu/61768/",
-      "published": "2026-11-29T23:00:55+00:00",
-      "image_url": null,
-      "category": "地域・DMO",
-      "topic_group": "f2a58e9110"
+      "source": "訪日ラボ",
+      "title": "【2025年】グラフでわかる訪日外国人が訪れる都道府県ランキング 訪問者数・宿泊者数・消費額・消費単価を比較",
+      "summary": "2026年の インバウンド市場 は、訪日 中国 人客数が減少しながらも市場の多様化が進み、10月に 訪日外客数 3,464万人を突破しています。 本記事では、日本の インバウンド の現在地を把握するため、 観光庁 が発表した2025年のデータをまとめました。 また、 訪日外国人 が滞在中に訪れる 都…",
+      "url": "https://honichi.com/news/2026/12/17/todofuken-ranking2025/?utm_source=rss",
+      "published": "2026-12-17T01:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14855/main_todofuken-ranking2025_img.png",
+      "category": "統計・市場動向",
+      "topic_group": "af247fccd6"
     },
     {
-      "source": "時事ドットコム",
-      "title": "１１月訪日客、３６２万人 紅葉シーズンで増、過去最高に―政府観光局",
-      "summary": "",
-      "url": "https://www.jiji.com/jc/article?k=2026121601034&g=eco",
-      "published": "2026-12-16T16:47:00+09:00",
-      "image_url": "https://www.jiji.com/news2/kiji_photos/202612/20261216ax08S_o.jpg",
+      "source": "訪日ラボ",
+      "title": "楽天トラベル、年末年始の旅行動向を発表 訪日旅行客の予約泊数は前年比1.3倍、青森が人気増",
+      "summary": "楽天グループ株式会社は12月3日、運営する旅行予約 サービス 「 楽天トラベル 」の年末年始の旅行動向を発表しました。 2026年12月26日～2027年1月3日の9日間を対象にしたもので、訪日旅行客の予約泊数は前年同期比約1.3倍*となっています。 なお、同社は訪日旅行客の伸びが サービス 全体の…",
+      "url": "https://honichi.com/news/2026/12/17/rakuten-travel-newyearholiday/?utm_source=rss",
+      "published": "2026-12-17T00:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14952/main_rakuten-travel-newyearholiday_img.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "7ad1854ce6"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "小規模DMOこそAIを大胆に利活用しよう 北米のDMOに学ぶAIとの付き合い方【ココが違う！海外DMOのリアル vol.8】",
+      "summary": "連載：ココが違う！海外 DMO のリアル 北米 を中心とした海外 DMO の事情に詳しい公益社団法人 日本観光振興協会 大須賀氏より、海外 DMO の「リアルな取り組み」をお届けしていく連載。 海外 DMO との違いから日本の DMO における課題をあぶり出すとともに、今後取るべき方針や具体的な施策…",
+      "url": "https://honichi.com/news/2026/12/17/north-america-dmo_8/?utm_source=rss",
+      "published": "2026-12-16T23:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14942/main_north-america-dmo_8_img.jpg",
       "category": "政策・制度",
-      "topic_group": "b728031ca8"
+      "topic_group": "712e49b7e8"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "世界で最も混雑する空港ランキング2026、羽田は3位を維持（OAG）",
+      "summary": "航空データ分析企業のOAGは、2026年の「世界でもっとも混雑する空港 ランキング 」を発表しました。 羽田空港 は5,520万席で前年と同じ3位を維持し、日本で唯一トップ10入りを果たしました。 なお、本調査は2026年1月から12月までの出発便の提供座席数（国内線・国際線の合計）をもとに算出され…",
+      "url": "https://honichi.com/news/2026/12/17/oag-busiest-airports2026/?utm_source=rss",
+      "published": "2026-12-16T22:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14951/main_mos-design-sphTv9u1fCc-unsplash.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "7132179cb7"
     },
     {
       "source": "訪日ラボ",
@@ -575,7 +605,7 @@
       "published": "2026-12-16T07:49:00+00:00",
       "image_url": "https://static.honichi.com/uploads/entry/image/14953/main_032fe687f7c6547616c279f196d5f810.png",
       "category": "統計・市場動向",
-      "topic_group": "dd1c927760"
+      "topic_group": "8396e3639c"
     },
     {
       "source": "訪日ラボ",
@@ -636,46 +666,6 @@
       "image_url": "https://static.honichi.com/uploads/entry/image/14941/main_iata202610_img.jpg",
       "category": "統計・市場動向",
       "topic_group": "87c04a7d01"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "「持続可能な観光の優良事例100選2026」に日本から17地域が選出 上高地・柳川・三豊など",
-      "summary": "オランダに拠点を置く国際認証団体のグリーン・デスティネーションズ（Green Destinations）は、持続可能な観光の優良 事例 を選ぶ「2026 Top 100 Good Practice Stories」を発表しました。 これは、環境保全や地域課題の解決につながる世界各地の先進的な取り組み…",
-      "url": "https://honichi.com/news/2026/12/15/green-destinations2026/?utm_source=rss",
-      "published": "2026-12-15T00:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14944/main_joris-beugels-AZcuCaacyK0-unsplash.jpg",
-      "category": "地域・DMO",
-      "topic_group": "3a62e86ccf"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "【今週の注目記事5選】旅客税財源は1,800億円に 観光庁、27年度予算の使途案と中長期の観光課題を明示 ほか",
-      "summary": "訪日ラボ編集部です。本シリーズでは、 この1週間に公開した記事の中から、 インバウンド 担当者が読んでおきたい注目の記事 を厳選してお届けします。 最新トレンドの把握や、 マーケティング 活動にぜひともご活用ください。 目次 今週の注目記事5選 1. 旅客税財源は1,800億円に 観光庁、27年度予…",
-      "url": "https://honichi.com/news/2026/12/15/weekmatome_20261215/?utm_source=rss",
-      "published": "2026-12-14T23:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14946/main_72e8ce718cff78bce867efd78e2b0ea6.png",
-      "category": "政策・制度",
-      "topic_group": "993dacbf6e"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "HIS、日本相撲協会とオフィシャルパートナー契約を締結 訪日客向け相撲ツーリズムを推進へ",
-      "summary": "株式会社エイチ・アイ・エス（以下、HIS）は11月30日、公益財団法人日本相撲協会とオフィシャルパートナー契約を締結したと発表しました。 2027年一月場所を皮切りに、国内および 訪日外国人 向けの観戦ツアーを順次展開する方針です。 関連記事： HIS、2030年の総取扱高1兆円に向けインバウンド強…",
-      "url": "https://honichi.com/news/2026/12/15/his-sumo-partner/?utm_source=rss",
-      "published": "2026-12-14T22:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14943/main_harman-tatla-wZaToYyb0Fk-unsplash.jpg",
-      "category": "政策・制度",
-      "topic_group": "a53f08ece6"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "TOURISE、2030年に向けた旅行者の変化に関する報告書を発表 AI活用やアジア需要の拡大などに言及",
-      "summary": "観光業界の国際 プラットフォーム である「TOURISE」は11月18日、世界の旅行者の意識変化と2030年に向けた観光産業の展望をまとめたレポート「The Future Traveller」を発表しました。 同レポートは調査会社のユーロモニター・インターナショナルと共同で作成したもので、消費者調査…",
-      "url": "https://honichi.com/news/2026/12/15/tourise-future-traveller/?utm_source=rss",
-      "published": "2026-12-14T21:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14947/main_glenn-carstens-peters-RLw-UC03Gwc-unsplash.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "a37c0bf428"
     }
   ]
 }
