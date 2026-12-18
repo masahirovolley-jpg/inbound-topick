@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:47:10.962547+00:00",
+  "updated_at": "2026-12-18T00:36:03.676335+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -33,7 +33,7 @@
       "summary": "",
       "url": "https://www.jnto.go.jp/news/info/post_1.html",
       "published": "2026-12-16T08:32:00+00:00",
-      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "898dc392c8"
     },
@@ -179,13 +179,23 @@
     },
     {
       "source": "観光庁",
-      "title": "持続可能で強靱な観光国際年2027に係る活動の登録の募集を開始します 観光施設 自治体・DMO 旅行業 宿泊業 交通 一般の方 その他観光関係者",
+      "title": "令和８年「コンベンションビューロー等機能高度化促進事業 第3回、第4回オンラインセミナー」参加者募集",
+      "summary": "",
+      "url": "https://www.mlit.go.jp/kankocho/topics09_00010.html",
+      "published": "2026-12-18",
+      "image_url": "https://www.mlit.go.jp/kankocho/content/810004410.png",
+      "category": "業界ニュース",
+      "topic_group": "11d9018729"
+    },
+    {
+      "source": "観光庁",
+      "title": "「持続可能で強靱な観光国際年2027」に係る活動の募集を開始します 観光施設 自治体・DMO 旅行業 宿泊業 交通 一般の方 その他観光関係者",
       "summary": "",
       "url": "https://www.mlit.go.jp/kankocho/kobo07_00012.html",
       "published": "2026-12-16",
       "image_url": null,
       "category": "統計・市場動向",
-      "topic_group": "cb5a9a7130"
+      "topic_group": "36458ce17a"
     },
     {
       "source": "観光庁",
@@ -195,7 +205,7 @@
       "published": "2026-12-16",
       "image_url": null,
       "category": "サステナブル",
-      "topic_group": "cb5a9a7130"
+      "topic_group": "36458ce17a"
     },
     {
       "source": "観光庁",
@@ -269,16 +279,6 @@
     },
     {
       "source": "観光庁",
-      "title": "ウェビナー「稼働率・顧客満足度を上げる！経営戦略としてのユニバーサルデザイン」を開催します！",
-      "summary": "",
-      "url": "https://www.mlit.go.jp/kankocho/topics06_00069.html",
-      "published": "2026-12-07",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "d9f1171f7e"
-    },
-    {
-      "source": "観光庁",
       "title": "第１回日比観光合同作業部会の開催 ～観光分野における協力の強化、促進及び発展に向けて～",
       "summary": "",
       "url": "https://www.mlit.go.jp/kankocho/news03_00034.html",
@@ -339,103 +339,103 @@
     },
     {
       "source": "Travel Voice",
-      "title": "米ニューズウィークが観光をテーマに東京サミットを開催、旅先の分散施策からAI時代の戦略まで取材した",
-      "summary": "ニューズウィーク（Newsweek）が観光をテーマとした国際カンファレンスを東京で初開催。観光庁やJTB、楽天トラベル、外資ホテル大手らが登壇し、地方分散や宿泊産業の未来、AI活用を議論した。",
-      "url": "https://www.travelvoice.jp/20261216-161001",
-      "published": "2026-12-16T22:57:57+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/b2ac6fee-d6d6-46d1-b33a-27ced87ae203.jpeg",
+      "title": "日本の武道をどう観光につなぐ？ 体験で終わらせず、文化継承を支える「武道ツーリズム」へ【コラム】",
+      "summary": "日本観光振興協会理事長の最明仁氏によるコラム。今回は、日本の武道が持つ観光資源としての可能性を考察。単なる体験商品として消費するのではなく、精神性や歴史を伝え、指導者や道場、後継者育成に還元する「武道ツーリズム」のあり方を探る。",
+      "url": "https://www.travelvoice.jp/20261217-161004",
+      "published": "2026-12-17T19:45:02+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/a551cbf1-82c2-4179-af9b-103966b73a78.JPG",
+      "category": "業界ニュース",
+      "topic_group": "5f83c9f0da"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "日本のDMOが進むべき5つの方向性、EYがレポート発表、英国の「訪問経済」に学ぶ、単なる誘客でなく地域経済をつなぐ観光地経営へ",
+      "summary": "EYストラテジー・アンド・コンサルティング（EYSC）は、「英国の観光地経営からみた日本のDMOが進むべき方向性」リポートを発表し、5つの方向性を示した。",
+      "url": "https://www.travelvoice.jp/20261217-161049",
+      "published": "2026-12-17T23:31:36+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2020/05/635358da-374c-4f73-b684-c039a63367c0.jpg",
+      "category": "地域・DMO",
+      "topic_group": "ea46639558"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "SNSの動画閲覧きっかけに訪問経験は17％、旅先で生成AIに相談したい内容は、行程15％、グルメ14.7％ ―JTB総合研究所",
+      "summary": "JTB総合研究所は、「テクノロジーの進化と旅行に関する調査（2026）」の結果を発表。AI関連サービス全般の利用経験が前年比8.8ポイント増の67.5％に。",
+      "url": "https://www.travelvoice.jp/20261211-160904",
+      "published": "2026-12-17T23:49:14+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/01/1bd2a9f7-e2f8-4dab-aa1c-630b79fc18ce.jpg",
       "category": "統計・市場動向",
-      "topic_group": "99d546b715"
+      "topic_group": "6f8b2e4edc"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "スペインの国際観光見本市「FITUR 2027」、旅行テック分野に過去最多の122社が出展へ、日本勢は過去最多、関西観光本部が初参加（PR）",
+      "summary": "（PR）スペイン・マドリードで2027年1月20日から24日まで国際観光見本市「FITUR 2027」が開催される。旅行テクノロジー部門は前年比9％増の過去最多122社。日本からはJNTO、東京観光財団、初参加の関西観光本部が出展し、旅行会社のバイヤーも参加する。",
+      "url": "https://www.travelvoice.jp/20261217-161003",
+      "published": "2026-12-17T02:03:34+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/01/93b36aad-57c1-4cc2-88de-03b7b04a38fe.JPG",
+      "category": "統計・市場動向",
+      "topic_group": "74c42516f9"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "JAL、国内線の忘れ物をスムーズに返還へ、AI画像認識を活用、他空港や交通事業者の保管品も一括検索",
+      "summary": "JALは2026年12月16日、国内線機内やラウンジに「落とし物クラウドfind」を導入した。24時間多言語対応のチャット相談や他事業者との横断検索が可能となり、月間約1万3千件の忘れ物の早期返還を目指す。",
+      "url": "https://www.travelvoice.jp/20261217-161033",
+      "published": "2026-12-17T07:12:50+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2023/07/ba27e638-64fc-495a-8cf7-69bc3239a9cf.jpg",
+      "category": "航空・交通",
+      "topic_group": "ffdd65085f"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "ナビタイム、生成AIで最新のルート案内を可能に、旅行計画や出張手配での誤回答を抑制へ、共通規格「MCP」に対応",
+      "summary": "ナビタイムジャパンは、2026年12月17日より「NAVITIME API」を共通規格MCPに対応させる。生成AIとの連携が容易になり、自然言語による高精度な経路探索や混雑予測の提供が可能となる。",
+      "url": "https://www.travelvoice.jp/20261217-161053",
+      "published": "2026-12-17T07:11:55+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/d5a9d406-5239-4829-aeb0-7f702379a467.jpg",
+      "category": "AI・デジタル",
+      "topic_group": "19906a6d87"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "鹿島アントラーズ、AIチャット搭載の3Dデジタル地図を公開、スタジアム内の移動や周辺の観光情報など案内、試合前後の地域回遊を後押し",
+      "summary": "サッカーJ1・鹿島アントラーズは、AIチャット機能を備えた3Dデジタルマップを公開。メルカリスタジアムの経路案内や周辺5市の観光情報を一つにまとめ、試合前後の地域回遊を後押し。",
+      "url": "https://www.travelvoice.jp/20261217-161028",
+      "published": "2026-12-17T01:35:06+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/4cf30f37-7380-4dc2-bedd-2bb1478dd1f7.jpg",
+      "category": "地域・DMO",
+      "topic_group": "4dc7c333bc"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "LINEで鉄道の運行情報をリアルタイムで確認可能に、地図上で周辺路線の遅延や運休を把握、「Yahoo!路線情報」そミニアプリで提供",
+      "summary": "LINEヤフーは、「Yahoo!路線情報」のLINEミニアプリの提供を開始。列車の運行情報を地図上で確認し、遅れや運休時の代替ルート探しもスムーズに。",
+      "url": "https://www.travelvoice.jp/20261217-161036",
+      "published": "2026-12-17T01:30:08+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/fd6e05cc-ae64-4012-a605-0a27303ecfda.png",
+      "category": "航空・交通",
+      "topic_group": "bb3e040154"
     },
     {
       "source": "Travel Voice",
       "title": "インドのホテルチェーン「OYO」親会社がIPO、企業評価額は4000億円超の可能性、近年は高級ホテル・海外事業を拡大",
       "summary": "ロイター通信によると、インドのホテルチェーン「OYO Hotels」の親会社でソフトバンクが出資するPRISM（プリズム）は、335億ルピー（約586億円）の新規株式公開（IPO）を実施。",
       "url": "https://www.travelvoice.jp/20261216-161032",
-      "published": "2026-12-16T23:48:11+00:00",
+      "published": "2026-12-17T06:42:21+00:00",
       "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/b86f53f9-b23b-48e3-97f0-40b4ce1658f7.jpeg",
       "category": "宿泊・施設",
       "topic_group": "f696ebf719"
     },
     {
       "source": "Travel Voice",
-      "title": "【図解】訪日外国人数、2026年11月は同月最多の362万人、韓国が単独市場で初めて累計1000万人超え ―日本政府観光局（速報）",
-      "summary": "2026年11月の訪日外国人旅行者数は362万人。11月までの累計で、単独市場として初の1000万人を超えた韓国をはじめ9市場で年間最多を更新するも、通年のプラス成長には黄信号。",
-      "url": "https://www.travelvoice.jp/20261216-161043",
-      "published": "2026-12-16T08:42:02+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2025/06/07d672d0-3790-42ec-828b-40f2b3952031.jpg",
+      "title": "米ニューズウィークが観光をテーマに東京サミットを開催、旅先の分散施策からAI時代の戦略まで取材した",
+      "summary": "ニューズウィーク（Newsweek）が観光をテーマとした国際カンファレンスを東京で初開催。観光庁やJTB、楽天トラベル、外資ホテル大手らが登壇し、地方分散や宿泊産業の未来、AI活用を議論した。",
+      "url": "https://www.travelvoice.jp/20261216-161001",
+      "published": "2026-12-16T22:57:57+00:00",
+      "image_url": null,
       "category": "統計・市場動向",
-      "topic_group": "8396e3639c"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "【図解】日本人出国者数、2026年11月は2.6％減の130万人、3カ月ぶりに前年割れ ―日本政府観光局（速報）",
-      "summary": "日本政府観光局（JNTO）によると、2026年11月の日本人出国者数（推計値）は130万人。3カ月ぶりに前年割れに。",
-      "url": "https://www.travelvoice.jp/20261216-161044",
-      "published": "2026-12-16T08:44:26+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/01/74f72b93-d687-4b0a-8efd-85d955a4967a.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "8396e3639c"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "クルーズ・オブ・ザ・イヤー2026、グランプリは「三井オーシャンサクラ」デビュークルーズ、読売旅行が準グランプリ",
-      "summary": "第16回「クルーズ・オブ・ザ・イヤー2026」の受賞作品が発表。グランプリは商船三井クルーズ「三井オーシャンサクラ」デビュークルーズに。準グランプリは読売旅行。",
-      "url": "https://www.travelvoice.jp/20261215-160998",
-      "published": "2026-12-16T01:40:07+00:00",
-      "image_url": null,
-      "category": "航空・交通",
-      "topic_group": "f99229b9d2"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "ノルウェージャンクルーズ、2028年冬に「ブリス」がアジア太平洋に初就航、広島、長崎、大阪、鹿児島に初寄港、横浜発クルーズも",
-      "summary": "ノルウェージャンクルーズラインが2028/29年冬シーズンの販売を開始。「ノルウェージャン ブリス」のアジア初就航により広島や名古屋へ寄港するほか、最低価格保証を含む新運賃プランを導入する。",
-      "url": "https://www.travelvoice.jp/20261216-161046",
-      "published": "2026-12-16T09:45:47+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/54f952a2-162a-433d-ad9d-e33f5e53d204.jpg",
-      "category": "航空・交通",
-      "topic_group": "057919e63c"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "高級クルーズのバイキング、2028年春の日本発着を発売開始、日本語対応スタッフは外国客船で最大規模、霧島・隼人港に初寄港",
-      "summary": "バイキング・ジャパンは、2028年春の「バイキング・ネプチューン」日本発着クルーズの一般発売を開始。「祈りの島・五島と、異国情緒あふれる南九州9日間」が追加。",
-      "url": "https://www.travelvoice.jp/20261216-161031",
-      "published": "2026-12-16T01:35:07+00:00",
-      "image_url": null,
-      "category": "航空・交通",
-      "topic_group": "1f528689cf"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "ニューヨークの最高級ホテル「ザ・カーライル」が日本初進出、2032年に東京・京橋に開業へ、地上35階建て再開発ビルに全83室",
-      "summary": "東京建物は2032年、東京・京橋に日本初進出となるホテル「The Carlyle Tokyo」を開業する。全83室の客室とライブダイニングを備え、食と音楽を通じた新たな社交文化を創出する。",
-      "url": "https://www.travelvoice.jp/20261216-161034",
-      "published": "2026-12-16T01:38:38+00:00",
-      "image_url": null,
-      "category": "宿泊・施設",
-      "topic_group": "a64276335f"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "米国ホテルマネージャーの91％が毎日AI活用、日本は35％、「ホスピタリティテックEXPO」で取材した、業務効率化から最新技術まで",
-      "summary": "「第1回 ホスピタリティテックEXPO」が2026年12月2日～4日に開催。国際会議「HITEC Tokyo」が日本で初開催されたほか、各分野の有識者が、AIによる旅行者行動の変化や観光DXの現在地について特別講演をおこなた。",
-      "url": "https://www.travelvoice.jp/20261215-161013",
-      "published": "2026-12-16T08:46:50+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/9b3e9809-03c8-49d2-ac51-40a75052665c.jpg",
-      "category": "宿泊・施設",
-      "topic_group": "e924c3e90d"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "世界旅行ツーリズム協議会（WTTC）、日本政府を表彰、観光分野の官民連携を評価、2026年のインバウンド消費は10兆円と予測",
-      "summary": "世界旅行ツーリズム協議会（WTTC）は、日本政府に「WTTCグローバル・チャンピオン・アワード」を授与。官民パートナーシップを高く評価。",
-      "url": "https://www.travelvoice.jp/20261215-161020",
-      "published": "2026-12-16T02:02:11+00:00",
-      "image_url": null,
-      "category": "政策・制度",
-      "topic_group": "abd76c15fe"
+      "topic_group": "99d546b715"
     },
     {
       "source": "やまとごころ.jp",
@@ -443,9 +443,9 @@
       "summary": "日本政府観光局（JNTO）が発表した2026年11月の訪日外国人旅行者数（推計値）は362万3300人で、前年同月比3.0％増となり、11月として過去最高を記録した。10月の0.4％増に続き、2カ月連続で前年同月を上回っ…",
       "url": "https://yamatogokoro.jp/inbound_data/61961/",
       "published": "2026-12-16T23:00:47+00:00",
-      "image_url": "https://yamatogokoro.jp/inbound/wp-content/uploads/2026/12/rifqy-DCO0K-SEyHU-unsplash.jpg",
+      "image_url": null,
       "category": "統計・市場動向",
-      "topic_group": "8396e3639c"
+      "topic_group": "e99f9e0b4a"
     },
     {
       "source": "やまとごころ.jp",
@@ -559,6 +559,26 @@
     },
     {
       "source": "訪日ラボ",
+      "title": "【12月3週 人気記事】訪日数半減も、全市場では3位 中国市場の現在地をファーウェイジャパンに聞く ほか｜インバウンドニュース週間アクセスTOP5",
+      "summary": "この1週間でアクセス数が多かった、 インバウンドニュース の ランキング を発表します！ 見逃している記事があれば、この機会にぜひご覧ください。 目次 週間アクセスランキング トップ5 1位. 訪日数半減も、全市場では3位 中国市場の現在地をファーウェイジャパンに聞く 2位. 奈良県の2025年外国…",
+      "url": "https://honichi.com/news/2026/12/18/accessranking_20261218/?utm_source=rss",
+      "published": "2026-12-17T23:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14956/main_dba9a5c326320a129ae367106a4476b8.png",
+      "category": "統計・市場動向",
+      "topic_group": "7e74d1396f"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "長野・上高地、外国人延べ宿泊者が前年比24％増に 台湾が約4割を占める",
+      "summary": "長野県 松本市 は11月25日、市長による定例記者会見で、上高地の2026年の来訪者数が23年ぶりに180万人を超えたと発表しました。 また、上高地における外国人の 延べ宿泊者数 が前年比24％増となり、 台湾 が全体の39.3％を占めてもっとも多くなったことがわかりました。 関連記事： 「持続可能…",
+      "url": "https://honichi.com/news/2026/12/18/kamikochi-inbound/?utm_source=rss",
+      "published": "2026-12-17T22:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14958/main_AdobeStock_441752872.jpeg",
+      "category": "統計・市場動向",
+      "topic_group": "3d2f325323"
+    },
+    {
+      "source": "訪日ラボ",
       "title": "【2025年】グラフでわかる訪日外国人が訪れる都道府県ランキング 訪問者数・宿泊者数・消費額・消費単価を比較",
       "summary": "2026年の インバウンド市場 は、訪日 中国 人客数が減少しながらも市場の多様化が進み、10月に 訪日外客数 3,464万人を突破しています。 本記事では、日本の インバウンド の現在地を把握するため、 観光庁 が発表した2025年のデータをまとめました。 また、 訪日外国人 が滞在中に訪れる 都…",
       "url": "https://honichi.com/news/2026/12/17/todofuken-ranking2025/?utm_source=rss",
@@ -605,7 +625,7 @@
       "published": "2026-12-16T07:49:00+00:00",
       "image_url": "https://static.honichi.com/uploads/entry/image/14953/main_032fe687f7c6547616c279f196d5f810.png",
       "category": "統計・市場動向",
-      "topic_group": "8396e3639c"
+      "topic_group": "e99f9e0b4a"
     },
     {
       "source": "訪日ラボ",
@@ -646,26 +666,6 @@
       "image_url": "https://static.honichi.com/uploads/entry/image/14949/main_16ccd4ba9812394c28bb85e2521e9144.png",
       "category": "統計・市場動向",
       "topic_group": "9854ec9763"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "関西エアポート、中国減の影響受けるも営業収益は前年比10％減にとどまる（2026年度中間決算）",
-      "summary": "関西 エアポート株式会社は11月30日、2026年度の中間連結 決算 （2026年4月～9月）を発表しました。 中国 の渡航自粛要請による影響で国際線航空需要が減少した結果、前年度比で減収減益となりました。 一方で、 中国 以外の インバウンド が堅調に推移したことや、 関西国際空港 の第1ターミナ…",
-      "url": "https://honichi.com/news/2026/12/16/kansaiairport202612/?utm_source=rss",
-      "published": "2026-12-15T22:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14945/main_AdobeStock_804308643_Editorial_Use_Only.jpeg",
-      "category": "統計・市場動向",
-      "topic_group": "c747281ea9"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "10月の世界航空需要は0.3％減 欧州～アジア路線は11.2％増も中東は7.2％減【IATA旅客需要データ 2026年10月】",
-      "summary": "国際航空運送協会 （ IATA ）は11月30日、2026年10月の世界の航空旅客需要データを発表しました。 10月の総旅客需要（RPK）は前年同月比0.3％減となり、3か月連続で前年を下回りました。 中東 地域の航空会社を除いた需要は同0.7％増となっています。総供給量（ASK）は同0.5％増とな…",
-      "url": "https://honichi.com/news/2026/12/15/iata202610/?utm_source=rss",
-      "published": "2026-12-15T01:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14941/main_iata202610_img.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "87c04a7d01"
     }
   ]
 }
