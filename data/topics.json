@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:53:31.427253+00:00",
+  "updated_at": "2026-12-21T00:24:20.246242+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -183,7 +183,7 @@
       "summary": "",
       "url": "https://www.mlit.go.jp/kankocho/topics09_00010.html",
       "published": "2026-12-18",
-      "image_url": "https://www.mlit.go.jp/kankocho/content/810004410.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "11d9018729"
     },
@@ -339,23 +339,23 @@
     },
     {
       "source": "Travel Voice",
-      "title": "猛暑が変える欧州の観光、今夏の死者は推計5万人超、涼しい旅先への需要や観光都市の対応とは？【外電】",
+      "title": "猛暑が変える欧州の観光、今夏の死者は推計5万人超、イベント中止や延期、日陰ルート地図アプリも登場【外電】",
       "summary": "米観光産業ニュース「Skift（スキフト）」は、今夏熱波に見舞われた欧州の観光市場についてレポート。パリなど人気観光都市では対策を打ち出し、涼しい場所を探すように呼びかけた。",
       "url": "https://www.travelvoice.jp/20261219-160743",
-      "published": "2026-12-18T13:20:41+00:00",
+      "published": "2026-12-20T23:56:51+00:00",
       "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/04/cf91f42c-09f3-467b-9893-4b9f619a5c57.jpg",
       "category": "統計・市場動向",
-      "topic_group": "799359e38f"
+      "topic_group": "126f5ff6bb"
     },
     {
       "source": "Travel Voice",
-      "title": "欧州の空港、新たな出入国管理システムで「容認しがたい待ち時間」、3時間を超えることも、航空4団体が改善を要請、観光消費7.4兆円の損失リスクも",
+      "title": "ヨーロッパの空港、新たな出入国管理システムで「容認しがたい待ち時間」、3時間を超えることも、常態化すれば観光消費7.4兆円の損失",
       "summary": "ロイター通信によると、欧州の航空会社および空港関連団体は、欧州委員会とEU加盟国に対して、EUの新たなデジタル国境管理システムにおける欠陥の是正を要求。乗客の長時間にわたる遅延や乗り遅れが発生と警告。",
       "url": "https://www.travelvoice.jp/20261218-161059",
-      "published": "2026-12-18T13:19:15+00:00",
+      "published": "2026-12-20T23:48:02+00:00",
       "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/f9622688-70bd-4a61-a0d6-1c54cb85fa9e.jpeg",
       "category": "政策・制度",
-      "topic_group": "66b222904e"
+      "topic_group": "19ed06f40a"
     },
     {
       "source": "Travel Voice",
@@ -403,7 +403,7 @@
       "summary": "琴平バスは、欧米豪の旅行者向けに英語ガイド付き3ツアーを販売。早朝のお遍路体験や製麺所訪問、夜の酒蔵貸切などの観光体験プラン提供。需要分散で滞在型観光に転換。",
       "url": "https://www.travelvoice.jp/20261216-160990",
       "published": "2026-12-18T01:40:07+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/39f58d9f-6f03-4c1f-bc89-2c1d39c7f486.png",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "eb999b1597"
     },
@@ -413,7 +413,7 @@
       "summary": "福岡地所らが進める「清流公園」の整備事業にて、2027年1月9日に南端エリアが供用開始される。新設の広場や商業施設、光と音の演出を導入し、天神と博多をつなぐ新たな都市観光拠点の形成を目指す。",
       "url": "https://www.travelvoice.jp/20261218-161002",
       "published": "2026-12-18T01:30:08+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/ea13b3a0-0745-4c72-a27d-471505373bf8.png",
+      "image_url": null,
       "category": "宿泊・施設",
       "topic_group": "225a92a766"
     },
@@ -436,6 +436,156 @@
       "image_url": null,
       "category": "地域・DMO",
       "topic_group": "ea46639558"
+    },
+    {
+      "source": "やまとごころ.jp",
+      "title": "読者の声で振り返る2026年、7割超が増収見込みも人材確保が最大の課題",
+      "summary": "2026年も残すところあとわずかとなった。訪日外国人旅行者数は引き続き高い水準で推移し、インバウンド消費額も過去最高ペースで伸びている。ただ、その内訳を見ると、中国市場の大幅な縮小など、インバウンド市場には大きな変化が見…",
+      "url": "https://yamatogokoro.jp/report/61969/",
+      "published": "2026-12-20T23:00:18+00:00",
+      "image_url": "https://yamatogokoro.jp/inbound/wp-content/uploads/2026/12/202612_reader_survey_2026_l.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "2245404091"
+    },
+    {
+      "source": "やまとごころ.jp",
+      "title": "2026年11月訪日客数362万人で11月過去最高、韓国は単独市場初の1000万人突破",
+      "summary": "日本政府観光局（JNTO）が発表した2026年11月の訪日外国人旅行者数（推計値）は362万3300人で、前年同月比3.0％増となり、11月として過去最高を記録した。10月の0.4％増に続き、2カ月連続で前年同月を上回っ…",
+      "url": "https://yamatogokoro.jp/inbound_data/61961/",
+      "published": "2026-12-16T23:00:47+00:00",
+      "image_url": null,
+      "category": "統計・市場動向",
+      "topic_group": "e99f9e0b4a"
+    },
+    {
+      "source": "やまとごころ.jp",
+      "title": "地域資源を体験にする ―DMC／ツアーオペレーターの商品開発の実務【連載#4】",
+      "summary": "連載第3回では、DMC／ツアーオペレーター事業において、BtoB、BtoCそれぞれの特徴を踏まえ、地域との協業を含むマーケティング戦略の策定について解説しました。 今回は、そのマーケティング戦略を踏まえた「商品（Prod…",
+      "url": "https://yamatogokoro.jp/column/local-tourism/61898/",
+      "published": "2026-12-15T23:00:12+00:00",
+      "image_url": null,
+      "category": "地域・DMO",
+      "topic_group": "58388b5b9e"
+    },
+    {
+      "source": "やまとごころ.jp",
+      "title": "【体験レポ】訪日客から4.99の高評価を得る書道体験、支持される理由は「異文化コミュニケーション」にあり",
+      "summary": "2026年12月、日本の「書道」がユネスコ無形文化遺産に登録されました。そんな書道を通して、世界各国からの訪日客を魅了している書道教室が、東京・虎ノ門にあります。 書道師範の伊東天真さんが2017年にAirbnbで提供を…",
+      "url": "https://yamatogokoro.jp/column/experience-report/61869/",
+      "published": "2026-12-14T23:00:13+00:00",
+      "image_url": null,
+      "category": "AI・デジタル",
+      "topic_group": "9e2ace66c8"
+    },
+    {
+      "source": "やまとごころ.jp",
+      "title": "「きれい」なだけでは、旅行者の心は動かない。2027年、観光の現場で考えたいAIの使い方",
+      "summary": "多言語の案内文やSNSの投稿、口コミへの返信まで、観光の現場で生成AIを使える場面はずいぶん増えました。私自身、仕事でも私生活でも毎日使っていますが、人手も予算も時間も限られるなか、本当に助かっています。 ただ最近、気に…",
+      "url": "https://yamatogokoro.jp/column/shiitakecreative-diversity/61881/",
+      "published": "2026-12-13T23:00:28+00:00",
+      "image_url": null,
+      "category": "政策・制度",
+      "topic_group": "3d5c832701"
+    },
+    {
+      "source": "やまとごころ.jp",
+      "title": "インバウンド向け観光PR動画を地域の「映像資産」に。TVCM制作のプロが追求する、共感を生む映像づくり",
+      "summary": "訪日外国人旅行者が増えるなか、地域の魅力を海外にどう伝え、旅行先としての関心を育てていくかが問われている。観光PR動画やSNSを活用する自治体・観光事業者も多いが、映像を単発のキャンペーンで終わらせず、地域のブランドイメ…",
+      "url": "https://yamatogokoro.jp/column/kaisetsu/61866/",
+      "published": "2026-12-11T01:00:00+00:00",
+      "image_url": null,
+      "category": "地域・DMO",
+      "topic_group": "f20d301f46"
+    },
+    {
+      "source": "やまとごころ.jp",
+      "title": "2026年国慶節の中国人海外旅行、韓国が人気渡航先首位に。長期滞在や欧州周遊も拡大ーDragon Trail調査",
+      "summary": "中国の国慶節連休における海外旅行動向について、中国を本拠とするマーケティング・ソリューション会社であるDragon Trail Internationalがウェビナーで分析結果を発表した。2026年は韓国が人気渡航先の首…",
+      "url": "https://yamatogokoro.jp/inbound_data/61844/",
+      "published": "2026-12-09T23:00:09+00:00",
+      "image_url": null,
+      "category": "統計・市場動向",
+      "topic_group": "4a5ce4a8d8"
+    },
+    {
+      "source": "やまとごころ.jp",
+      "title": "免税リファンド方式への訪日客の反応は？SNSから見えた店舗対応の課題と次の一手",
+      "summary": "2026年11月1日、日本の免税制度が、店頭で税を差し引く方式から、出国時に返金する「リファンド方式」に変わりました。旅行者はこれまでにない手続きをすることになり、免税をあきらめたり、買い物を控えたりする人が出るのではな…",
+      "url": "https://yamatogokoro.jp/column/shiitakecreative-diversity/61824/",
+      "published": "2026-12-08T23:00:47+00:00",
+      "image_url": null,
+      "category": "政策・制度",
+      "topic_group": "2552643c38"
+    },
+    {
+      "source": "やまとごころ.jp",
+      "title": "元アイドルの訪日ガイドが実践するエンタメ性あふれるツアーづくり 自社集客約95%「会いたい」が旅の目的に",
+      "summary": "日本の歴史や文化を知るだけでなく、ガイドに会うこと自体が旅の目的になる。そんなツアーを展開しているのが、元アイドルで、訪日外国人向けツアー会社「Smiley Walk」を運営する渡邉まいりさんだ。 コロナ禍を機にガイドの…",
+      "url": "https://yamatogokoro.jp/inbound_interview/61864/",
+      "published": "2026-12-07T23:00:19+00:00",
+      "image_url": null,
+      "category": "業界ニュース",
+      "topic_group": "3fb1e5ed64"
+    },
+    {
+      "source": "やまとごころ.jp",
+      "title": "食の多様性にどう対応する？ 倉敷市のMICE誘致に学ぶ「小さく始める」地域づくり",
+      "summary": "訪日外国人旅行者の増加に伴い、多様な食習慣や文化的慣習への対応は、観光地にとって欠かせないものとなってきました。個人旅行者だけでなく、国際会議やインセンティブ（報奨）旅行など、さまざまな国や地域から人々が集まるMICEの…",
+      "url": "https://yamatogokoro.jp/inbound_interview/61852/",
+      "published": "2026-12-07T01:00:30+00:00",
+      "image_url": null,
+      "category": "地域・DMO",
+      "topic_group": "9b6990b062"
+    },
+    {
+      "source": "やまとごころ.jp",
+      "title": "2027年アジアの旅行者に見る5大トレンド、海外旅行意欲が高まりAI活用も拡大ーAgoda調査",
+      "summary": "2027年のアジアの旅行者は、海外旅行への意欲を高めるなか、旅先の選び方や旅行の計画・予約方法、旅に求める価値にも変化が見られる。オンライン旅行予約プラットフォームのAgoda（アゴダ）が発表した旅行動向調査レポート「2…",
+      "url": "https://yamatogokoro.jp/inbound_data/61787/",
+      "published": "2026-12-02T23:00:19+00:00",
+      "image_url": null,
+      "category": "統計・市場動向",
+      "topic_group": "49e800d2cd"
+    },
+    {
+      "source": "やまとごころ.jp",
+      "title": "2027年の世界消費者トレンド5選、生成AIへの警戒と依存、メリハリ消費が鮮明にーユーロモニター調査",
+      "summary": "市場調査会社ユーロモニターインターナショナルは、2027年の世界の消費者動向を予測したレポート「Top Global Consumer Trends 2027」を発表した。物価上昇や先行きの不透明感が続くなか、消費者は信…",
+      "url": "https://yamatogokoro.jp/inbound_data/61721/",
+      "published": "2026-12-01T23:00:02+00:00",
+      "image_url": null,
+      "category": "統計・市場動向",
+      "topic_group": "f6ade67354"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "新宿区・墨田区・京都市が対象、民泊の夜間・休日コールセンターを設置 2027年に向けた地方誘客にも言及【観光庁長官会見】",
+      "summary": "観光庁 の木村典央長官は12月16日、定例会見を実施。同日に発表された日本 政府観光局 （ JNTO ）訪日外客統計について報告しました。 さらに長官は、 民泊 の適切な運営確保に向けた新たな施策や、「持続可能で強靱な観光国際年2027」に関連する活動の募集について言及。そのうえで、訪日市場の多様化…",
+      "url": "https://honichi.com/news/2026/12/21/chokankaiken202612/?utm_source=rss",
+      "published": "2026-12-21T00:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14957/main_IMG_8561_.JPG",
+      "category": "統計・市場動向",
+      "topic_group": "3d964e8e67"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "訪日客のUber利用割合TOP10、富士河口湖町や倶知安町が上位 急伸エリアは小谷村・太宰府市など",
+      "summary": "Uber Japan株式会社は12月10日、2025年11月から2026年10月までの利用データを分析した「Uber 国内移動・旅行トレンドレポート2026」を初公開しました。 同レポートによると、集計期間中には200以上の国・地域からの利用者が日本でUberを利用しており、国内外の旅行者や日常利用…",
+      "url": "https://honichi.com/news/2026/12/21/uber-japan-2026report/?utm_source=rss",
+      "published": "2026-12-20T23:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14963/main_uberjapantop10.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "685a5d657a"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "京都市バス、市民割引の適用で実質200円・通常は360円に 京都市会で運賃改定の条例改正案が可決",
+      "summary": "京都市 バス の旅客運賃を改定する条例改正案が12月8日、 京都市 会で可決されました。 これにより、市 バス の基本運賃を引き上げる一方で、 京都市 内に住所を有する市民を対象とした割引制度が導入されることになります。 関連記事： 京都市、秋の観光シーズンに向けマナー啓発を実施中 JNTOやセブン…",
+      "url": "https://honichi.com/news/2026/12/21/kyoto-city-bus-fare-revision/?utm_source=rss",
+      "published": "2026-12-20T22:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14960/main_note-thanun-kmcMPDDKiAU-unsplash.jpg",
+      "category": "政策・制度",
+      "topic_group": "62b2e6a626"
     },
     {
       "source": "訪日ラボ",
@@ -515,37 +665,7 @@
       "published": "2026-12-16T07:49:00+00:00",
       "image_url": "https://static.honichi.com/uploads/entry/image/14953/main_032fe687f7c6547616c279f196d5f810.png",
       "category": "統計・市場動向",
-      "topic_group": "dd1c927760"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "AIが選ぶなんば・心斎橋のホテルTOP10は？ ほか：インバウンド対策に役立つマーケティング資料まとめ（12月前半公開分）",
-      "summary": "訪日ラボでは、 インバウンドマーケティング に役立つ資料を公開しています。 この記事では、【2026年12月前半】に公開したおすすめ資料をご紹介します。ぜひ、日々の業務にお役立てください。 ※ 訪日ラボ会員 にご登録いただくと、レポートの全容を無料にてご覧いただけます。 目次 1. 【2026年12…",
-      "url": "https://honichi.com/news/2026/12/16/whitepapermatome_20261216/?utm_source=rss",
-      "published": "2026-12-16T02:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14950/main_a47b7cffcaba7e7a55f48c44d2c2b6c4.png",
-      "category": "宿泊・施設",
-      "topic_group": "613d269ed5"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "開業2年で年間来場者数約535万人にまで成長 長崎スタジアムシティが次のステップとして見据える訪日客との接点拡大とは",
-      "summary": "2024年10月、 長崎県 長崎市 に開業した大型複合施設の長崎スタジアムシティ。サッカースタジアム、アリーナ、 ホテル 、 商業施設 、オフィスを有する同施設は、長崎に本社を構えるジャパネットグループが手がけています。 同施設は、2026年10月に行った開業2周年記者会見にて、年間見込み来場者数が…",
-      "url": "https://honichi.com/news/2026/12/16/nagasaki-studium-city/?utm_source=rss",
-      "published": "2026-12-16T01:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14897/main_nagasaki-studium-city_img.jpg",
-      "category": "宿泊・施設",
-      "topic_group": "b92e750612"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "エアプレミア、12月2日に新千歳～仁川線に就航 週4往復運航で日本路線は成田に続き2都市目",
-      "summary": "韓国 の航空会社「エアプレミア」は12月2日、新千歳～仁川線に新規就航したと発表しました。初便の搭乗率は98.5％を記録しています。 同社にとって成田線に続く2つ目の日本路線となり、冬季の 北海道 への旅行需要を取り込む狙いです。 関連記事： 韓国LCCチェジュ航空、2027年1月に仙台〜仁川線を開…",
-      "url": "https://honichi.com/news/2026/12/16/air-premia-sapporo-incheon/?utm_source=rss",
-      "published": "2026-12-16T00:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14948/main_solstice-hannan-udOjOT4U-Fk-unsplash.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "1c72494430"
+      "topic_group": "e99f9e0b4a"
     }
   ]
 }
