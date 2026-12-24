@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:24:44.884084+00:00",
+  "updated_at": "2026-12-24T01:29:10.522273+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -32,10 +32,20 @@
       "title": "入札等公告情報を更新しました",
       "summary": "",
       "url": "https://www.jnto.go.jp/news/info/post_1.html",
-      "published": "2026-12-23T00:47:00+00:00",
+      "published": "2026-12-24T00:21:00+00:00",
       "image_url": "https://www.jnto.go.jp/assets/img/og.png",
       "category": "業界ニュース",
       "topic_group": "898dc392c8"
+    },
+    {
+      "source": "JNTO",
+      "title": "「ガストロノミーツーリズム」特設ウェブサイトを公開！",
+      "summary": "※ 本リリースは国土交通記者会・交通運輸記者会に配布しております。 日本政府観光局（ JNTO ）は、 2026 年 4 月に観光庁と策定した新たな訪日マーケティング戦略において、特定テーマ旅行として新たに位置付けた「ガストロノミーツーリズム※」の特設ウェブサイトを 2026 年 12 月 16 日…",
+      "url": "https://www.jnto.go.jp/news/press/20261223.html",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image_url": "https://www.jnto.go.jp/news/20261223.png",
+      "category": "政策・制度",
+      "topic_group": "0048cb28d8"
     },
     {
       "source": "JNTO",
@@ -168,14 +178,24 @@
       "topic_group": "8c5a258f13"
     },
     {
-      "source": "JNTO",
-      "title": "太秦映画村で楽しむ、伝統芸能「文楽」特別体験【株式会社 東映太秦映画村】",
+      "source": "観光庁",
+      "title": "「外国人患者を受け入れる医療機関の情報を取りまとめたリスト」を更新しました",
       "summary": "",
-      "url": "https://www.jnto.go.jp/news/members/post_91.html",
-      "published": "2026-12-01T02:20:06+00:00",
-      "image_url": null,
+      "url": "https://www.mlit.go.jp/kankocho/topics08_00048.html",
+      "published": "2026-12-24",
+      "image_url": "https://www.mlit.go.jp/kankocho/content/810004410.png",
       "category": "業界ニュース",
-      "topic_group": "9d89ab2964"
+      "topic_group": "6e6607a9ab"
+    },
+    {
+      "source": "観光庁",
+      "title": "新たに３地域で地域通訳案内士制度が導入されます！",
+      "summary": "",
+      "url": "https://www.mlit.go.jp/kankocho/news03_00040.html",
+      "published": "2026-12-23",
+      "image_url": null,
+      "category": "政策・制度",
+      "topic_group": "1ca09c0432"
     },
     {
       "source": "観光庁",
@@ -269,16 +289,6 @@
     },
     {
       "source": "観光庁",
-      "title": "WTTC（世界旅行ツーリズム協議会）「グローバル・チャンピオン・アワード」を受賞しました",
-      "summary": "",
-      "url": "https://www.mlit.go.jp/kankocho/topics07_00032.html",
-      "published": "2026-12-14",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "c5a0b1c55b"
-    },
-    {
-      "source": "観光庁",
       "title": "第１回日比観光合同作業部会の開催 ～観光分野における協力の強化、促進及び発展に向けて～",
       "summary": "",
       "url": "https://www.mlit.go.jp/kankocho/news03_00034.html",
@@ -328,31 +338,91 @@
       "topic_group": "54794f799d"
     },
     {
-      "source": "観光庁",
-      "title": "旅行・観光消費動向調査 2026年7-9月期（１次速報）",
-      "summary": "",
-      "url": "https://www.mlit.go.jp/kankocho/news02_00106.html",
-      "published": "2026-11-18",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "19a2261cce"
+      "source": "Travel Voice",
+      "title": "なぜ観光振興の「横展開」は不発に終わるのか？ 成果を左右する地域のつながりと実行力【コラム】",
+      "summary": "日本交通公社・理事の山田雄一氏による連載コラム。今回は、観光振興で成功事例を模倣しても成果が出ない理由を考察。表面的な取り組みではなくプロセスとソーシャル・キャピタル」着目する重要性。",
+      "url": "https://www.travelvoice.jp/20261223-160781",
+      "published": "2026-12-23T09:09:54+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/bc08fee2-c522-48f0-a6b0-4103c16e1b36.jpg",
+      "category": "航空・交通",
+      "topic_group": "d4d9a2d34d"
     },
     {
       "source": "Travel Voice",
-      "title": "訪日カナダ人旅行者100万人を見据えた商機とは？ 航空路線の拡充と複数回のリピーター化、注目の3つの顧客層 ―カナダ旅行業協会",
-      "summary": "カナダ旅行業協会（ACTA）は2026年11月30日～12月4日、年次総会「International Destination Conference」を横浜市で開催。同総会がアジアで開催されるのは初めて。日本政府観光局トロント事務所が誘致を働きかけた。",
-      "url": "https://www.travelvoice.jp/20261222-160973",
-      "published": "2026-12-22T23:46:50+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/d15a1696-5fee-4078-a365-d601ea9e24ad.jpg",
+      "title": "和倉温泉「加賀屋」社長が語った再建計画、新旅館は33室、部屋食の新モデルに挑戦、温泉街全体で集客する構想も",
+      "summary": "加賀屋の渡辺崇嗣社長が、能登半島地震からの復興状況を講演で説明した。和倉温泉のグループ旅館は休業が続くなか、隈研吾氏が設計する33室の新旅館で部屋食の新たな提供方法を検討している。",
+      "url": "https://www.travelvoice.jp/20261223-161083",
+      "published": "2026-12-23T09:58:34+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/e741e093-236c-4163-ae51-97e617d4ea44.jpeg",
       "category": "政策・制度",
-      "topic_group": "8284a8e876"
+      "topic_group": "c4032265b1"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "欧州発の出張市場、2026年は消費額7％増の約71兆円、出張者の55％が私的な旅行も兼ねる「ブレジャー」に意欲 ―GBTA",
+      "summary": "世界ビジネス旅行協会（GBTA）が発表した最新予測によると、2026年のヨーロッパ発業務渡航市場は、消費額ベースで前年比7%増の4040億ユーロ（約71兆5080億円）に達する見通し。",
+      "url": "https://www.travelvoice.jp/20261223-160842",
+      "published": "2026-12-23T10:11:03+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2024/10/1fa265bb-5831-4caf-a6b4-f59dcbccf28e.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "a037fdc2c4"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "香港政府観光局、旅行会社向けオンライン講座「香港スペシャリスト」を刷新、企画・販売を後押し、特典や香港研修旅行招待のキャンペーンも（PR）",
+      "summary": "（PR）香港政府観光局はオンライン講座「香港スペシャリスト」を刷新。2027年1月5日～3月4日の期間には「新規受講＆修了キャンペーン」を実施し、クーポンや香港研修旅行を進呈。詳細・受講申し込みはこちら。",
+      "url": "https://www.travelvoice.jp/20261223-161022",
+      "published": "2026-12-23T06:00:12+00:00",
+      "image_url": null,
+      "category": "政策・制度",
+      "topic_group": "ad3c5b1e07"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "KNT-CT、全国のスナック活用で関係人口を創出へ、東京での交流から現地訪問につなげる実証、第1弾は長野県小諸市",
+      "summary": "KNT-CTホールディングスは、「街中スナック」を運営する街中スナック社と連携し、関係人口の創出につながる地域交流拠点モデルの事業化を目指す。",
+      "url": "https://www.travelvoice.jp/20261223-161080",
+      "published": "2026-12-23T06:18:05+00:00",
+      "image_url": null,
+      "category": "地域・DMO",
+      "topic_group": "c2f67aa37b"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "ミシュランガイド、食や旅の「人」に焦点を当てる新企画、日本で開始、持続可能性を評価する「グリーンスター」は段階的に終了",
+      "summary": "ミシュランガイドが、料理人やホテル関係者、生産者ら「人」に焦点を当てて、新たな挑戦や活動を世界に発信する「マインドフル・ボイス」を日本でも開始。",
+      "url": "https://www.travelvoice.jp/20261223-161038",
+      "published": "2026-12-23T06:18:19+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/5e84a553-eb86-414b-bd76-85ab87590c21.png",
+      "category": "宿泊・施設",
+      "topic_group": "44a999dff0"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "TKP、熱海の保養所をホテルに転換、会議・研修と宿泊・食事を一体的に提供、全13室で5室に天然温泉の露天風呂",
+      "summary": "TKPは、静岡県熱海市で、リゾートセミナーホテル「レクトーレ熱海桃山」の新館として「レクトーレ熱海桃山SMART」を2026年12月23日に開業。",
+      "url": "https://www.travelvoice.jp/20261223-161048",
+      "published": "2026-12-23T01:38:05+00:00",
+      "image_url": null,
+      "category": "統計・市場動向",
+      "topic_group": "0c399a3a33"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "ハイアット、既存ホテルの名称を維持できるブランドが日本初進出、ホテル京阪の東京・大阪の2軒が加盟へ",
+      "summary": "株式会社ホテル京阪とハイアットは、日本初導入のブランド「アンスクリプテッド by Hyatt」に東京と大阪の2ホテルが2027年4月から加盟すると発表した。自社の個性を維持しつつ世界規模の集客力を活用する。",
+      "url": "https://www.travelvoice.jp/20261223-161073",
+      "published": "2026-12-23T01:35:07+00:00",
+      "image_url": null,
+      "category": "宿泊・施設",
+      "topic_group": "78552391ef"
     },
     {
       "source": "Travel Voice",
       "title": "ヒルトン、日本市場での5つの成長戦略を聞いた、建築費高騰への対応の新手法「グレイラベル」とは？",
       "summary": "ヒルトンは、日本におけるビジネス戦略に関するメディアラウンドテーブルを開催。今後の事業展開、最新の旅行トレンド、開発計画などを説明した。",
       "url": "https://www.travelvoice.jp/20261222-161039",
-      "published": "2026-12-23T00:03:23+00:00",
+      "published": "2026-12-23T08:35:55+00:00",
       "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/01b3a06c-9b22-43fb-83f7-4710b8d791b4.jpg",
       "category": "統計・市場動向",
       "topic_group": "328fa9ac48"
@@ -362,80 +432,20 @@
       "title": "パリの高級ホテル、社会不安で富裕層の予約キャンセル相次ぐ、クリスマス期11ポイント減、大晦日13ポイント減",
       "summary": "ロイター通信は、パリの高級ホテルが、社会不安を受けて富裕層の旅行者が相次いで予約をキャンセルしていることから、今年のクリスマス期間に向けて客室料金を引き下げていると報じている。",
       "url": "https://www.travelvoice.jp/20261222-161070",
-      "published": "2026-12-23T00:07:21+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/3f352a79-636b-42dd-b55a-fdbeba51f021.jpeg",
+      "published": "2026-12-23T03:40:59+00:00",
+      "image_url": null,
       "category": "宿泊・施設",
       "topic_group": "cc78345ebf"
     },
     {
-      "source": "Travel Voice",
-      "title": "東京観光財団、「シティガイド検定」を実施、観光事業者の人材育成やファン拡大の機会に、申し込み受付",
-      "summary": "東京観光財団が、第24回東京シティガイド検定を2027年1～2月に実施。歴史、文化、産業などを幅広く学び、観光関連事業者の人材育成や東京ファン拡大の機会に。",
-      "url": "https://www.travelvoice.jp/20261216-160994",
-      "published": "2026-12-22T07:30:58+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2020/07/4d38f13d-e097-438b-9098-582208367d50.jpg",
-      "category": "業界ニュース",
-      "topic_group": "b6af0db90d"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "香港政府観光局、「アジアのベストレストラン50」授賞式を2年連続で開催支援、「美食の都」として世界に魅力発信",
-      "summary": "2027年度「アジアのベストレストラン50」授賞式、2027年3月17日に香港で2年連続開催。最新ランキングを発表、トークフォーラムなど食関連イベントを実施。",
-      "url": "https://www.travelvoice.jp/20261222-161042",
-      "published": "2026-12-22T07:48:25+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/8ea2e4ab-fd9c-4ea3-8cb4-2b1d42489275.png",
+      "source": "やまとごころ.jp",
+      "title": "長野県・白馬村に学ぶ宿泊税のガバナンス、二つの条例でつなぐ財源・計画・会議体",
+      "summary": "宿泊税をめぐる議論は、税額や税率に集中しやすい。しかし、集めた税を何に使い、誰がどう決めるのかは、税を集める条例だけでは定まらない。長野県・白馬村は、2026年6月の宿泊税導入にあたり、税を集める条例とは別に、使い道の定…",
+      "url": "https://yamatogokoro.jp/column/tourist-tax/61996/",
+      "published": "2026-12-23T23:00:41+00:00",
+      "image_url": "https://yamatogokoro.jp/inbound/wp-content/uploads/2026/12/Image_20261127_015635.jpeg",
       "category": "統計・市場動向",
-      "topic_group": "12eb22d0ac"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "中国、海南島のビザ免除を拡大、医療ツーリズムで最大180日の滞在可能に、広州での乗り継ぎも柔軟化",
-      "summary": "2026年12月18日から、海南島のビザ免除が拡大。20カ国が追加され、生体情報で税関・出入国手続きも迅速化。",
-      "url": "https://www.travelvoice.jp/20261222-161069",
-      "published": "2026-12-22T01:44:06+00:00",
-      "image_url": null,
-      "category": "政策・制度",
-      "topic_group": "76df55bdb3"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "千葉県勝浦市と東急不動産、JR東日本ら、関係人口の拡大へ実証、海を守る「担い手活動」や移住体験、交通費補助も",
-      "summary": "千葉県勝浦市、東急不動産、JR東日本らが、関係人口拡大を目的に官民連携の実証プロジェクト開始。海を守る担い手活動や移住体験プログラムで継続的な来訪や二地域居住につなげる。",
-      "url": "https://www.travelvoice.jp/20261222-161040",
-      "published": "2026-12-22T01:30:07+00:00",
-      "image_url": null,
-      "category": "政策・制度",
-      "topic_group": "f5b00181a7"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "全国の関係人口は2151万人、二地域居住者は200万人で約8割が地域の担い手に ―国交省",
-      "summary": "国土交通省の最新調査によると、国内の関係人口は2151万人、二地域居住者は200万人。観光・レジャーが地域との関係構築のきっかけとなるほか、二地域居住者の約8割が地域づくりや現地での就労などに従事。地域との関係を深めるための課題も明らかになった。",
-      "url": "https://www.travelvoice.jp/20261221-161064",
-      "published": "2026-12-22T07:27:46+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "5d7244e02d"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "世界で日本が1位になった旅行・観光開発指数「TTDI」とは？ 早大大学院の池上教授に聞いた、2040年ビジョンや「価値転換の連鎖」も",
-      "summary": "観光で生まれた利益をどう地域へ残すのか。「旅行・観光開発指数2026」で世界1位となった日本が目指すべき地域経営について、「五方よし」や価値転換の視点を早大・池上重輔教授に聞いた。",
-      "url": "https://www.travelvoice.jp/20261221-160848",
-      "published": "2026-12-21T23:25:01+00:00",
-      "image_url": null,
-      "category": "地域・DMO",
-      "topic_group": "8d9d9d23c1"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "世界の航空路線、1日平均100便以上は8路線、羽田／福岡が5位、羽田／新千歳が7位、最多は韓国の済州／ソウル線 ―OAG",
-      "summary": "航空データ分析のOAGは、2026年に1日あたり平均100便以上（1時間あたり4便以上）運航された路線ランキングを発表。羽田/福岡（5位）と羽田/新千歳（7位）がランクイン。",
-      "url": "https://www.travelvoice.jp/20261221-161057",
-      "published": "2026-12-22T07:29:21+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "5ced599e6f"
+      "topic_group": "99c04e732f"
     },
     {
       "source": "やまとごころ.jp",
@@ -443,7 +453,7 @@
       "summary": "中国市場向けの観光プロモーションに欠かせないSNSの一つであるWeChat。中国人ユーザーは海外の観光局が発信するどのような情報に関心を寄せているのだろうか。 中国を拠点とするマーケティング会社Dragon Trail …",
       "url": "https://yamatogokoro.jp/inbound_data/61927/",
       "published": "2026-12-22T23:00:54+00:00",
-      "image_url": "https://yamatogokoro.jp/inbound/wp-content/uploads/2026/12/adem-ay-zs-41Br0WhQ-unsplash.jpg",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "2aee87ae6b"
     },
@@ -453,7 +463,7 @@
       "summary": "日本政府観光局（JNTO）はこのほど、2025年の国際会議統計を発表した。日本国内で開催された国際会議の件数は前年比29.1％増の2198件、外国人参加者数は同18.6％増の18.9万人となった。また、国際会議協会（IC…",
       "url": "https://yamatogokoro.jp/inbound_data/61925/",
       "published": "2026-12-22T23:00:08+00:00",
-      "image_url": "https://yamatogokoro.jp/inbound/wp-content/uploads/2026/12/geralt-handshake-4229703_1920.jpg",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "1dcbcef4d8"
     },
@@ -548,24 +558,54 @@
       "topic_group": "2552643c38"
     },
     {
-      "source": "やまとごころ.jp",
-      "title": "元アイドルの訪日ガイドが実践するエンタメ性あふれるツアーづくり 自社集客約95%「会いたい」が旅の目的に",
-      "summary": "日本の歴史や文化を知るだけでなく、ガイドに会うこと自体が旅の目的になる。そんなツアーを展開しているのが、元アイドルで、訪日外国人向けツアー会社「Smiley Walk」を運営する渡邉まいりさんだ。 コロナ禍を機にガイドの…",
-      "url": "https://yamatogokoro.jp/inbound_interview/61864/",
-      "published": "2026-12-07T23:00:19+00:00",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "3fb1e5ed64"
+      "source": "訪日ラボ",
+      "title": "函館の外国人宿泊客数、約25.1万人で年度上期として過去最高 市場別の最多は台湾",
+      "summary": "函館市 は12月8日、2026年度上期（4～9月）の観光入込客数の推計を発表しました。 外国人宿泊客数は約25万1,000人で、年度上期として過去最高となりました。観光入込客数も、2017年度以降の上期で最多となっています。 関連記事： 韓国で函館の検索数が443％増に スカイスキャナー、2027年…",
+      "url": "https://honichi.com/news/2026/12/24/hakodate-20260409/?utm_source=rss",
+      "published": "2026-12-24T01:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14977/main_AdobeStock_371209240.jpeg",
+      "category": "統計・市場動向",
+      "topic_group": "c6471cc308"
     },
     {
       "source": "訪日ラボ",
-      "title": "年末の旅行先、日本がアメリカ抜きを首位 都市別の伸び率では大阪が前年比38％増でトップに（Amadeus調査）",
+      "title": "神戸観光局と姫路観光コンベンションビューローが包括連携協定 神戸空港起点に姫路・瀬戸内へ周遊促進",
+      "summary": "神戸 観光局 は12月15日、姫路観光 コンベンションビューロー （以下、姫路CB）と包括連携協定を締結したことを発表しました。 両都市の DMO が連携を強化し、二都市間の相互送客にとどまらない取り組みを加速させます。 今後も国際線の増便が見込まれる神戸空港を起点に、姫路・播磨から 瀬戸内 エリア…",
+      "url": "https://honichi.com/news/2026/12/24/kobe-himeji-partnership/?utm_source=rss",
+      "published": "2026-12-24T00:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14974/main_main.jpg",
+      "category": "航空・交通",
+      "topic_group": "c7075e72a2"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "JAL、日本とフェニックスを結ぶ初の直行定期便を2027年9月ごろに就航へ",
+      "summary": "JAL は12月8日、成田〜フェニックス線を2027年9月上旬ごろに開設すると発表しました。 アメリカ ン航空との太平洋共同事業の一環で、ボーイング787型機を使用し、毎日運航を予定しています。今回の就航は日本とフェニックスを結ぶ初の直行定期便となり、 JAL の 北米 乗り入れ空港としては10地点…",
+      "url": "https://honichi.com/news/2026/12/24/jal-narita-phoenix2027/?utm_source=rss",
+      "published": "2026-12-23T23:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14973/main_JL_AA_CEO_2026-RVS.png",
+      "category": "航空・交通",
+      "topic_group": "e0938b30e8"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "【2027年版】中東の祝日・連休カレンダー イスラム教の犠牲祭、ユダヤ教の過越祭はいつ？",
+      "summary": "中東 からの訪日数は、2026年1～11月の累計で前年同期比20.1％増加しており、その市場規模は イタリア などに並びます。 日本 政府観光局 （ JNTO ）が定める 中東 地域の重点対象国には、イスラム教徒が多いトルコ・GCC6か国と、ユダヤ教徒が7割を占めるイスラエルが含まれ、国・宗教ごとに…",
+      "url": "https://honichi.com/news/2026/12/24/2027middleeastholiday/?utm_source=rss",
+      "published": "2026-12-23T22:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14961/main_a67a98b5b25eaeaa07fcc7f88b03468e.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "d6cf4c13ce"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "年末の旅行先、日本がアメリカを抜き首位 都市別の伸び率では大阪が前年比38％増でトップに（Amadeus調査）",
       "summary": "スペイン のIT企業であるAmadeusは12月8日、2026年の旅行動向および年末（12月19～31日着）の旅行先に関する分析結果を発表しました。 発表によると、年末の旅行先として、日本が アメリカ を抜いてトップになりました。 関連記事： 楽天トラベル、年末年始の旅行動向を発表 訪日旅行客の予約…",
       "url": "https://honichi.com/news/2026/12/23/top-destinations2026/?utm_source=rss",
       "published": "2026-12-23T01:00:00+00:00",
       "image_url": "https://static.honichi.com/uploads/entry/image/14972/main_AdobeStock_330416851.jpeg",
       "category": "統計・市場動向",
-      "topic_group": "1cd7ebe135"
+      "topic_group": "e959c1cc1f"
     },
     {
       "source": "訪日ラボ",
@@ -595,7 +635,7 @@
       "published": "2026-12-22T22:00:00+00:00",
       "image_url": "https://static.honichi.com/uploads/entry/image/14954/main_thailand05.jpg",
       "category": "統計・市場動向",
-      "topic_group": "365b5e5616"
+      "topic_group": "d6cf4c13ce"
     },
     {
       "source": "訪日ラボ",
@@ -626,46 +666,6 @@
       "image_url": "https://static.honichi.com/uploads/entry/image/14966/main_alexander-lunyov-P8Ohknk5CZc-unsplash.jpg",
       "category": "統計・市場動向",
       "topic_group": "3f72970b03"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "【今週の注目記事5選】11月の訪日外客数は362万人 韓国が単独市場で初の累計1,000万人を突破 ほか",
-      "summary": "訪日ラボ編集部です。本シリーズでは、 この1週間に公開した記事の中から、 インバウンド 担当者が読んでおきたい注目の記事 を厳選してお届けします。 最新トレンドの把握や、 マーケティング 活動にぜひともご活用ください。 目次 今週の注目記事5選 1. 11月の訪日外客数は362万人 韓国が累計1,0…",
-      "url": "https://honichi.com/news/2026/12/22/weekmatome_20261222/?utm_source=rss",
-      "published": "2026-12-21T23:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14965/main_72e8ce718cff78bce867efd78e2b0ea6.png",
-      "category": "統計・市場動向",
-      "topic_group": "e99f9e0b4a"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "【2027年版】アメリカの祝日・連休カレンダーとインバウンド動向",
-      "summary": "アメリカ は、 インバウンド市場 において重要な国・地域の一つです。 アメリカ 市場に向けて プロモーション を実施するためには、祝日や連休、訪日のピーク時期など、訪日需要が高まる タイ ミングを把握しておくことが重要です。 本記事では、2027年の アメリカ の祝日・連休をまとめて紹介し、最新の訪…",
-      "url": "https://honichi.com/news/2026/12/22/2027usaholiday/?utm_source=rss",
-      "published": "2026-12-21T22:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14931/main_fb59a028868f5f02ca61e411a9ae0d3f.png",
-      "category": "統計・市場動向",
-      "topic_group": "365b5e5616"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "淡路島観光協会、洲本温泉と主要観光施設を結ぶ無料シャトルバスの実証運行を開始 ニーズを把握し二次交通網確立へ",
-      "summary": "一般社団法人淡路島観光協会は、12月より淡路島北部の人気観光エリアと洲本 温泉 を結ぶ「西海岸⇔洲本 温泉 シャトルバス 」の実証運行を開始しました。 この バス の運行は、 観光庁 「 オーバーツーリズム の未然防止・抑制をはじめとする観光地の面的受入環境整備促進事業」を活用したもので、「淡路島 …",
-      "url": "https://honichi.com/news/2026/12/21/awajishima-shuttlebus/?utm_source=rss",
-      "published": "2026-12-21T01:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14964/main_awajishima-shuttlebus_img.png",
-      "category": "政策・制度",
-      "topic_group": "212ef35359"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "新宿区・墨田区・京都市が対象、民泊の夜間・休日コールセンターを設置 2027年に向けた地方誘客にも言及【観光庁長官会見】",
-      "summary": "観光庁 の木村典央長官は12月16日、定例会見を実施。同日に発表された日本 政府観光局 （ JNTO ）訪日外客統計について報告しました。 さらに長官は、 民泊 の適切な運営確保に向けた新たな施策や、「持続可能で強靱な観光国際年2027」に関連する活動の募集について言及。そのうえで、訪日市場の多様化…",
-      "url": "https://honichi.com/news/2026/12/21/chokankaiken202612/?utm_source=rss",
-      "published": "2026-12-21T00:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14957/main_IMG_8561_.JPG",
-      "category": "統計・市場動向",
-      "topic_group": "3d964e8e67"
     }
   ]
 }
