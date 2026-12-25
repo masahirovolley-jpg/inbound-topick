@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:29:10.522273+00:00",
+  "updated_at": "2026-12-25T01:20:52.225608+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -32,10 +32,20 @@
       "title": "入札等公告情報を更新しました",
       "summary": "",
       "url": "https://www.jnto.go.jp/news/info/post_1.html",
-      "published": "2026-12-24T00:21:00+00:00",
+      "published": "2026-12-25T00:59:00+00:00",
       "image_url": "https://www.jnto.go.jp/assets/img/og.png",
       "category": "業界ニュース",
       "topic_group": "898dc392c8"
+    },
+    {
+      "source": "JNTO",
+      "title": "「VISIT JAPANトラベルマート2027」開催日決定のおしらせ",
+      "summary": "日本政府観光局（JNTO）では、2027年9月23日（木）～25日（土）に、東京にて、VISIT JAPANトラベルマート2027を開催することとなりましたので、下記の通り開催概要をご案内いたします。 なお、国内セラーの参加者募集は2027年5月以降に本サイトに掲載する予定です。 https://w…",
+      "url": "https://www.jnto.go.jp/news/info/20261224.html",
+      "published": "2026-12-24T06:31:00+00:00",
+      "image_url": "https://www.jnto.go.jp/news/20261224_1.jpg",
+      "category": "政策・制度",
+      "topic_group": "8360cbda8b"
     },
     {
       "source": "JNTO",
@@ -168,14 +178,14 @@
       "topic_group": "98cb205247"
     },
     {
-      "source": "JNTO",
-      "title": "JNTO 高付加価値旅行ガイド研修を受講する英語ガイドとの ネットワークイベントへの参加 DMC 等募集のお知らせ（締切：12/15）",
+      "source": "観光庁",
+      "title": "「観光地域づくり法人（DMO）による KGI・KPI 計測に係る手引書ver2.0」を公開しました",
       "summary": "",
-      "url": "https://www.jnto.go.jp/news/expo-seminar/jnto_dmc_1215.html",
-      "published": "2026-12-04T04:30:00+00:00",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "8c5a258f13"
+      "url": "https://www.mlit.go.jp/kankocho/topics04_00098.html",
+      "published": "2026-12-25",
+      "image_url": "https://www.mlit.go.jp/kankocho/content/810004410.png",
+      "category": "政策・制度",
+      "topic_group": "aeabfa243a"
     },
     {
       "source": "観光庁",
@@ -183,9 +193,19 @@
       "summary": "",
       "url": "https://www.mlit.go.jp/kankocho/topics08_00048.html",
       "published": "2026-12-24",
-      "image_url": "https://www.mlit.go.jp/kankocho/content/810004410.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "6e6607a9ab"
+    },
+    {
+      "source": "観光庁",
+      "title": "宿泊旅行統計調査（2026年11月・第1次速報、2026年10月・第2次速報）",
+      "summary": "",
+      "url": "https://www.mlit.go.jp/kankocho/news02_00109.html",
+      "published": "2026-12-24",
+      "image_url": null,
+      "category": "統計・市場動向",
+      "topic_group": "d3e176bdbc"
     },
     {
       "source": "観光庁",
@@ -315,7 +335,7 @@
       "published": "2026-11-30",
       "image_url": null,
       "category": "統計・市場動向",
-      "topic_group": "c9adffc521"
+      "topic_group": "d3e176bdbc"
     },
     {
       "source": "観光庁",
@@ -328,14 +348,94 @@
       "topic_group": "21008ca67e"
     },
     {
-      "source": "観光庁",
-      "title": "主要旅行業者の旅行取扱状況速報（2026年（令和8年）9月分）",
-      "summary": "",
-      "url": "https://www.mlit.go.jp/kankocho/news13_00015.html",
-      "published": "2026-11-27",
+      "source": "Travel Voice",
+      "title": "トラベルボイス記事の年間ランキング2026、今年1番読まれた記事は？ 1年間のニュース群を整理してみえた大きなトレンドの解説も",
+      "summary": "2026年にトラベルボイスで読まれた記事のランキングを発表。観光政策から旅行市場、テクノロジー関連、未来の観光につながるニュースまで1年を振り返る。",
+      "url": "https://www.travelvoice.jp/20261224-161091",
+      "published": "2026-12-24T23:15:10+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/06/9853182b-75b7-400e-bc0c-dff37eb9275a.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "87715f9986"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "韓国の地方誘客で優れた旅行商品を表彰、最優秀賞は阪急交通社の3つの祭りを4日間でめぐるツアー ―日本旅行業協会と韓国観光公社",
+      "summary": "日本旅行業協会（JATA）は、韓国観光公社と共同で実施した商品コンテストの受賞商品を決定。韓国地方部への送客拡大と高付加価値化で評価。韓国観光公社賞は阪急交通社に。",
+      "url": "https://www.travelvoice.jp/20261224-161084",
+      "published": "2026-12-24T07:03:52+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/f9f0fc0e-49bb-42cb-b8cc-8292d4d7d43b.jpg",
+      "category": "航空・交通",
+      "topic_group": "be115682b8"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "日本オラクル、ホテル業務のAI活用を加速、予約からアップセルまで支援、最終判断はスタッフに",
+      "summary": "日本オラクルは「ホスピタリティテックEXPO」で、ホテルやレストラン向けのAI活用方針を説明した。ホテル管理システム「オペラ」のクラウド移行は既存顧客約4万施設の半数が完了。予約や客室割り当て、アップセルなどの日常業務にAIを組み込み、スタッフがゲストと向き合う時間の創出を目指す。",
+      "url": "https://www.travelvoice.jp/20261224-161097",
+      "published": "2026-12-24T10:05:34+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/e09724b2-a431-414f-b7fc-fb7734ccff23.jpg",
+      "category": "宿泊・施設",
+      "topic_group": "d85208ee7f"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "SQUEEZEの宿泊管理システム、客室価格の変更をAIで自動化、SNSから需要増の要因も分析",
+      "summary": "SQUEEZE（スクイーズ）社は、次世代オペレーションプラットフォーム「suitebook（スイートブック）」のAI価格最適化（レベニューマネジメント）機能を高度化。",
+      "url": "https://www.travelvoice.jp/20261224-161075",
+      "published": "2026-12-24T10:06:43+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/07/375e8305-bfce-45e6-8237-e9e45c20e0d0.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "79dae6c356"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "米国の年末年始旅行、クルマで旅行は1.8億人、国内航空便は790万人の見込み、航空運賃は3割増・平均16万円",
+      "summary": "AP通信によると、航空運賃やガソリン価格が通常より高騰しているにも関わらず、年末年始の米国内の旅行需要は堅調に推移。ただ、国内線利用者は前年の810万人から790万人に減少する見通し。",
+      "url": "https://www.travelvoice.jp/20261224-161092",
+      "published": "2026-12-24T23:12:10+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/06/69606340-9669-4241-ae8a-0cbc61533cff.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "77a1e3473d"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "ANAの海外ツアーで約2万4800人の個人情報漏えい、不正アクセスで新規予約など停止、パスポート番号やマイレージ会員の暗号化されたパスワードも",
+      "summary": "ANAグループは、海外ツアー予約システムへの不正アクセスにより顧客情報約2.4万件が漏えいしたと発表した。氏名やパスポート番号、旅程等が含まれるが、カード情報の流出はない。現在は全サービスを停止中。",
+      "url": "https://www.travelvoice.jp/20261224-161094",
+      "published": "2026-12-24T07:03:33+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2025/09/fa88e5e7-ad3b-4f3e-915b-c26d566ac075.jpg",
+      "category": "AI・デジタル",
+      "topic_group": "36ab9ddfdb"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "タイ政府観光庁、海外映画関係者への働きかけを強化、ロケ地めぐりによる地方誘客へ、視察旅行や国際映画祭での交流も",
+      "summary": "タイ国政府観光庁（TAT）は、映画やドラマのロケ地めぐり観光を強化。タイ国内外の著名人やクリエイター計26人を招聘。タイ国内の10のルートを巡った。",
+      "url": "https://www.travelvoice.jp/20261217-161029",
+      "published": "2026-12-24T01:35:07+00:00",
+      "image_url": null,
+      "category": "政策・制度",
+      "topic_group": "8739d1cd0f"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "インドネシア観光省、イベントを軸に2027年の通年誘客を強化、K-POPの人気グループ公演やジャカルタ建都500周年の記念マラソンなど",
+      "summary": "インドネシア観光省は、ランニング、音楽、フェスティバル、ファッション、美食、ウェルネスなどのイベントを重点的に開催することで、2027年を通して海外からの旅行者の呼び込みを強化。",
+      "url": "https://www.travelvoice.jp/20261209-160972",
+      "published": "2026-12-24T01:30:07+00:00",
       "image_url": null,
       "category": "業界ニュース",
-      "topic_group": "54794f799d"
+      "topic_group": "4d2ed4a612"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "香港政府観光局、旅行会社向けオンライン講座「香港スペシャリスト」を刷新、企画・販売を後押し、特典や香港研修旅行招待のキャンペーンも（PR）",
+      "summary": "（PR）香港政府観光局はオンライン講座「香港スペシャリスト」を刷新。2027年1月5日～3月4日の期間には「新規受講＆修了キャンペーン」を実施し、クーポンや香港研修旅行を進呈。詳細・受講申し込みはこちら。",
+      "url": "https://www.travelvoice.jp/20261223-161022",
+      "published": "2026-12-24T02:54:02+00:00",
+      "image_url": null,
+      "category": "政策・制度",
+      "topic_group": "ad3c5b1e07"
     },
     {
       "source": "Travel Voice",
@@ -343,99 +443,19 @@
       "summary": "日本交通公社・理事の山田雄一氏による連載コラム。今回は、観光振興で成功事例を模倣しても成果が出ない理由を考察。表面的な取り組みではなくプロセスとソーシャル・キャピタル」着目する重要性。",
       "url": "https://www.travelvoice.jp/20261223-160781",
       "published": "2026-12-23T09:09:54+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/bc08fee2-c522-48f0-a6b0-4103c16e1b36.jpg",
+      "image_url": null,
       "category": "航空・交通",
       "topic_group": "d4d9a2d34d"
     },
     {
-      "source": "Travel Voice",
-      "title": "和倉温泉「加賀屋」社長が語った再建計画、新旅館は33室、部屋食の新モデルに挑戦、温泉街全体で集客する構想も",
-      "summary": "加賀屋の渡辺崇嗣社長が、能登半島地震からの復興状況を講演で説明した。和倉温泉のグループ旅館は休業が続くなか、隈研吾氏が設計する33室の新旅館で部屋食の新たな提供方法を検討している。",
-      "url": "https://www.travelvoice.jp/20261223-161083",
-      "published": "2026-12-23T09:58:34+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/e741e093-236c-4163-ae51-97e617d4ea44.jpeg",
-      "category": "政策・制度",
-      "topic_group": "c4032265b1"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "欧州発の出張市場、2026年は消費額7％増の約71兆円、出張者の55％が私的な旅行も兼ねる「ブレジャー」に意欲 ―GBTA",
-      "summary": "世界ビジネス旅行協会（GBTA）が発表した最新予測によると、2026年のヨーロッパ発業務渡航市場は、消費額ベースで前年比7%増の4040億ユーロ（約71兆5080億円）に達する見通し。",
-      "url": "https://www.travelvoice.jp/20261223-160842",
-      "published": "2026-12-23T10:11:03+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2024/10/1fa265bb-5831-4caf-a6b4-f59dcbccf28e.jpg",
+      "source": "やまとごころ.jp",
+      "title": "2026年10月訪日宿泊3.7％減の1624万人泊、伸び率トップは滋賀、国・地域別では米国が首位",
+      "summary": "観光庁が発表した2026年10月の宿泊旅行統計（第二次速報）によると、外国人延べ宿泊者数は前年同月比3.7％減の1624万人泊となった。9月の10.7％減から減少幅が縮小し、11月の第一次速報では9カ月ぶりに前年同月を上…",
+      "url": "https://yamatogokoro.jp/inbound_data/62024/",
+      "published": "2026-12-24T23:00:29+00:00",
+      "image_url": "https://yamatogokoro.jp/inbound/wp-content/uploads/2026/12/mos-design-Mc6h6pUc4JI-unsplash.jpg",
       "category": "統計・市場動向",
-      "topic_group": "a037fdc2c4"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "香港政府観光局、旅行会社向けオンライン講座「香港スペシャリスト」を刷新、企画・販売を後押し、特典や香港研修旅行招待のキャンペーンも（PR）",
-      "summary": "（PR）香港政府観光局はオンライン講座「香港スペシャリスト」を刷新。2027年1月5日～3月4日の期間には「新規受講＆修了キャンペーン」を実施し、クーポンや香港研修旅行を進呈。詳細・受講申し込みはこちら。",
-      "url": "https://www.travelvoice.jp/20261223-161022",
-      "published": "2026-12-23T06:00:12+00:00",
-      "image_url": null,
-      "category": "政策・制度",
-      "topic_group": "ad3c5b1e07"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "KNT-CT、全国のスナック活用で関係人口を創出へ、東京での交流から現地訪問につなげる実証、第1弾は長野県小諸市",
-      "summary": "KNT-CTホールディングスは、「街中スナック」を運営する街中スナック社と連携し、関係人口の創出につながる地域交流拠点モデルの事業化を目指す。",
-      "url": "https://www.travelvoice.jp/20261223-161080",
-      "published": "2026-12-23T06:18:05+00:00",
-      "image_url": null,
-      "category": "地域・DMO",
-      "topic_group": "c2f67aa37b"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "ミシュランガイド、食や旅の「人」に焦点を当てる新企画、日本で開始、持続可能性を評価する「グリーンスター」は段階的に終了",
-      "summary": "ミシュランガイドが、料理人やホテル関係者、生産者ら「人」に焦点を当てて、新たな挑戦や活動を世界に発信する「マインドフル・ボイス」を日本でも開始。",
-      "url": "https://www.travelvoice.jp/20261223-161038",
-      "published": "2026-12-23T06:18:19+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/5e84a553-eb86-414b-bd76-85ab87590c21.png",
-      "category": "宿泊・施設",
-      "topic_group": "44a999dff0"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "TKP、熱海の保養所をホテルに転換、会議・研修と宿泊・食事を一体的に提供、全13室で5室に天然温泉の露天風呂",
-      "summary": "TKPは、静岡県熱海市で、リゾートセミナーホテル「レクトーレ熱海桃山」の新館として「レクトーレ熱海桃山SMART」を2026年12月23日に開業。",
-      "url": "https://www.travelvoice.jp/20261223-161048",
-      "published": "2026-12-23T01:38:05+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "0c399a3a33"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "ハイアット、既存ホテルの名称を維持できるブランドが日本初進出、ホテル京阪の東京・大阪の2軒が加盟へ",
-      "summary": "株式会社ホテル京阪とハイアットは、日本初導入のブランド「アンスクリプテッド by Hyatt」に東京と大阪の2ホテルが2027年4月から加盟すると発表した。自社の個性を維持しつつ世界規模の集客力を活用する。",
-      "url": "https://www.travelvoice.jp/20261223-161073",
-      "published": "2026-12-23T01:35:07+00:00",
-      "image_url": null,
-      "category": "宿泊・施設",
-      "topic_group": "78552391ef"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "ヒルトン、日本市場での5つの成長戦略を聞いた、建築費高騰への対応の新手法「グレイラベル」とは？",
-      "summary": "ヒルトンは、日本におけるビジネス戦略に関するメディアラウンドテーブルを開催。今後の事業展開、最新の旅行トレンド、開発計画などを説明した。",
-      "url": "https://www.travelvoice.jp/20261222-161039",
-      "published": "2026-12-23T08:35:55+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/01b3a06c-9b22-43fb-83f7-4710b8d791b4.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "328fa9ac48"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "パリの高級ホテル、社会不安で富裕層の予約キャンセル相次ぐ、クリスマス期11ポイント減、大晦日13ポイント減",
-      "summary": "ロイター通信は、パリの高級ホテルが、社会不安を受けて富裕層の旅行者が相次いで予約をキャンセルしていることから、今年のクリスマス期間に向けて客室料金を引き下げていると報じている。",
-      "url": "https://www.travelvoice.jp/20261222-161070",
-      "published": "2026-12-23T03:40:59+00:00",
-      "image_url": null,
-      "category": "宿泊・施設",
-      "topic_group": "cc78345ebf"
+      "topic_group": "99717328eb"
     },
     {
       "source": "やまとごころ.jp",
@@ -443,7 +463,7 @@
       "summary": "宿泊税をめぐる議論は、税額や税率に集中しやすい。しかし、集めた税を何に使い、誰がどう決めるのかは、税を集める条例だけでは定まらない。長野県・白馬村は、2026年6月の宿泊税導入にあたり、税を集める条例とは別に、使い道の定…",
       "url": "https://yamatogokoro.jp/column/tourist-tax/61996/",
       "published": "2026-12-23T23:00:41+00:00",
-      "image_url": "https://yamatogokoro.jp/inbound/wp-content/uploads/2026/12/Image_20261127_015635.jpeg",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "99c04e732f"
     },
@@ -548,14 +568,44 @@
       "topic_group": "4a5ce4a8d8"
     },
     {
-      "source": "やまとごころ.jp",
-      "title": "免税リファンド方式への訪日客の反応は？SNSから見えた店舗対応の課題と次の一手",
-      "summary": "2026年11月1日、日本の免税制度が、店頭で税を差し引く方式から、出国時に返金する「リファンド方式」に変わりました。旅行者はこれまでにない手続きをすることになり、免税をあきらめたり、買い物を控えたりする人が出るのではな…",
-      "url": "https://yamatogokoro.jp/column/shiitakecreative-diversity/61824/",
-      "published": "2026-12-08T23:00:47+00:00",
-      "image_url": null,
-      "category": "政策・制度",
-      "topic_group": "2552643c38"
+      "source": "訪日ラボ",
+      "title": "2027年の桜開花予想、最速は東京の3/19頃 京都・大阪は3/24頃 多くの地域で平年より早い傾向に",
+      "summary": "日本気象株式会社は12月17日、2027年の「第1回桜の開花・満開予想」を発表しました。 対象は、 北海道 から鹿児島までの約1,000か所のソメイヨシノと、 静岡県 河津町の河津桜です。 発表によると、ソメイヨシノの開花は東京が全国でもっとも早く、3月19日頃となる見通しです。 目次 2027年の…",
+      "url": "https://honichi.com/news/2026/12/25/sakura2027/?utm_source=rss",
+      "published": "2026-12-25T00:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14978/main_AdobeStock_330539072.jpeg",
+      "category": "地域・DMO",
+      "topic_group": "d842cb57e3"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "【2026年版】訪日ラボで「最も読まれた記事」TOP10を発表！年間アクセスランキング",
+      "summary": "2026年の インバウンド市場 をみると、11月時点での累計 訪日客 数は約3,826万人（前年同期比2％減）となっています。訪日 中国 人客数の減少による影響を受けながらも、市場の多様化が進んだことで、前年比では微減にとどまっている状況です。 訪日ラボでは、企業の インバウンド 担当者・訪日 マー…",
+      "url": "https://honichi.com/news/2026/12/25/accessranking_2026/?utm_source=rss",
+      "published": "2026-12-24T23:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14980/main_f0fb0fac7361e1dbc327d1b2e05695cf.png",
+      "category": "統計・市場動向",
+      "topic_group": "4f4ac0506e"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "【2027年版】インバウンド主要市場の祝日まとめ",
+      "summary": "2026年の訪日 インバウンド市場 は、国・地域の多様化がより進みました。 本記事では、訪日 インバウンド市場 の主要6か国・地域と、近年大きく成長する 中東 地域について、祝日・連休をまとめて紹介し、最新の訪日動向を解説します。 2027年の インバウンド戦略 にご活用ください。 目次 中国：20…",
+      "url": "https://honichi.com/news/2026/12/25/holiday2027_matome/?utm_source=rss",
+      "published": "2026-12-24T22:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14955/main_4e18b6efd6af8d1b30068506020e0494.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "30aea7eea6"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "【速報】11月外国人宿泊数は1,497万人 10月の国籍別は米国が1位【観光庁 宿泊旅行統計 2026年10月・11月】",
+      "summary": "観光庁 は12月24日、 宿泊旅行統計 調査（2026年10月・第2次速報、2026年11月・第1次速報）を公表しました。11月の 延べ宿泊者数 は5,451万人泊で、前年同月比4.4％減となりました。 外国人宿泊者数は前月から127万人減の1,497万人泊（前年同月比1.0％増）となっています。 …",
+      "url": "https://honichi.com/news/2026/12/24/syukuhaku202611/?utm_source=rss",
+      "published": "2026-12-24T05:40:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14979/main_a67a98b5b25eaeaa07fcc7f88b03468e.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "2064d4afbb"
     },
     {
       "source": "訪日ラボ",
@@ -626,46 +676,6 @@
       "image_url": "https://static.honichi.com/uploads/entry/image/14971/main_8c208dce-2e0e-45b0-9ee4-a0929ce05360.png",
       "category": "航空・交通",
       "topic_group": "317cb9a904"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "【2027年版】タイの祝日・連休カレンダーとインバウンド動向",
-      "summary": "タイ は、 インバウンド市場 において重要な国・地域の一つです。 タイ 市場に向けて プロモーション を実施するためには、祝日や連休、訪日のピーク時期など、訪日需要が高まる タイ ミングを把握しておくことが重要です。 本記事では、2027年の タイ の祝日・連休をまとめて紹介し、最新の訪日動向につい…",
-      "url": "https://honichi.com/news/2026/12/23/2027thailandholiday/?utm_source=rss",
-      "published": "2026-12-22T22:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14954/main_thailand05.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "d6cf4c13ce"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "2025年に日本で開催された国際会議、前年比1.3倍 外国人参加者数はコロナ前88％まで回復",
-      "summary": "日本 政府観光局 （ JNTO ）は12月10日、2025年に日本で開催された 国際会議 の統計を発表しました。 発表によると、開催件数は2,198件（前年比29.1％増）となったほか、会議のために訪日した外国人参加者総数は18万8,571人（同18.6％増）となり、2019年の約88％まで回復しま…",
-      "url": "https://honichi.com/news/2026/12/22/jnto-international-conference2025/?utm_source=rss",
-      "published": "2026-12-22T02:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14969/main_AdobeStock_2078801766.jpeg",
-      "category": "統計・市場動向",
-      "topic_group": "69d9962ef7"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "TOKYO BASE、第3四半期累計の免税売上高が41.5％増 インバウンド比率は37.2％に上昇（2027年1月期 第3四半期決算）",
-      "summary": "「STUDIOUS」や「UNITED TOKYO」などを展開する株式会社TOKYO BASEは12月15日、2027年1月期第3四半期（2026年2月1日～10月31日）の連結 決算 を発表しました。 同社の国内実店舗における 免税 売上高は前年同期比41.5％増の52億5,512万円でした。また、…",
-      "url": "https://honichi.com/news/2026/12/22/tokyobase-3q-2027/?utm_source=rss",
-      "published": "2026-12-22T01:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14967/main_korie-cull-IzIME1jwjCY-unsplash.jpg",
-      "category": "政策・制度",
-      "topic_group": "5c10b79ab2"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "中国10都市の海外旅行予定者、国慶節の渡航先に日本を選んだ割合は11.4〜17.8％ 最多は上海（インタセクト・コミュニケーションズ調査）",
-      "summary": "中国 ・ 台湾 からの訪日誘客支援などを手掛けるインタセクト・コミュニケーションズ株式会社は12月10日、「2026年 国慶節 期間の日本旅行に関する調査」の都市別分析の結果を発表しました。 調査は2026年8月17日～20日にかけ、 中国 10都市の在住者5,471人を対象に WeChat を通じ…",
-      "url": "https://honichi.com/news/2026/12/22/china-10cities-japan-travel/?utm_source=rss",
-      "published": "2026-12-22T00:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14966/main_alexander-lunyov-P8Ohknk5CZc-unsplash.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "3f72970b03"
     }
   ]
 }
