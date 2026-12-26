@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:20:52.225608+00:00",
+  "updated_at": "2026-12-26T01:12:40.541648+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -32,10 +32,60 @@
       "title": "入札等公告情報を更新しました",
       "summary": "",
       "url": "https://www.jnto.go.jp/news/info/post_1.html",
-      "published": "2026-12-25T00:59:00+00:00",
+      "published": "2026-12-25T06:39:00+00:00",
       "image_url": "https://www.jnto.go.jp/assets/img/og.png",
       "category": "業界ニュース",
       "topic_group": "898dc392c8"
+    },
+    {
+      "source": "JNTO",
+      "title": "本場所のない時期も、訪日団体ツアーに相撲を。元力士による相撲ショーSumo Studio Japanが東京・銀座にオープン【Contents Like合同会社】",
+      "summary": "",
+      "url": "https://www.jnto.go.jp/news/members/sumo_studio_japancontents_like.html",
+      "published": "2026-12-25T05:52:41+00:00",
+      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "category": "業界ニュース",
+      "topic_group": "1ae2646d1a"
+    },
+    {
+      "source": "JNTO",
+      "title": "東京ディズニーランド / 東京ディズニーシー 2027年度のスケジュール【株式会社オリエンタルランド】",
+      "summary": "",
+      "url": "https://www.jnto.go.jp/news/members/_2027_2.html",
+      "published": "2026-12-25T05:43:36+00:00",
+      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "category": "業界ニュース",
+      "topic_group": "1d8740d48b"
+    },
+    {
+      "source": "JNTO",
+      "title": "2027年度アドベンチャーウィーク候補地募集スケジュールのお知らせ",
+      "summary": "",
+      "url": "https://www.jnto.go.jp/news/expo-seminar/2027.html",
+      "published": "2026-12-25T04:30:00+00:00",
+      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "category": "業界ニュース",
+      "topic_group": "4e27158045"
+    },
+    {
+      "source": "JNTO",
+      "title": "2027年度JNTO東南アジア・インド市場 プロモーション事業説明会（締切：1/28 12:00）",
+      "summary": "",
+      "url": "https://www.jnto.go.jp/news/expo-seminar/2027jnto_128_1200.html",
+      "published": "2026-12-25T04:30:00+00:00",
+      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "category": "統計・市場動向",
+      "topic_group": "0753399902"
+    },
+    {
+      "source": "JNTO",
+      "title": "【1/26（火）開催】JNTOインバウンド研修会のご案内 第5回沖縄 那覇会場・一部オンライン配信あり （締切：1/19（火））",
+      "summary": "",
+      "url": "https://www.jnto.go.jp/news/expo-seminar/126jnto_5_119.html",
+      "published": "2026-12-25T04:30:00+00:00",
+      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "category": "業界ニュース",
+      "topic_group": "609ce16097"
     },
     {
       "source": "JNTO",
@@ -128,64 +178,24 @@
       "topic_group": "78b527703c"
     },
     {
-      "source": "JNTO",
-      "title": "薬屋のひとりごとアトラクション詳細【合同会社ユー・エス・ジェイ】",
-      "summary": "",
-      "url": "https://www.jnto.go.jp/news/members/post_92.html",
-      "published": "2026-12-10T01:08:14+00:00",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "eb9ae4a258"
-    },
-    {
-      "source": "JNTO",
-      "title": "オープンカウンター方式による調達情報を更新しました",
-      "summary": "",
-      "url": "https://www.jnto.go.jp/news/info/post_53.html",
-      "published": "2026-12-09T04:08:00+00:00",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "3a53b300f5"
-    },
-    {
-      "source": "JNTO",
-      "title": "２０２７年国際園芸博覧会プロモーション動画を公開！",
-      "summary": "※ 本リリースは国土交通記者会・交通運輸記者会に配布しております。 日本政府観光局（ JNTO ）は、 2026 年 12 月 2 日（水）に２０２７年国際園芸博覧会特設ウェブページ（以下、特設ウェブページ）にてプロモーション動画を公開しました。 12月 9 日（水）に開幕 100 日前を迎える２０…",
-      "url": "https://www.jnto.go.jp/news/press/20261208.html",
-      "published": "2026-12-08T05:00:00+00:00",
-      "image_url": "https://www.jnto.go.jp/news/20261208.jpg",
-      "category": "政策・制度",
-      "topic_group": "3f58a7e243"
-    },
-    {
-      "source": "JNTO",
-      "title": "令和８年度第２回海外経済セミナー「インバウンド誘致に役立つ自治体のInstagram運営～今日から使える！効果的な運営・投稿の実践ポイント～」を開催します！【一般財団法人自治体国際化協会】",
-      "summary": "",
-      "url": "https://www.jnto.go.jp/news/members/instagram.html",
-      "published": "2026-12-04T07:25:05+00:00",
-      "image_url": null,
-      "category": "政策・制度",
-      "topic_group": "e22b59bc75"
-    },
-    {
-      "source": "JNTO",
-      "title": "カナダの旅行業界賞でJNTOが「Tourism Board of the Year - Asia/Pacific」を受賞！",
-      "summary": "※ 本リリースは国土交通記者会・交通運輸記者会に配布しております。 2026年 11 月 18 日（水）、カナダの旅行業界メディア『 Travel Market Report Canada』が主催する「 Canadian Travel Awards 2026 」において、日本政府観光局（ JNTO …",
-      "url": "https://www.jnto.go.jp/news/press/20261204.html",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image_url": "https://www.jnto.go.jp/news/20261204.jpg",
-      "category": "政策・制度",
-      "topic_group": "98cb205247"
-    },
-    {
       "source": "観光庁",
       "title": "「観光地域づくり法人（DMO）による KGI・KPI 計測に係る手引書ver2.0」を公開しました",
       "summary": "",
       "url": "https://www.mlit.go.jp/kankocho/topics04_00098.html",
       "published": "2026-12-25",
-      "image_url": "https://www.mlit.go.jp/kankocho/content/810004410.png",
+      "image_url": null,
       "category": "政策・制度",
       "topic_group": "aeabfa243a"
+    },
+    {
+      "source": "観光庁",
+      "title": "主要旅行業者の旅行取扱状況速報（2026年（令和8年）10月分）",
+      "summary": "",
+      "url": "https://www.mlit.go.jp/kankocho/news13_00016.html",
+      "published": "2026-12-25",
+      "image_url": null,
+      "category": "業界ニュース",
+      "topic_group": "e4060f1043"
     },
     {
       "source": "観光庁",
@@ -338,14 +348,44 @@
       "topic_group": "d3e176bdbc"
     },
     {
-      "source": "観光庁",
-      "title": "交通政策審議会観光分科会（第58回）を開催します～令和９年度予算の方向性と令和10年度以降の中長期的視点で対応すべき課題～",
-      "summary": "",
-      "url": "https://www.mlit.go.jp/kankocho/news02_00108.html",
-      "published": "2026-11-27",
-      "image_url": null,
+      "source": "Travel Voice",
+      "title": "観光庁の2027年度予算が決定、過去最大の1840億円に、観光産業の強靱化に7倍超を計上、広域DMOへの支援も拡充",
+      "summary": "観光庁の2027年度予算案は前年度比1.33倍の1840億5700万円で過去最大に。国際観光旅客税の引き上げを背景に、オーバーツーリズム対策、広域連携DMOを司令塔とする地方誘客、交通ネットワークの強化に重点配分。省人化や観光DX、共同インフラ整備など観光産業の経営力強化にも踏み込む。",
+      "url": "https://www.travelvoice.jp/20261225-161104",
+      "published": "2026-12-25T05:33:54+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2021/07/6f69d62a-f219-4171-a737-fc70a66e52bc.jpg",
       "category": "政策・制度",
-      "topic_group": "21008ca67e"
+      "topic_group": "cf0ad78915"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "インバウンド免税購入時の旅券確認をデジタル一本化へ、2028年度の電子渡航認証制度（JESTA）導入にあわせ ―2027年度税制改正",
+      "summary": "2027年度税制改正で、外国人旅行者の免税購入時の旅券などの確認手続きを見直し。2028年度中に予定する電子渡航認証制度（JESTA）の導入に伴い、対象となる旅行者の確認手続きを「Visit Japan Web」に一本化する。",
+      "url": "https://www.travelvoice.jp/20261225-161107",
+      "published": "2026-12-25T05:49:54+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/05/83fef9ab-3050-4438-91f3-ca8f206294ab.jpg",
+      "category": "政策・制度",
+      "topic_group": "3e79769e48"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "ホテル運営のAXは構想から実装へ、上場を経たSQUEEZEが描く次世代のホテル経営を舘林CEOに聞いた（PR）",
+      "summary": "（PR）2026年4月の上場を経て、不動産事業者との協業や資本提携を加速するSQUEEZE社。テクノロジーで現場業務を再設計してきた同社が描く、「自律化」へ進むホテル運営のこれからとは？",
+      "url": "https://www.travelvoice.jp/20261225-161076",
+      "published": "2026-12-25T03:27:06+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/62771c57-73af-48f5-a57c-60270661bc10.jpg",
+      "category": "宿泊・施設",
+      "topic_group": "ead469911e"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "カナダ観光局が描く次世代の観光戦略とは？ ゴールドウインとの「再生型観光」からAI活用で中小事業者を支える仕組みまで、トップに聞いた（PR）",
+      "summary": "（PR）カナダが取り組む次世代のデスティネーション戦略とは？ 2030年ビジョンから、ゴールドウインとの共創プロジェクト「GOLDWIN ATLAS JOURNEY」の舞台裏、中小観光事業者のAI活用まで、カナダ観光局トップに聞いた。",
+      "url": "https://www.travelvoice.jp/20261225-161081",
+      "published": "2026-12-25T03:25:07+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/a2027992-39ed-4ae1-9eb2-8cf6a3f61d5b.JPG",
+      "category": "AI・デジタル",
+      "topic_group": "390261191b"
     },
     {
       "source": "Travel Voice",
@@ -353,7 +393,7 @@
       "summary": "2026年にトラベルボイスで読まれた記事のランキングを発表。観光政策から旅行市場、テクノロジー関連、未来の観光につながるニュースまで1年を振り返る。",
       "url": "https://www.travelvoice.jp/20261224-161091",
       "published": "2026-12-24T23:15:10+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/06/9853182b-75b7-400e-bc0c-dff37eb9275a.jpg",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "87715f9986"
     },
@@ -363,7 +403,7 @@
       "summary": "日本旅行業協会（JATA）は、韓国観光公社と共同で実施した商品コンテストの受賞商品を決定。韓国地方部への送客拡大と高付加価値化で評価。韓国観光公社賞は阪急交通社に。",
       "url": "https://www.travelvoice.jp/20261224-161084",
       "published": "2026-12-24T07:03:52+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/f9f0fc0e-49bb-42cb-b8cc-8292d4d7d43b.jpg",
+      "image_url": null,
       "category": "航空・交通",
       "topic_group": "be115682b8"
     },
@@ -373,7 +413,7 @@
       "summary": "日本オラクルは「ホスピタリティテックEXPO」で、ホテルやレストラン向けのAI活用方針を説明した。ホテル管理システム「オペラ」のクラウド移行は既存顧客約4万施設の半数が完了。予約や客室割り当て、アップセルなどの日常業務にAIを組み込み、スタッフがゲストと向き合う時間の創出を目指す。",
       "url": "https://www.travelvoice.jp/20261224-161097",
       "published": "2026-12-24T10:05:34+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/e09724b2-a431-414f-b7fc-fb7734ccff23.jpg",
+      "image_url": null,
       "category": "宿泊・施設",
       "topic_group": "d85208ee7f"
     },
@@ -383,7 +423,7 @@
       "summary": "SQUEEZE（スクイーズ）社は、次世代オペレーションプラットフォーム「suitebook（スイートブック）」のAI価格最適化（レベニューマネジメント）機能を高度化。",
       "url": "https://www.travelvoice.jp/20261224-161075",
       "published": "2026-12-24T10:06:43+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/07/375e8305-bfce-45e6-8237-e9e45c20e0d0.jpg",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "79dae6c356"
     },
@@ -393,7 +433,7 @@
       "summary": "AP通信によると、航空運賃やガソリン価格が通常より高騰しているにも関わらず、年末年始の米国内の旅行需要は堅調に推移。ただ、国内線利用者は前年の810万人から790万人に減少する見通し。",
       "url": "https://www.travelvoice.jp/20261224-161092",
       "published": "2026-12-24T23:12:10+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/06/69606340-9669-4241-ae8a-0cbc61533cff.jpg",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "77a1e3473d"
     },
@@ -403,169 +443,39 @@
       "summary": "ANAグループは、海外ツアー予約システムへの不正アクセスにより顧客情報約2.4万件が漏えいしたと発表した。氏名やパスポート番号、旅程等が含まれるが、カード情報の流出はない。現在は全サービスを停止中。",
       "url": "https://www.travelvoice.jp/20261224-161094",
       "published": "2026-12-24T07:03:33+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2025/09/fa88e5e7-ad3b-4f3e-915b-c26d566ac075.jpg",
+      "image_url": null,
       "category": "AI・デジタル",
       "topic_group": "36ab9ddfdb"
     },
     {
-      "source": "Travel Voice",
-      "title": "タイ政府観光庁、海外映画関係者への働きかけを強化、ロケ地めぐりによる地方誘客へ、視察旅行や国際映画祭での交流も",
-      "summary": "タイ国政府観光庁（TAT）は、映画やドラマのロケ地めぐり観光を強化。タイ国内外の著名人やクリエイター計26人を招聘。タイ国内の10のルートを巡った。",
-      "url": "https://www.travelvoice.jp/20261217-161029",
-      "published": "2026-12-24T01:35:07+00:00",
-      "image_url": null,
+      "source": "時事ドットコム",
+      "title": "航空機製造費に建設国債 戦闘機も対象、２７年度予算から―政府",
+      "summary": "",
+      "url": "https://www.jiji.com/jc/article?k=2026122500810&g=eco",
+      "published": "2026-12-25T18:03:00+09:00",
+      "image_url": "https://www.jiji.com/img/jijicom_og_image.png",
       "category": "政策・制度",
-      "topic_group": "8739d1cd0f"
+      "topic_group": "cc363661c3"
     },
     {
-      "source": "Travel Voice",
-      "title": "インドネシア観光省、イベントを軸に2027年の通年誘客を強化、K-POPの人気グループ公演やジャカルタ建都500周年の記念マラソンなど",
-      "summary": "インドネシア観光省は、ランニング、音楽、フェスティバル、ファッション、美食、ウェルネスなどのイベントを重点的に開催することで、2027年を通して海外からの旅行者の呼び込みを強化。",
-      "url": "https://www.travelvoice.jp/20261209-160972",
-      "published": "2026-12-24T01:30:07+00:00",
-      "image_url": null,
+      "source": "時事ドットコム",
+      "title": "１１月の百貨店訪日客販売が大幅減 免税制度変更が影響か",
+      "summary": "",
+      "url": "https://www.jiji.com/jc/article?k=2026122500792&g=eco",
+      "published": "2026-12-25T17:49:00+09:00",
+      "image_url": "https://www.jiji.com/img/jijicom_og_image.png",
+      "category": "政策・制度",
+      "topic_group": "fd2dc4ec06"
+    },
+    {
+      "source": "訪日ラボ",
+      "title": "京都・四条通に「しまむらKYOTO」が約1年の期間限定オープン 2029年の旗艦店開業に先駆け",
+      "summary": "株式会社しまむらは12月25日より、2029年グランドオープン予定地である京都・四条通に「しまむらKYOTO」を期間限定でオープンしました。 [RegistrationWall] 今回の期間限定店は、2029年にグランドオープンを予定する「しまむらKYOTO」のプレオープン企画で、1年程度の営業を予…",
+      "url": "https://honichi.com/news/2026/12/25/shimamura-kyoto/?utm_source=rss",
+      "published": "2026-12-25T02:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14981/main_main.png",
       "category": "業界ニュース",
-      "topic_group": "4d2ed4a612"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "香港政府観光局、旅行会社向けオンライン講座「香港スペシャリスト」を刷新、企画・販売を後押し、特典や香港研修旅行招待のキャンペーンも（PR）",
-      "summary": "（PR）香港政府観光局はオンライン講座「香港スペシャリスト」を刷新。2027年1月5日～3月4日の期間には「新規受講＆修了キャンペーン」を実施し、クーポンや香港研修旅行を進呈。詳細・受講申し込みはこちら。",
-      "url": "https://www.travelvoice.jp/20261223-161022",
-      "published": "2026-12-24T02:54:02+00:00",
-      "image_url": null,
-      "category": "政策・制度",
-      "topic_group": "ad3c5b1e07"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "なぜ観光振興の「横展開」は不発に終わるのか？ 成果を左右する地域のつながりと実行力【コラム】",
-      "summary": "日本交通公社・理事の山田雄一氏による連載コラム。今回は、観光振興で成功事例を模倣しても成果が出ない理由を考察。表面的な取り組みではなくプロセスとソーシャル・キャピタル」着目する重要性。",
-      "url": "https://www.travelvoice.jp/20261223-160781",
-      "published": "2026-12-23T09:09:54+00:00",
-      "image_url": null,
-      "category": "航空・交通",
-      "topic_group": "d4d9a2d34d"
-    },
-    {
-      "source": "やまとごころ.jp",
-      "title": "2026年10月訪日宿泊3.7％減の1624万人泊、伸び率トップは滋賀、国・地域別では米国が首位",
-      "summary": "観光庁が発表した2026年10月の宿泊旅行統計（第二次速報）によると、外国人延べ宿泊者数は前年同月比3.7％減の1624万人泊となった。9月の10.7％減から減少幅が縮小し、11月の第一次速報では9カ月ぶりに前年同月を上…",
-      "url": "https://yamatogokoro.jp/inbound_data/62024/",
-      "published": "2026-12-24T23:00:29+00:00",
-      "image_url": "https://yamatogokoro.jp/inbound/wp-content/uploads/2026/12/mos-design-Mc6h6pUc4JI-unsplash.jpg",
-      "category": "統計・市場動向",
-      "topic_group": "99717328eb"
-    },
-    {
-      "source": "やまとごころ.jp",
-      "title": "長野県・白馬村に学ぶ宿泊税のガバナンス、二つの条例でつなぐ財源・計画・会議体",
-      "summary": "宿泊税をめぐる議論は、税額や税率に集中しやすい。しかし、集めた税を何に使い、誰がどう決めるのかは、税を集める条例だけでは定まらない。長野県・白馬村は、2026年6月の宿泊税導入にあたり、税を集める条例とは別に、使い道の定…",
-      "url": "https://yamatogokoro.jp/column/tourist-tax/61996/",
-      "published": "2026-12-23T23:00:41+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "99c04e732f"
-    },
-    {
-      "source": "やまとごころ.jp",
-      "title": "中国市場で響く観光情報とは？ 2026年WeChat人気投稿TOP10、日本は2年連続2位",
-      "summary": "中国市場向けの観光プロモーションに欠かせないSNSの一つであるWeChat。中国人ユーザーは海外の観光局が発信するどのような情報に関心を寄せているのだろうか。 中国を拠点とするマーケティング会社Dragon Trail …",
-      "url": "https://yamatogokoro.jp/inbound_data/61927/",
-      "published": "2026-12-22T23:00:54+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "2aee87ae6b"
-    },
-    {
-      "source": "やまとごころ.jp",
-      "title": "日本の国際会議開催件数は前年比29％増、外国人参加者数は18.9万人に―2025年国際会議統計",
-      "summary": "日本政府観光局（JNTO）はこのほど、2025年の国際会議統計を発表した。日本国内で開催された国際会議の件数は前年比29.1％増の2198件、外国人参加者数は同18.6％増の18.9万人となった。また、国際会議協会（IC…",
-      "url": "https://yamatogokoro.jp/inbound_data/61925/",
-      "published": "2026-12-22T23:00:08+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "1dcbcef4d8"
-    },
-    {
-      "source": "やまとごころ.jp",
-      "title": "2026年1〜9月の世界観光客12億人、前年比1.3％増 Q3は1.8％増―UN Tourism",
-      "summary": "国連世界観光機関（UN Tourism）が発表した最新の「世界観光指標（World Tourism Barometer）」によると、2026年1〜9月の国際観光客到着数は推定12億人となり、前年同期比1.3％増、約120…",
-      "url": "https://yamatogokoro.jp/inbound_data/61915/",
-      "published": "2026-12-21T23:00:01+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "b16914a25f"
-    },
-    {
-      "source": "やまとごころ.jp",
-      "title": "読者の声で振り返る2026年、7割超が増収見込みも人材確保が最大の課題",
-      "summary": "2026年も残すところあとわずかとなった。訪日外国人旅行者数は引き続き高い水準で推移し、インバウンド消費額も過去最高ペースで伸びている。ただ、その内訳を見ると、中国市場の大幅な縮小など、インバウンド市場には大きな変化が見…",
-      "url": "https://yamatogokoro.jp/report/61969/",
-      "published": "2026-12-20T23:00:18+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "2245404091"
-    },
-    {
-      "source": "やまとごころ.jp",
-      "title": "2026年11月訪日客数362万人で11月過去最高、韓国は単独市場初の1000万人突破",
-      "summary": "日本政府観光局（JNTO）が発表した2026年11月の訪日外国人旅行者数（推計値）は362万3300人で、前年同月比3.0％増となり、11月として過去最高を記録した。10月の0.4％増に続き、2カ月連続で前年同月を上回っ…",
-      "url": "https://yamatogokoro.jp/inbound_data/61961/",
-      "published": "2026-12-16T23:00:47+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "e99f9e0b4a"
-    },
-    {
-      "source": "やまとごころ.jp",
-      "title": "地域資源を体験にする ―DMC／ツアーオペレーターの商品開発の実務【連載#4】",
-      "summary": "連載第3回では、DMC／ツアーオペレーター事業において、BtoB、BtoCそれぞれの特徴を踏まえ、地域との協業を含むマーケティング戦略の策定について解説しました。 今回は、そのマーケティング戦略を踏まえた「商品（Prod…",
-      "url": "https://yamatogokoro.jp/column/local-tourism/61898/",
-      "published": "2026-12-15T23:00:12+00:00",
-      "image_url": null,
-      "category": "地域・DMO",
-      "topic_group": "58388b5b9e"
-    },
-    {
-      "source": "やまとごころ.jp",
-      "title": "【体験レポ】訪日客から4.99の高評価を得る書道体験、支持される理由は「異文化コミュニケーション」にあり",
-      "summary": "2026年12月、日本の「書道」がユネスコ無形文化遺産に登録されました。そんな書道を通して、世界各国からの訪日客を魅了している書道教室が、東京・虎ノ門にあります。 書道師範の伊東天真さんが2017年にAirbnbで提供を…",
-      "url": "https://yamatogokoro.jp/column/experience-report/61869/",
-      "published": "2026-12-14T23:00:13+00:00",
-      "image_url": null,
-      "category": "AI・デジタル",
-      "topic_group": "9e2ace66c8"
-    },
-    {
-      "source": "やまとごころ.jp",
-      "title": "「きれい」なだけでは、旅行者の心は動かない。2027年、観光の現場で考えたいAIの使い方",
-      "summary": "多言語の案内文やSNSの投稿、口コミへの返信まで、観光の現場で生成AIを使える場面はずいぶん増えました。私自身、仕事でも私生活でも毎日使っていますが、人手も予算も時間も限られるなか、本当に助かっています。 ただ最近、気に…",
-      "url": "https://yamatogokoro.jp/column/shiitakecreative-diversity/61881/",
-      "published": "2026-12-13T23:00:28+00:00",
-      "image_url": null,
-      "category": "政策・制度",
-      "topic_group": "3d5c832701"
-    },
-    {
-      "source": "やまとごころ.jp",
-      "title": "インバウンド向け観光PR動画を地域の「映像資産」に。TVCM制作のプロが追求する、共感を生む映像づくり",
-      "summary": "訪日外国人旅行者が増えるなか、地域の魅力を海外にどう伝え、旅行先としての関心を育てていくかが問われている。観光PR動画やSNSを活用する自治体・観光事業者も多いが、映像を単発のキャンペーンで終わらせず、地域のブランドイメ…",
-      "url": "https://yamatogokoro.jp/column/kaisetsu/61866/",
-      "published": "2026-12-11T01:00:00+00:00",
-      "image_url": null,
-      "category": "地域・DMO",
-      "topic_group": "f20d301f46"
-    },
-    {
-      "source": "やまとごころ.jp",
-      "title": "2026年国慶節の中国人海外旅行、韓国が人気渡航先首位に。長期滞在や欧州周遊も拡大ーDragon Trail調査",
-      "summary": "中国の国慶節連休における海外旅行動向について、中国を本拠とするマーケティング・ソリューション会社であるDragon Trail Internationalがウェビナーで分析結果を発表した。2026年は韓国が人気渡航先の首…",
-      "url": "https://yamatogokoro.jp/inbound_data/61844/",
-      "published": "2026-12-09T23:00:09+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "4a5ce4a8d8"
+      "topic_group": "a31e1684b2"
     },
     {
       "source": "訪日ラボ",
@@ -666,16 +576,6 @@
       "image_url": "https://static.honichi.com/uploads/entry/image/14970/main_AdobeStock_361017294.jpeg",
       "category": "統計・市場動向",
       "topic_group": "652b32a246"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "トリニティ航空、羽田～釜山線を12月18日に新規就航 韓国南東部からの訪日旅行の利便性向上に期待",
-      "summary": "トリニティ航空（旧ティーウェイ航空）は12月18日、羽田～釜山線に新規就航しました。以下のスケジュールで、毎日1往復運航します。 [RegistrationWall] 羽田～釜山：5時発、7時30分着 釜山～羽田：22時10分発、翌0時30分着 初便の搭乗率は93％で、同社は就航初日から嶺南（ヨンナ…",
-      "url": "https://honichi.com/news/2026/12/23/trinity_haneda/?utm_source=rss",
-      "published": "2026-12-22T23:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14971/main_8c208dce-2e0e-45b0-9ee4-a0929ce05360.png",
-      "category": "航空・交通",
-      "topic_group": "317cb9a904"
     }
   ]
 }
