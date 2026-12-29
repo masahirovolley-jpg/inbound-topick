@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:06:24.711301+00:00",
+  "updated_at": "2026-12-29T03:42:50.326822+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -27,6 +27,26 @@
     }
   ],
   "articles": [
+    {
+      "source": "JNTO",
+      "title": "【白馬インターナショナルスクール×相撲エンタメ「日楽座」教育連携】「特別授業・稽古体験」を2027年1月20日(水)に開催！【株式会社阪神コンテンツリンク】",
+      "summary": "",
+      "url": "https://www.jnto.go.jp/news/members/2027120.html",
+      "published": "2026-12-28T07:56:24+00:00",
+      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "category": "業界ニュース",
+      "topic_group": "08d3f56b6c"
+    },
+    {
+      "source": "JNTO",
+      "title": "2月5日（金）に八芳園で開催！観光経営力強化セミナー「『選ばれる価値』から紐解く高付加価値化の本質」のご案内【公益財団法人東京観光財団】",
+      "summary": "",
+      "url": "https://www.jnto.go.jp/news/members/25_2.html",
+      "published": "2026-12-28T07:40:41+00:00",
+      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "category": "政策・制度",
+      "topic_group": "5981758741"
+    },
     {
       "source": "JNTO",
       "title": "入札等公告情報を更新しました",
@@ -63,7 +83,7 @@
       "summary": "",
       "url": "https://www.jnto.go.jp/news/expo-seminar/2027.html",
       "published": "2026-12-25T04:30:00+00:00",
-      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "4e27158045"
     },
@@ -73,7 +93,7 @@
       "summary": "",
       "url": "https://www.jnto.go.jp/news/expo-seminar/2027jnto_128_1200.html",
       "published": "2026-12-25T04:30:00+00:00",
-      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "0753399902"
     },
@@ -83,7 +103,7 @@
       "summary": "",
       "url": "https://www.jnto.go.jp/news/expo-seminar/126jnto_5_119.html",
       "published": "2026-12-25T04:30:00+00:00",
-      "image_url": "https://www.jnto.go.jp/assets/img/og.png",
+      "image_url": null,
       "category": "業界ニュース",
       "topic_group": "609ce16097"
     },
@@ -115,7 +135,7 @@
       "published": "2026-12-18T06:13:09+00:00",
       "image_url": null,
       "category": "業界ニュース",
-      "topic_group": "e2188592fd"
+      "topic_group": "08d3f56b6c"
     },
     {
       "source": "JNTO",
@@ -156,26 +176,6 @@
       "image_url": null,
       "category": "業界ニュース",
       "topic_group": "898dc392c8"
-    },
-    {
-      "source": "JNTO",
-      "title": "2025年JNTO国際会議統計",
-      "summary": "※ 本リリースは国土交通記者会・交通運輸記者会に配布しております。 2025年に日本で開催された国際会議は、 前年比約1.3倍の2,198件、参加者数は同約1.2倍の149.7万人、うち外国人参加者総数は同約1.2倍の18.9 万人 となりました。コロナ禍以前の2019年と比較し、開催件数は約61％…",
-      "url": "https://www.jnto.go.jp/news/press/20261210.html",
-      "published": "2026-12-10T05:00:00+00:00",
-      "image_url": "https://www.jnto.go.jp/news/20261210.png",
-      "category": "統計・市場動向",
-      "topic_group": "0ccfba301d"
-    },
-    {
-      "source": "JNTO",
-      "title": "Tabinaka Summit Connect TOKYO 2026 開催レポート｜次回6月開催決定＆賛助パートナー募集【株式会社羅針盤】",
-      "summary": "",
-      "url": "https://www.jnto.go.jp/news/members/tabinaka_summit_connect_tokyo_2026_6.html",
-      "published": "2026-12-10T01:12:08+00:00",
-      "image_url": null,
-      "category": "業界ニュース",
-      "topic_group": "78b527703c"
     },
     {
       "source": "観光庁",
@@ -349,11 +349,31 @@
     },
     {
       "source": "Travel Voice",
+      "title": "じゃらん人気温泉地ランキング2027、群馬・草津温泉が4年連続で1位、満足度では鹿児島・霧島温泉が急上昇",
+      "summary": "リクルートが「じゃらん人気温泉地ランキング2027」を発表。群馬県の草津温泉が4年連続で1位。あこがれの温泉地は山形県の銀山温泉、満足度は鹿児島県の霧島温泉がトップに。",
+      "url": "https://www.travelvoice.jp/20261228-161035",
+      "published": "2026-12-28T12:55:55+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/12/782c351b-eb0f-48b4-9baa-bb9ec9516372.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "2de3316f10"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "楽天トラベル予約で人気温泉地ランキング2026、熱海が13年連続1位、別府・那須が続く、上位3温泉地で子ども連れの家族旅行が好調",
+      "summary": "楽天トラベルは、「楽天トラベル 2026年 年間人気温泉地ランキング」を発表。トップ3は前年同様に1位は静岡県「熱海温泉」、2位は大分県「別府温泉」、3位は栃木県「那須温泉」。",
+      "url": "https://www.travelvoice.jp/20261228-161063",
+      "published": "2026-12-28T13:04:56+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/448fa37a-bdf4-41f4-92ab-14070338b93a.jpeg",
+      "category": "統計・市場動向",
+      "topic_group": "6f728d3c62"
+    },
+    {
+      "source": "Travel Voice",
       "title": "観光庁の2027年度予算が決定、過去最大の1840億円に、観光産業の強靱化に7倍超を計上、広域DMOへの支援も拡充",
       "summary": "観光庁の2027年度予算案は前年度比1.33倍の1840億5700万円で過去最大に。国際観光旅客税の引き上げを背景に、オーバーツーリズム対策、広域連携DMOを司令塔とする地方誘客、交通ネットワークの強化に重点配分。省人化や観光DX、共同インフラ整備など観光産業の経営力強化にも踏み込む。",
       "url": "https://www.travelvoice.jp/20261225-161104",
       "published": "2026-12-25T05:33:54+00:00",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2021/07/6f69d62a-f219-4171-a737-fc70a66e52bc.jpg",
+      "image_url": null,
       "category": "政策・制度",
       "topic_group": "cf0ad78915"
     },
@@ -426,26 +446,6 @@
       "image_url": null,
       "category": "統計・市場動向",
       "topic_group": "79dae6c356"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "米国の年末年始旅行、クルマで旅行は1.8億人、国内航空便は790万人の見込み、航空運賃は3割増・平均16万円",
-      "summary": "AP通信によると、航空運賃やガソリン価格が通常より高騰しているにも関わらず、年末年始の米国内の旅行需要は堅調に推移。ただ、国内線利用者は前年の810万人から790万人に減少する見通し。",
-      "url": "https://www.travelvoice.jp/20261224-161092",
-      "published": "2026-12-24T23:12:10+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "77a1e3473d"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "ANAの海外ツアーで約2万4800人の個人情報漏えい、不正アクセスで新規予約など停止、パスポート番号やマイレージ会員の暗号化されたパスワードも",
-      "summary": "ANAグループは、海外ツアー予約システムへの不正アクセスにより顧客情報約2.4万件が漏えいしたと発表した。氏名やパスポート番号、旅程等が含まれるが、カード情報の流出はない。現在は全サービスを停止中。",
-      "url": "https://www.travelvoice.jp/20261224-161094",
-      "published": "2026-12-24T07:03:33+00:00",
-      "image_url": null,
-      "category": "AI・デジタル",
-      "topic_group": "36ab9ddfdb"
     },
     {
       "source": "やまとごころ.jp",
@@ -568,14 +568,14 @@
       "topic_group": "4a5ce4a8d8"
     },
     {
-      "source": "時事ドットコム",
-      "title": "航空機製造費に建設国債 戦闘機も対象、２７年度予算から―政府",
-      "summary": "",
-      "url": "https://www.jiji.com/jc/article?k=2026122500810&g=eco",
-      "published": "2026-12-25T18:03:00+09:00",
-      "image_url": "https://www.jiji.com/img/jijicom_og_image.png",
-      "category": "政策・制度",
-      "topic_group": "cc363661c3"
+      "source": "訪日ラボ",
+      "title": "【2026年】年末年始の国際線旅客数、成田・羽田は前年微増 関空は韓国、中部は台湾・香港への出国者が最多に",
+      "summary": "年末年始は旅行需要が高まり、空港利用が活発になる時期です。 本記事では、主要空港（成田・羽田・関空・ 中部 ）における年末年始期間中（2026年12月25日～2027年1月3日）の国際線旅客の動向についてまとめてご紹介します。 関連記事： 年末の旅行先、日本がアメリカを抜き首位 都市別の伸び率では大…",
+      "url": "https://honichi.com/news/2026/12/28/year-end-airport2026/?utm_source=rss",
+      "published": "2026-12-28T03:00:00+00:00",
+      "image_url": "https://static.honichi.com/uploads/entry/image/14984/main_year-end-airport2026_img.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "4d32506d44"
     },
     {
       "source": "訪日ラボ",
@@ -676,16 +676,6 @@
       "image_url": "https://static.honichi.com/uploads/entry/image/14974/main_main.jpg",
       "category": "航空・交通",
       "topic_group": "c7075e72a2"
-    },
-    {
-      "source": "訪日ラボ",
-      "title": "JAL、日本とフェニックスを結ぶ初の直行定期便を2027年9月ごろに就航へ",
-      "summary": "JAL は12月8日、成田〜フェニックス線を2027年9月上旬ごろに開設すると発表しました。 アメリカ ン航空との太平洋共同事業の一環で、ボーイング787型機を使用し、毎日運航を予定しています。今回の就航は日本とフェニックスを結ぶ初の直行定期便となり、 JAL の 北米 乗り入れ空港としては10地点…",
-      "url": "https://honichi.com/news/2026/12/24/jal-narita-phoenix2027/?utm_source=rss",
-      "published": "2026-12-23T23:00:00+00:00",
-      "image_url": "https://static.honichi.com/uploads/entry/image/14973/main_JL_AA_CEO_2026-RVS.png",
-      "category": "航空・交通",
-      "topic_group": "e0938b30e8"
     }
   ]
 }
