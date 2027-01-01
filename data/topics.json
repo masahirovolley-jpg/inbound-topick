@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:43:23.626448+00:00",
+  "updated_at": "2027-01-01T01:55:02.865538+00:00",
   "sources": [
     {
       "name": "JNTO",
@@ -349,6 +349,36 @@
     },
     {
       "source": "Travel Voice",
+      "title": "2027年に起きること、GWは11連休も、横浜で国際園芸博覧会、ホテル開業や日本発着クルーズ拡大、海外の動きも",
+      "summary": "2027年の観光・旅行産業を展望。最大11連休も可能なGWや横浜の国際園芸博覧会、ホテル新規開業、クルーズ拡大、東京都の宿泊税改正（3％）など、注目の動向をまとめた。",
+      "url": "https://www.travelvoice.jp/20270101-161098",
+      "published": "2026-12-31T23:16:06+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/12/353eada2-fb89-4e17-88ff-06dabee93109.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "62c692b1dc"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "世界の旅行流通の最新勢力図2027、直販とOTAの競争構造、ホテルはOTA優勢、タビナカはOTA比率10%に拡大へ",
+      "summary": "フォーカスライトが2027年の世界の旅行市場を展望。旅行総予約高は前年比5%増の約296兆円、オンライン予約比率は66%に達する見通しだ。航空券ではサプライヤー直販、ホテルではOTAが優勢な一方、タビナカ体験ではオフライン販売が依然として主流。旅行商品別、地域別の流通構造と今後の変化を読み解く。",
+      "url": "https://www.travelvoice.jp/20270101-161099",
+      "published": "2026-12-31T23:10:07+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/01/ff6604ca-cba7-480a-b298-4f4d49f5bc8a.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "7b33616930"
+    },
+    {
+      "source": "Travel Voice",
+      "title": "世界の富裕層旅行トレンド2027、日本が初めて人気旅行先1位、都市別では東京・京都がツートップ、多世代の家族旅行が主流に ―ヴァーチュオソ調査",
+      "summary": "世界のラグジュアリー旅行会社ネットワーク「Virtuoso」が2027年の富裕層旅行を展望。旅行アドバイザーの75％が需要の増加を予測。人気旅行先は日本が世界1位、都市別では東京と京都がトップ2に。多世代の家族旅行や最高級の旅行体験、探検クルーズ、ウェルネスなどの最新トレンドを紹介する。",
+      "url": "https://www.travelvoice.jp/20270101-161074",
+      "published": "2026-12-31T23:00:10+00:00",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2023/01/2ff23aef-3fc0-475f-888f-8df6b56971a4.jpg",
+      "category": "統計・市場動向",
+      "topic_group": "e547c88789"
+    },
+    {
+      "source": "Travel Voice",
       "title": "2028年ロサンゼルス、初のパラリンピック開催で目指す社会変革、アクセシビリティの課題も、交通・施設整備から情報発信まで",
       "summary": "ロイター通信は、2028年ロサンゼルス大会組織委員会（LA28）が2028年8月15日に開幕するパラリンピックでもムーブメントを起こし、そのレベルをさらに上げることを目指していると伝えている。",
       "url": "https://www.travelvoice.jp/20261229-160722",
@@ -416,36 +446,6 @@
       "image_url": null,
       "category": "宿泊・施設",
       "topic_group": "ead469911e"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "カナダ観光局が描く次世代の観光戦略とは？ ゴールドウインとの「再生型観光」からAI活用で中小事業者を支える仕組みまで、トップに聞いた（PR）",
-      "summary": "（PR）カナダが取り組む次世代のデスティネーション戦略とは？ 2030年ビジョンから、ゴールドウインとの共創プロジェクト「GOLDWIN ATLAS JOURNEY」の舞台裏、中小観光事業者のAI活用まで、カナダ観光局トップに聞いた。",
-      "url": "https://www.travelvoice.jp/20261225-161081",
-      "published": "2026-12-25T03:25:07+00:00",
-      "image_url": null,
-      "category": "AI・デジタル",
-      "topic_group": "390261191b"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "トラベルボイス記事の年間ランキング2026、今年1番読まれた記事は？ 1年間のニュース群を整理してみえた大きなトレンドの解説も",
-      "summary": "2026年にトラベルボイスで読まれた記事のランキングを発表。観光政策から旅行市場、テクノロジー関連、未来の観光につながるニュースまで1年を振り返る。",
-      "url": "https://www.travelvoice.jp/20261224-161091",
-      "published": "2026-12-24T23:15:10+00:00",
-      "image_url": null,
-      "category": "統計・市場動向",
-      "topic_group": "87715f9986"
-    },
-    {
-      "source": "Travel Voice",
-      "title": "韓国の地方誘客で優れた旅行商品を表彰、最優秀賞は阪急交通社の3つの祭りを4日間でめぐるツアー ―日本旅行業協会と韓国観光公社",
-      "summary": "日本旅行業協会（JATA）は、韓国観光公社と共同で実施した商品コンテストの受賞商品を決定。韓国地方部への送客拡大と高付加価値化で評価。韓国観光公社賞は阪急交通社に。",
-      "url": "https://www.travelvoice.jp/20261224-161084",
-      "published": "2026-12-24T07:03:52+00:00",
-      "image_url": null,
-      "category": "航空・交通",
-      "topic_group": "be115682b8"
     },
     {
       "source": "やまとごころ.jp",
@@ -569,13 +569,13 @@
     },
     {
       "source": "時事ドットコム",
-      "title": "育成就労、日本語講習枠５万人分 政府「足りるか予断許さず」―外国人政策",
+      "title": "【独自】譲渡車両に欧州式信号対応案 「Ｅ５系」「Ｅ３系」―インド高速鉄道",
       "summary": "",
-      "url": "https://www.jiji.com/jc/article?k=2026123000561&g=pol&m=rss",
-      "published": "2026-12-30T22:06:00+00:00",
-      "image_url": "https://www.jiji.com/news2/kiji_photos/202612/20261230ax03S_o.jpg",
-      "category": "政策・制度",
-      "topic_group": "ee0efb4496"
+      "url": "https://www.jiji.com/jc/article?k=2026123000578&g=eco",
+      "published": "2027-12-30T15:07:00+09:00",
+      "image_url": "https://www.jiji.com/img/jijicom_og_image.png",
+      "category": "航空・交通",
+      "topic_group": "9a811865da"
     },
     {
       "source": "訪日ラボ",
